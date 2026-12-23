@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robert Bettis, Helicopter Pilot</title>
+<meta name="description" content="Robert Bettis: helicopter pilot resume, and ground lessons for helicopter students.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=B612+Mono:wght@400;700&amp;display=swap">
+<style>
+:root{
+  /* Plan: IFR chart paper and navy ink. Magenta is the GPS "active leg": used only for what's current or tracked.
+     Type: Archivo stretched wide like tail lettering for display, narrow for chart labels; Atkinson Hyperlegible to read; B612 Mono (an Airbus cockpit face) for numbers.
+     Layout: one reading column (~70ch); lessons add a contents rail at 1000px and up. */
+  --paper:#F3F5F4;
+  --panel:#FFFFFF;
+  --ink:#132235;
+  --muted:#506072;
+  --line:#D3DAE1;
+  --accent:#B0137A;
+  --direct:#2C6A99;
+  --teardrop:#A86F05;
+  --parallel:#23806A;
+  --font-display:"Archivo","Arial Narrow","Helvetica Neue",Arial,sans-serif;
+  --font-body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-mono:"B612 Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --s-1:.8125rem; --s0:1.0625rem; --s1:1.25rem; --s2:1.5625rem; --s3:1.9375rem; --s4:2.4375rem;
+  --bar:56px;
+  --r:6px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0D1520; --panel:#142031; --ink:#E3EAF2; --muted:#9CADBF; --line:#273A4F; --accent:#EE5DB6;
+    --direct:#71A9D7; --teardrop:#DDAA45; --parallel:#4CBF9F;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0D1520; --panel:#142031; --ink:#E3EAF2; --muted:#9CADBF; --line:#273A4F; --accent:#EE5DB6;
+  --direct:#71A9D7; --teardrop:#DDAA45; --parallel:#4CBF9F;
+  color-scheme:dark;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:calc(var(--bar) + 16px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:var(--s0);line-height:1.55;-webkit-font-smoothing:antialiased}
+svg{max-width:100%}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:760;line-height:1.1;margin:0;text-wrap:balance}
+p,ul,ol,dl,figure{margin:0}
+a{color:inherit;text-decoration-line:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.18em}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:2px}
+button{font:inherit;color:inherit}
+[hidden]{display:none !important}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+.label{font-family:var(--font-display);font-size:var(--s-1);font-weight:700;font-stretch:78%;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);line-height:1.25}
+.mono{font-family:var(--font-mono)}
+.muted{color:var(--muted)}
+.small{font-size:var(--s-1)}
+.tbd{color:var(--muted);font-style:italic;text-decoration:underline dotted 1.5px;text-underline-offset:.22em}
+
+/* ---------- top bar ---------- */
+.bar{position:sticky;top:0;z-index:30;height:var(--bar);background:var(--paper);background:color-mix(in srgb,var(--paper) 90%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--font-display);font-weight:800;font-stretch:115%;font-size:.95rem;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.brand:hover{color:var(--ink)}
+.brand svg{width:34px;height:18px;flex:none;overflow:visible}
+.bm-track{fill:none;stroke:var(--ink);stroke-width:2}
+.bm-in{stroke:var(--accent);stroke-width:2.6;stroke-linecap:round}
+.bm-fix{fill:var(--accent)}
+.nav{display:flex;gap:2px}
+.nav a{text-decoration:none;font-family:var(--font-display);font-weight:700;font-stretch:85%;font-size:.9rem;letter-spacing:.05em;text-transform:uppercase;padding:10px 9px;color:var(--muted)}
+.nav a:hover{color:var(--ink)}
+.nav a[aria-current="page"]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--accent)}
+@media (max-width:440px){.brand span{display:none}.nav a{padding:10px 8px}}
+
+/* ---------- buttons, pills ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);text-decoration:none;font-family:var(--font-display);font-weight:750;font-stretch:90%;font-size:.92rem;letter-spacing:.04em;text-transform:uppercase;cursor:pointer}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn-primary{background:var(--ink);color:var(--paper)}
+.btn-primary:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.pill{display:inline-block;font-family:var(--font-display);font-weight:750;font-stretch:85%;font-size:.7rem;line-height:1;letter-spacing:.07em;text-transform:uppercase;padding:5px 8px;border-radius:999px;border:1.5px solid currentColor;white-space:nowrap}
+.pill-done{color:var(--ink)}
+.pill-now{color:var(--accent)}
+.pill-plan{color:var(--muted);border-style:dashed}
+
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 112px;grid-template-areas:"kick emb" "name name" "lede lede" "acts acts";column-gap:16px;align-items:end;padding:26px 0 10px}
+.hero .kicker{grid-area:kick;align-self:center;color:var(--ink)}
+@media (max-width:859px){.kicker span{display:block}.kicker .k-sep{display:none}}
+.emblem{grid-area:emb}
+.emblem svg{display:block;width:100%;height:auto}
+.name{grid-area:name;margin-top:14px;font-size:clamp(2.6rem,15.5vw,7.25rem);font-weight:850;font-stretch:125%;letter-spacing:-.01em;line-height:.9;text-transform:uppercase}
+.name span{display:block}
+.hero .lede{grid-area:lede;margin-top:18px;max-width:38ch;font-size:var(--s1);line-height:1.45}
+.acts{grid-area:acts;display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+@media (min-width:860px){
+  .hero{grid-template-columns:minmax(0,1fr) 300px;grid-template-areas:"kick emb" "name emb" "lede emb" "acts emb";column-gap:56px;padding:60px 0 28px}
+  .emblem{align-self:center}
+}
+.em-ring{fill:none;stroke:var(--line);stroke-width:1.5}
+.em-tick{stroke:var(--muted);stroke-width:1}
+.em-tick.maj{stroke:var(--ink);stroke-width:1.6}
+.em-num{font-family:var(--font-mono);font-size:12px;font-weight:700;fill:var(--muted);text-anchor:middle;dominant-baseline:central}
+.em-num.card{fill:var(--ink)}
+.em-hold{fill:none;stroke:var(--ink);stroke-width:2}
+.em-in{fill:none;stroke:var(--accent);stroke-width:3.2;stroke-linecap:round}
+.em-fix{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.em-dot{fill:var(--panel);stroke:var(--accent);stroke-width:3}
+.em-lubber{fill:var(--accent)}
+
+/* ---------- career route ---------- */
+.route-sec{padding:26px 0 0}
+.route-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;padding-bottom:10px;margin-bottom:6px;border-bottom:1px solid var(--line)}
+.route-active{font-family:var(--font-mono);font-size:var(--s-1);font-weight:700;color:var(--accent)}
+.route{list-style:none;padding:0;display:grid}
+.route li{position:relative;display:grid;grid-template-columns:24px 54px minmax(0,1fr) auto;align-items:center;column-gap:12px;padding:9px 0}
+.route li::after{content:"";position:absolute;left:11px;top:calc(50% + 13px);height:calc(100% - 26px);border-left:2px dashed var(--line)}
+.route li:last-child::after{content:none}
+.route li.leg-active::after{border-left:3px solid var(--accent);left:10.5px}
+.wp-sym{width:24px;height:24px}
+.sym-done{fill:var(--ink)}
+.sym-now{fill:var(--accent)}
+.sym-plan{fill:var(--paper);stroke:var(--muted);stroke-width:2}
+.wp-code{font-family:var(--font-mono);font-weight:700}
+.is-now .wp-code{color:var(--accent)}
+@media (min-width:760px){
+  .route{grid-template-columns:repeat(5,minmax(0,1fr));padding-top:12px}
+  .route li{grid-template-columns:1fr;justify-items:start;row-gap:6px;padding:0 14px 0 0}
+  .route li::after{left:34px;right:10px;top:11px;height:0;border-left:0;border-top:2px dashed var(--line)}
+  .route li.leg-active::after{left:34px;border-left:0;border-top:3px solid var(--accent);top:10.5px}
+}
+
+/* ---------- sections ---------- */
+.section{padding-top:56px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;border-top:2.5px solid var(--ink);padding-top:12px;margin-bottom:26px}
+.sec-head h2{font-size:var(--s3);font-weight:850;font-stretch:118%;text-transform:uppercase;letter-spacing:.01em}
+.sec-head a{font-family:var(--font-display);font-weight:750;font-stretch:88%;text-transform:uppercase;letter-spacing:.05em;font-size:.9rem}
+.resume{display:grid;gap:36px}
+@media (min-width:860px){
+  .resume{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:40px}
+  .span-7{grid-column:span 7}.span-5{grid-column:span 5}.span-6{grid-column:span 6}.span-12{grid-column:1/-1}
+}
+.block h3{font-family:var(--font-display);font-size:var(--s-1);font-weight:750;font-stretch:80%;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.block h3.mt{margin-top:30px}
+.block-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;margin-bottom:12px}
+.block-head h3{margin-bottom:0}
+.summary{font-size:var(--s1);line-height:1.5;max-width:44ch}
+.certs{list-style:none;padding:0;border-top:1px solid var(--line)}
+.certs li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
+.cert-name{font-weight:700}
+.cert-sub{grid-column:1;color:var(--muted);font-size:.94rem}
+.certs .pill{grid-column:2;grid-row:1/span 2}
+.timeline{list-style:none;padding:0;display:grid;gap:18px}
+.timeline li{display:grid;gap:3px;padding-left:16px;border-left:2px solid var(--line)}
+.timeline li:first-child{border-left-color:var(--accent)}
+.when{font-family:var(--font-mono);font-size:.82rem;color:var(--muted)}
+.logbook{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+@media (min-width:860px){.logbook{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.logbook > div{background:var(--panel);padding:12px 14px 14px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;min-height:88px}
+.logbook dt{font-family:var(--font-display);font-size:.72rem;font-weight:750;font-stretch:80%;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.2}
+.logbook dd{margin:0;font-family:var(--font-mono);font-size:1.6rem;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.logbook dd.zero{color:var(--muted);font-weight:400}
+.tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tags li{border:1.5px solid var(--ink);border-radius:4px;padding:6px 10px;font-weight:700}
+.tags li.tbd{border-style:dashed;border-color:var(--line);font-weight:400}
+.contact{display:grid;gap:0;border-top:1px solid var(--line)}
+@media (min-width:700px){.contact{grid-template-columns:1fr 1fr;column-gap:40px}}
+.contact > div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.contact dt{font-family:var(--font-display);font-size:.78rem;font-weight:750;font-stretch:80%;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.contact dd{margin:0}
+
+/* ---------- lesson cards (approach-plate briefing strip) ---------- */
+.teach{display:grid;gap:22px;align-items:start}
+@media (min-width:860px){.teach{grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:40px}}
+.lesson-card{display:grid;gap:14px;padding:16px;border:1.5px solid var(--ink);border-radius:var(--r);background:var(--panel);text-decoration:none;color:var(--ink);transition:transform .15s ease,box-shadow .15s ease}
+.lesson-card:hover{color:var(--ink);transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--accent)}
+.lc-title{font-size:var(--s2);font-weight:850;font-stretch:112%;text-transform:uppercase}
+.lc-go{font-family:var(--font-display);font-weight:750;font-stretch:88%;text-transform:uppercase;letter-spacing:.05em;font-size:.88rem;color:var(--accent)}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1.5px solid var(--ink);border-radius:3px}
+.strip > div{padding:6px 9px 7px;border-right:1.5px solid var(--ink);min-width:0}
+.strip > div:nth-child(4n){border-right:0}
+.strip > div.wide{grid-column:1/-1;border-right:0;border-top:1.5px solid var(--ink)}
+.strip dt{font-family:var(--font-display);font-size:.64rem;font-weight:750;font-stretch:80%;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);line-height:1.2}
+.strip dd{margin:2px 0 0;font-family:var(--font-mono);font-weight:700;font-size:.9rem;line-height:1.2}
+
+/* ---------- lessons library ---------- */
+.page-head{padding:34px 0 8px;max-width:70ch}
+.page-title{font-size:clamp(2.6rem,12vw,5rem);font-weight:850;font-stretch:125%;line-height:.92;text-transform:uppercase;margin:10px 0 16px}
+.page-head .lede{font-size:var(--s1);line-height:1.45}
+.notice{margin-top:14px;color:var(--muted);font-size:.95rem}
+.howto{list-style:none;padding:0;margin-top:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;counter-reset:how}
+@media (min-width:760px){.howto{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.howto li{background:var(--panel);padding:12px 14px;counter-increment:how;font-size:.95rem}
+.howto li::before{content:counter(how);display:block;font-family:var(--font-mono);font-weight:700;color:var(--accent);font-size:.8rem;margin-bottom:4px}
+.track{padding-top:44px}
+.track-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;border-top:2.5px solid var(--ink);padding-top:12px;margin-bottom:18px}
+.track-head h2{font-size:var(--s2);font-weight:850;font-stretch:115%;text-transform:uppercase}
+.lesson-grid{list-style:none;padding:0;display:grid;gap:16px}
+@media (min-width:760px){.lesson-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lesson-next{border:1.5px dashed var(--line);border-radius:var(--r);padding:16px;display:grid;gap:8px;align-content:start;color:var(--muted)}
+
+/* ---------- lesson page ---------- */
+.lesson{padding:26px 0 24px}
+.crumbs{font-family:var(--font-display);font-size:var(--s-1);font-weight:700;font-stretch:85%;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+.lesson h1{font-size:clamp(2.3rem,10.5vw,4.6rem);font-weight:850;font-stretch:120%;line-height:.93;text-transform:uppercase;margin:12px 0 16px}
+.lesson-head .lede{max-width:62ch;font-size:var(--s1);line-height:1.45}
+.lesson-head .strip{margin-top:20px;max-width:640px}
+.objectives{margin-top:24px;max-width:66ch}
+.objectives ol{margin-top:8px;padding-left:1.3em}
+.objectives li + li{margin-top:4px}
+.lesson-body{display:grid;margin-top:26px}
+.toc ol{list-style:none;padding:0}
+.toc a{text-decoration:none}
+.toc-num{font-family:var(--font-mono);font-size:.78rem;font-weight:700;margin-right:7px;color:var(--accent)}
+@media (max-width:999px){
+  .toc{position:sticky;top:var(--bar);z-index:20;background:var(--paper);margin:0 -20px;padding:9px 20px;border-bottom:1px solid var(--line);border-top:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+  .toc::-webkit-scrollbar{display:none}
+  .toc ol{display:flex;gap:8px;width:max-content}
+  .toc a{display:block;padding:7px 12px;border:1.5px solid var(--line);border-radius:999px;font-family:var(--font-display);font-weight:700;font-stretch:88%;font-size:.84rem;letter-spacing:.02em;white-space:nowrap;color:var(--muted)}
+  .toc a.is-on{border-color:var(--accent);color:var(--ink)}
+  .lsec{scroll-margin-top:62px}
+}
+@media (min-width:1000px){
+  .lesson-body{grid-template-columns:200px minmax(0,1fr);column-gap:56px}
+  .toc{position:sticky;top:calc(var(--bar) + 28px);align-self:start;padding-top:44px}
+  .toc ol{display:grid;gap:2px;border-left:2px solid var(--line)}
+  .toc a{display:block;padding:6px 0 6px 14px;margin-left:-2px;border-left:2px solid transparent;color:var(--muted);font-size:.95rem}
+  .toc a:hover{color:var(--ink)}
+  .toc a.is-on{border-left-color:var(--accent);color:var(--ink);font-weight:700}
+}
+.lesson-content{min-width:0;max-width:70ch}
+.lsec{padding-top:44px}
+.lsec > * + *{margin-top:16px}
+.lsec h2{font-size:var(--s3);font-weight:830;font-stretch:108%;display:flex;align-items:baseline;gap:12px}
+.lsec h2 .num{flex:none;font-family:var(--font-mono);font-size:.85rem;font-weight:700;color:var(--accent);border:1.5px solid var(--accent);border-radius:3px;padding:3px 6px;transform:translateY(-5px)}
+.lsec h3{font-size:var(--s1);font-weight:780;margin-top:30px}
+.lsec h4{font-size:1.05rem;font-weight:780}
+.lsec ul,.lsec ol{padding-left:1.3em}
+.lsec li + li{margin-top:6px}
+.lsec ul.spaced li + li{margin-top:12px}
+.cols{columns:1}
+@media (min-width:640px){.cols{columns:2;column-gap:32px}.cols li{break-inside:avoid}}
+.ts li::marker{font-family:var(--font-mono);color:var(--accent);font-weight:700}
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px 12px 10px}
+.diagram svg{display:block;width:100%;height:auto}
+.diagram figcaption{font-size:var(--s-1);color:var(--muted);margin-top:6px}
+.dg-hold{fill:none;stroke:var(--ink);stroke-width:2.2}
+.dg-in{fill:none;stroke:var(--accent);stroke-width:4;stroke-linecap:round}
+.dg-in-arrow{fill:var(--accent)}
+.dg-arrow{fill:var(--ink)}
+.dg-abeam{stroke:var(--muted);stroke-width:1.4;stroke-dasharray:3 4}
+.dg-dot{fill:var(--ink)}
+.dg-fix{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.dg-label{font-family:var(--font-body);font-size:14px;font-weight:700;fill:var(--ink);text-anchor:middle}
+.dg-note{font-family:var(--font-body);font-size:13.5px;fill:var(--muted);text-anchor:middle}
+.dg-start{text-anchor:start}.dg-end{text-anchor:end}
+.dg-side{font-family:var(--font-display);font-size:12px;font-weight:750;font-stretch:80%;letter-spacing:.12em;fill:var(--muted);text-anchor:middle}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:.95rem;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-family:var(--font-display);font-size:.72rem;font-weight:750;font-stretch:80%;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+tbody tr:last-child td{border-bottom:0}
+.tnum{font-family:var(--font-mono);font-size:.9rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.compare td{width:50%}
+.mnem-table td.letter{font-family:var(--font-display);font-weight:850;font-stretch:125%;font-size:1.15rem;color:var(--accent);width:3.2em}
+@media (max-width:640px){
+  table.stack thead{display:none}
+  table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+  table.stack tr{padding:11px 14px;border-bottom:1px solid var(--line)}
+  table.stack tbody tr:last-child{border-bottom:0}
+  table.stack td{border:0;padding:2px 0;white-space:normal}
+  table.stack td::before{content:attr(data-label);display:block;margin-top:6px;font-family:var(--font-display);font-size:.68rem;font-weight:750;font-stretch:80%;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  table.stack td:first-child{font-weight:700}
+  table.stack td:first-child::before{content:none}
+  table.mnem-table tr{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;column-gap:10px;align-items:baseline}
+  table.mnem-table td{width:auto}
+  table.mnem-table td::before{content:none}
+}
+.callout{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 var(--r) var(--r) 0;padding:13px 16px}
+.rulebox{background:var(--panel);border:1.5px solid var(--ink);border-radius:var(--r);padding:16px 18px}
+.rulebox > * + *{margin-top:10px}
+.rulebox h3{margin-top:0}
+.rulebox ul{list-style:none;padding:0}
+.rulebox li{position:relative;padding-left:20px}
+.rulebox li::before{content:"";position:absolute;left:0;top:.42em;width:11px;height:11px;border-radius:2px;background:var(--c)}
+.c-direct{--c:var(--direct)}.c-teardrop{--c:var(--teardrop)}.c-parallel{--c:var(--parallel)}
+.mnemonics{display:grid;gap:12px}
+@media (min-width:640px){.mnemonics{grid-template-columns:1fr 1fr}}
+.mnemonics > div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.mnemonics dt{font-family:var(--font-display);font-weight:850;font-stretch:125%;font-size:1.6rem;letter-spacing:.06em;line-height:1;color:var(--accent)}
+.mnemonics dd{margin:8px 0 0}
+.clearance{font-style:italic;font-size:1.05rem;border-left:3px solid var(--ink);padding-left:14px}
+.copy{display:flex;flex-wrap:wrap;gap:1.5px;background:var(--ink);border:1.5px solid var(--ink);border-radius:3px;overflow:hidden}
+.copy > div{flex:1 1 auto;background:var(--panel);padding:6px 10px 7px}
+.copy dt{font-family:var(--font-display);font-size:.64rem;font-weight:750;font-stretch:80%;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.copy dd{margin:2px 0 0;font-family:var(--font-mono);font-weight:700;font-size:.95rem;white-space:nowrap}
+.two-up{display:grid;gap:12px}
+@media (min-width:700px){.two-up{grid-template-columns:1fr 1fr}}
+.card-flat{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.card-flat > * + *{margin-top:10px}
+.lsec .mono-list{list-style:none;padding:0;font-family:var(--font-mono);font-size:.88rem}
+.radio{display:grid;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.radio p{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:baseline}
+.who{font-family:var(--font-mono);font-size:.7rem;font-weight:700;letter-spacing:.06em;color:var(--accent);border:1.5px solid currentColor;border-radius:3px;padding:2px 5px}
+.qa{display:grid;gap:10px}
+.qa details{background:var(--panel);border:1px solid var(--line);border-radius:var(--r)}
+.qa details[open]{border-color:var(--ink)}
+.qa summary{cursor:pointer;list-style:none;padding:13px 16px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:baseline;font-weight:700}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"Show";font-family:var(--font-display);font-size:.72rem;font-weight:750;font-stretch:85%;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.qa details[open] summary::after{content:"Hide"}
+.qn{font-family:var(--font-mono);font-weight:400;color:var(--muted)}
+.ans{margin:0 16px;padding:12px 0 14px;border-top:1px dashed var(--line)}
+.plan{background:var(--panel);border:1.5px solid var(--ink);border-radius:var(--r);padding:18px}
+.plan > dl{display:grid;gap:20px}
+.plan dt{font-family:var(--font-display);font-size:.78rem;font-weight:750;font-stretch:80%;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+.plan dd{margin:6px 0 0}
+.plan dd ul,.plan dd ol{padding-left:1.3em}
+.plan .table-wrap{background:transparent}
+.refs li{overflow-wrap:anywhere}
+.fine{font-size:var(--s-1);color:var(--muted);max-width:60ch}
+.loading{padding:60px 0;color:var(--muted)}
+
+/* ---------- entry trainer ---------- */
+.ht{background:var(--panel);border:1.5px solid var(--ink);border-radius:var(--r);overflow:hidden;margin-top:20px}
+.ht-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.ht-title{font-family:var(--font-display);font-weight:850;font-stretch:112%;text-transform:uppercase;letter-spacing:.02em}
+.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden}
+.seg button{appearance:none;-webkit-appearance:none;border:0;background:transparent;color:var(--ink);font-family:var(--font-display);font-weight:750;font-stretch:88%;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;padding:0 13px;min-height:36px;cursor:pointer}
+.seg button + button{border-left:1.5px solid var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--panel)}
+.seg-wide{display:flex}
+.seg-wide button{flex:1}
+.ht-body{display:grid}
+@media (min-width:760px){.ht-body{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.ht-fig{padding:12px 12px 10px;border-bottom:1px solid var(--line)}
+@media (min-width:760px){.ht-fig{border-bottom:0;border-right:1px solid var(--line)}}
+.ht-fig svg{display:block;width:100%;max-width:400px;height:auto;margin:0 auto}
+.ht-cap{font-size:var(--s-1);color:var(--muted);text-align:center;margin-top:4px}
+.ht-panel{padding:14px 16px 16px;display:grid;gap:16px;align-content:start}
+.ht-explore{display:grid;gap:14px}
+.ht-field{display:grid;gap:6px;border:0;margin:0;padding:0;min-width:0}
+.ht-field > label,.ht-field > legend{padding:0;font-family:var(--font-display);font-size:.75rem;font-weight:750;font-stretch:80%;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.ht-field > legend{margin-bottom:6px}
+.ht-dial{display:flex;align-items:center;gap:10px}
+.ht-out{font-family:var(--font-mono);font-size:1.7rem;font-weight:700;min-width:4.4ch;text-align:center;font-variant-numeric:tabular-nums}
+.ht-step{appearance:none;-webkit-appearance:none;border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:6px;min-width:46px;min-height:38px;font-family:var(--font-mono);font-weight:700;font-size:.85rem;cursor:pointer}
+.ht-step:hover{border-color:var(--ink)}
+.ht input[type=range]{width:100%;margin:0;accent-color:var(--accent)}
+.ht-result{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:14px}
+.ht-entry{font-family:var(--font-display);font-weight:850;font-stretch:120%;font-size:1.9rem;line-height:1;text-transform:uppercase;color:var(--c)}
+.ht-steps{margin:0;padding-left:1.3em}
+.ht-steps li + li{margin-top:4px}
+.ht-near{font-size:var(--s-1);color:var(--muted)}
+.ht-verdict{font-weight:700}
+.ht-verdict.ok{color:var(--parallel)}
+.ht-verdict.no{color:var(--accent)}
+.ht-next{justify-self:start;margin-top:4px}
+.ht-drill{display:grid;gap:12px}
+.ht-clearance{font-size:1.05rem;font-weight:700;border-left:3px solid var(--accent);padding-left:12px}
+.ht-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ht-choices button{appearance:none;-webkit-appearance:none;background:transparent;border:1.5px solid var(--c);color:var(--c);border-radius:6px;min-height:46px;font-family:var(--font-display);font-weight:800;font-stretch:92%;font-size:.88rem;letter-spacing:.03em;text-transform:uppercase;cursor:pointer}
+.ht-choices button:hover:not([disabled]){background:color-mix(in srgb,var(--c) 14%,transparent)}
+.ht-choices button[disabled]{opacity:.4;cursor:default}
+.ht-choices button.is-right{background:var(--c);color:var(--panel);opacity:1}
+.ht-choices button.is-wrong{opacity:1;text-decoration:line-through;text-decoration-thickness:2px}
+.ht-score{font-family:var(--font-mono);font-size:.82rem;color:var(--muted)}
+.ht-ringc{fill:none;stroke:var(--line);stroke-width:1.2}
+.ht-ring line{stroke:var(--muted);stroke-width:1.2}
+.ht-ring line.maj{stroke:var(--ink);stroke-width:1.8}
+.ht-card{font-family:var(--font-mono);font-size:13px;font-weight:700;fill:var(--muted);text-anchor:middle;dominant-baseline:central}
+.ht-cardinal{fill:var(--ink);font-size:15px}
+.ht-sec{opacity:.13}
+.ht-sec.is-on{opacity:.3}
+.ht-sec-direct{fill:var(--direct)}.ht-sec-teardrop{fill:var(--teardrop)}.ht-sec-parallel{fill:var(--parallel)}
+.ht-bound{fill:none;stroke:var(--muted);stroke-width:1;stroke-dasharray:2 4}
+.ht-hold{fill:none;stroke:var(--ink);stroke-width:2.2}
+.ht-in{fill:none;stroke:var(--accent);stroke-width:3.4;stroke-linecap:round}
+.ht-chev{fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.ht-path{fill:none;stroke:var(--accent);stroke-width:2.4;stroke-dasharray:6 5;stroke-linecap:round}
+.ht-arrow{fill:var(--accent)}
+.ht-sl{font-family:var(--font-display);font-size:12px;font-weight:700;font-stretch:80%;letter-spacing:.08em;fill:var(--muted);text-anchor:middle;dominant-baseline:central;paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
+.ht-sl.is-on{fill:var(--ink);font-weight:850}
+.ht-inl{font-family:var(--font-mono);font-size:12px;font-weight:700;fill:var(--accent);text-anchor:middle;dominant-baseline:central;paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
+.ht-track{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 4;opacity:.55}
+.ht-disc{fill:var(--panel);fill-opacity:.6;stroke:var(--ink);stroke-width:1;stroke-dasharray:2 2.5}
+.ht-blade{stroke:var(--ink);stroke-width:1.4}
+.ht-body{fill:var(--ink)}
+.ht-boom{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.ht-fix{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.ht-fixdot{fill:var(--ink)}
+
+/* ---------- lesson tools, cards, questions ---------- */
+.tool-top{font-family:var(--font-mono);font-size:var(--s-1);color:var(--muted)}
+.tl-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center}
+.tl-row input{min-height:32px}
+.tl-out{font-family:var(--font-mono);font-weight:700;min-width:6.6ch;text-align:right;font-variant-numeric:tabular-nums}
+.tl-2{display:grid;gap:14px}
+@media (min-width:560px){.tl-2{grid-template-columns:1fr 1fr}}
+.ht select,.craft input{width:100%;min-height:44px;font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:6px;padding:8px 10px}
+.ht select:focus-visible,.craft input:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.tool .ht-entry{color:var(--c,var(--ink))}
+.tl-btns{display:flex;flex-wrap:wrap;gap:10px}
+.tl-list{padding-left:1.2em;margin:0}
+.tl-pad{padding:12px;border-bottom:1px solid var(--line)}
+.tl-pad svg{display:block;width:100%;height:auto}
+.tl-t{font-family:var(--font-body);font-size:13px;font-weight:700;fill:var(--ink)}
+.tl-m{text-anchor:middle}.tl-e{text-anchor:end}.tl-big{font-family:var(--font-mono);font-size:16px}
+.tl-halo{paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
+.tl-land{fill:var(--line)}
+.tl-dash{stroke:var(--muted);stroke-width:1.3;stroke-dasharray:4 4;fill:none}
+.tl-line{stroke:var(--ink);stroke-width:2.4;fill:none}
+.tl-act{stroke:var(--accent);stroke-width:4.5;fill:none;stroke-linecap:round}
+.tl-me{fill:var(--accent);stroke:var(--panel);stroke-width:2.5}
+.tl-fix{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.tl-ring{fill:none;stroke:var(--ink);stroke-width:2}
+.ht-fig svg.sign{border-radius:4px;max-width:360px}
+.ht-fig svg.vs-ind{max-width:220px}
+.vs-ind{display:block;width:100%;max-width:210px;margin:0 auto}
+.tl-choices{display:grid;gap:8px}
+.opt{appearance:none;-webkit-appearance:none;text-align:left;background:var(--paper);border:1.5px solid var(--line);border-radius:6px;padding:11px 14px;min-height:46px;cursor:pointer;line-height:1.35}
+.opt:hover:not([disabled]){border-color:var(--ink)}
+.opt[disabled]{cursor:default;opacity:.65}
+.opt.is-right{border-color:var(--parallel);box-shadow:inset 5px 0 0 var(--parallel);opacity:1}
+.opt.is-wrong{border-color:var(--accent);text-decoration:line-through;opacity:1}
+.ht-result .btn{justify-self:start}
+.tl-pre{overflow-wrap:anywhere}
+.craft{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 12px;align-items:center}
+.craft label{display:grid;line-height:1.1}
+.craft label b{font-family:var(--font-display);font-weight:850;font-stretch:125%;font-size:1.3rem;color:var(--accent)}
+.craft label span{font-size:.72rem;color:var(--muted)}
+.craft input.ok{border-color:var(--parallel);box-shadow:inset 5px 0 0 var(--parallel)}
+.craft input.no{border-color:var(--accent);box-shadow:inset 5px 0 0 var(--accent)}
+.fc-card{appearance:none;-webkit-appearance:none;width:100%;min-height:230px;display:grid;grid-template-rows:auto 1fr auto;gap:10px;text-align:center;background:var(--paper);border:1.5px solid var(--ink);border-radius:var(--r);padding:16px 18px;cursor:pointer}
+.fc-card.is-back{background:var(--panel);border-color:var(--accent)}
+.fc-side,.fc-hint{font-family:var(--font-display);font-size:.72rem;font-weight:750;font-stretch:85%;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.fc-card.is-back .fc-side{color:var(--accent)}
+.fc-txt{align-self:center;font-size:1.2rem;line-height:1.4;font-weight:700;text-wrap:balance}
+.fc-card.is-back .fc-txt{font-weight:400;font-size:1.12rem}
+.fc-src{min-height:1.5em;margin:0}
+.fc-btns{display:grid;grid-template-columns:52px 1fr 1fr 52px;gap:8px}
+.fc-btns .btn{padding:0 6px}
+.btn[disabled]{opacity:.4;cursor:default}
+.fc-foot{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:space-between;font-size:.92rem}
+.fc-chk{display:inline-flex;gap:8px;align-items:center;min-height:36px}.fc-chk input{width:20px;height:20px;accent-color:var(--accent)}
+.linkish{appearance:none;background:none;border:0;padding:8px 0;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.18em;cursor:pointer}
+.src{font-size:var(--s-1);color:var(--muted);border-top:1px dashed var(--line);padding-top:8px}
+.lsec div.clearance p{margin:0}
+.lc-n{font-family:var(--font-mono);font-size:.8em;color:var(--accent)}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+.pager a{border:1.5px solid var(--ink);border-radius:var(--r);padding:12px 14px;text-decoration:none;font-weight:700;line-height:1.25}
+.pager .label{display:block;margin-bottom:4px}.pager .nx{grid-column:2;text-align:right}
+.tool-list,.teach-list{list-style:none;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+@media (min-width:760px){.tool-list{grid-template-columns:1fr 1fr;column-gap:32px}}
+.tool-list a,.teach-list a{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700}
+.tool-list span,.teach-list span{color:var(--muted);font-weight:400;font-size:.88rem;text-align:right}
+#practice-root{display:grid;gap:12px;padding-bottom:24px;margin-top:10px}
+#practice-root,.fc{min-width:0}.fc select{text-overflow:ellipsis}
+.tl-tab{width:100%;border-collapse:collapse}.tl-tab th,.tl-tab td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);font-size:.96rem}.tl-tab th{width:34%;color:var(--muted);font-weight:700}
+.sv{display:grid;grid-template-columns:minmax(0,auto) minmax(40px,1fr) auto;gap:8px 12px;align-items:center;font-size:.94rem}.sv b{font-family:var(--font-mono);font-size:.86rem;text-align:right}
+.sv-b{height:12px;background:var(--line);border-radius:3px;overflow:hidden}.sv-b i{display:block;height:100%;background:var(--accent)}
+.t-by{grid-template-columns:minmax(0,1.6fr) minmax(40px,1fr) auto}
+.cl circle,.cl rect,rect.cl{fill:var(--muted);opacity:.8}.rn{stroke:var(--direct);stroke-width:2}
+.fr-c{fill:var(--direct);opacity:.38}.fr-k{fill:var(--direct);opacity:.2}.fr-d{fill:var(--teardrop);opacity:.35}
+.mt{display:flex;flex-wrap:wrap;gap:6px}.mt button{font-family:var(--font-mono);font-size:.95rem;background:var(--paper);border:1.5px solid var(--line);border-radius:5px;padding:8px 9px;min-height:42px;cursor:pointer}.mt button[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 -4px 0 var(--accent)}
+.taf{font-size:.8rem;line-height:1.5;display:grid;gap:3px}.taf div{padding:4px 8px;border-left:4px solid transparent;overflow-wrap:anywhere;color:var(--muted)}.taf .on{border-color:var(--accent);color:var(--ink);font-weight:700}.taf .ov{border-color:var(--teardrop)}
+.opt.is-picked{border-color:var(--accent);box-shadow:inset 5px 0 0 var(--accent)}
+.tgrid summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:700}.tgrid summary::before{content:"+";margin-right:8px;color:var(--accent)}.tgrid[open] summary::before{content:"\2212"}.tgrid div{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px}
+.tgrid button{min-height:42px;background:var(--paper);border:1.5px solid var(--line);border-radius:5px;font-family:var(--font-mono);font-size:.85rem;cursor:pointer}.tgrid .did{background:var(--line)}.tgrid .flg{border-color:var(--teardrop);box-shadow:inset 0 -4px 0 var(--teardrop)}.tgrid .cur{outline:2.5px solid var(--accent)}
+.t-miss{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:6px}
+.stage-h{margin:30px 0 12px;font-size:1.15rem}.lesson-card.is-test{border-style:dashed}
+[hidden]{display:none!important}
+.lc-x{display:grid;gap:16px}.tl-tab tr:last-child th,.tl-tab tr:last-child td{border-bottom:0}
+[data-lesson^=practice-test] h2{margin:28px 0 8px}[data-lesson^=practice-test] .qz h3{margin:14px 0 4px}
+
+/* ---------- footer ---------- */
+.foot{margin-top:72px;border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:var(--s-1)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+
+@media (prefers-reduced-motion: reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+@media print{
+  .bar,.emblem,.acts,#teach,.foot,.route-sec{display:none !important}
+  body{background:#fff;color:#000}
+  .section{padding-top:18px}
+}
+/* Hide resume items that aren't filled in yet. Remove class "tbd" from an item once it has real text. */
+p.tbd,li:has(>.tbd),.contact div:has(>.tbd),.block:has(>p.tbd),#contact:not(:has(dd:not(.tbd))),body:not(:has(#contact dd:not(.tbd))) a[data-scroll="contact"]{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Robert Bettis, home">
+      <svg viewBox="0 0 36 18" aria-hidden="true"><path class="bm-track" d="M9 2h18a7 7 0 0 1 0 14H9A7 7 0 0 1 9 2Z"/><path class="bm-in" d="M9 2h18"/><circle class="bm-fix" cx="27" cy="2" r="2.6"/></svg>
+      <span>R. Bettis</span>
+    </a>
+    <nav class="nav" aria-label="Site">
+      <a href="#home" data-nav="home">Resume</a>
+      <a href="#lessons" data-nav="lessons">Lessons</a>
+      <a href="#home" data-scroll="contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="view-home" class="view">
+  <div class="wrap">
+
+    <section class="hero" aria-labelledby="hero-name">
+      <p class="kicker label"><span>Helicopter pilot</span><span class="k-sep" aria-hidden="true"> · </span><span data-lb-aircraft>Robinson R22 and R44</span></p>
+      <figure class="emblem" aria-hidden="true">
+        <svg viewBox="-120 -120 240 240">
+          <g class="em-card">
+            <animateTransform attributeName="transform" type="rotate" from="34 0 0" to="0 0 0" dur="2.2s" begin="indefinite" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.16 0.84 0.24 1"/>
+            <circle r="104" class="em-ring"/>
+            <line x1="0" y1="-90" x2="0" y2="-104" class="em-tick maj"/>
+            <line x1="8.6" y1="-98.6" x2="9.1" y2="-103.6" class="em-tick"/>
+            <line x1="16.5" y1="-93.6" x2="18.1" y2="-102.4" class="em-tick"/>
+            <line x1="25.6" y1="-95.6" x2="26.9" y2="-100.5" class="em-tick"/>
+            <line x1="32.5" y1="-89.3" x2="35.6" y2="-97.7" class="em-tick"/>
+            <line x1="41.8" y1="-89.7" x2="44" y2="-94.3" class="em-tick"/>
+            <line x1="45" y1="-77.9" x2="52" y2="-90.1" class="em-tick maj"/>
+            <line x1="56.8" y1="-81.1" x2="59.7" y2="-85.2" class="em-tick"/>
+            <line x1="61.1" y1="-72.8" x2="66.8" y2="-79.7" class="em-tick"/>
+            <line x1="70" y1="-70" x2="73.5" y2="-73.5" class="em-tick"/>
+            <line x1="72.8" y1="-61.1" x2="79.7" y2="-66.8" class="em-tick"/>
+            <line x1="81.1" y1="-56.8" x2="85.2" y2="-59.7" class="em-tick"/>
+            <line x1="77.9" y1="-45" x2="90.1" y2="-52" class="em-tick maj"/>
+            <line x1="89.7" y1="-41.8" x2="94.3" y2="-44" class="em-tick"/>
+            <line x1="89.3" y1="-32.5" x2="97.7" y2="-35.6" class="em-tick"/>
+            <line x1="95.6" y1="-25.6" x2="100.5" y2="-26.9" class="em-tick"/>
+            <line x1="93.6" y1="-16.5" x2="102.4" y2="-18.1" class="em-tick"/>
+            <line x1="98.6" y1="-8.6" x2="103.6" y2="-9.1" class="em-tick"/>
+            <line x1="90" y1="-0" x2="104" y2="-0" class="em-tick maj"/>
+            <line x1="98.6" y1="8.6" x2="103.6" y2="9.1" class="em-tick"/>
+            <line x1="93.6" y1="16.5" x2="102.4" y2="18.1" class="em-tick"/>
+            <line x1="95.6" y1="25.6" x2="100.5" y2="26.9" class="em-tick"/>
+            <line x1="89.3" y1="32.5" x2="97.7" y2="35.6" class="em-tick"/>
+            <line x1="89.7" y1="41.8" x2="94.3" y2="44" class="em-tick"/>
+            <line x1="77.9" y1="45" x2="90.1" y2="52" class="em-tick maj"/>
+            <line x1="81.1" y1="56.8" x2="85.2" y2="59.7" class="em-tick"/>
+            <line x1="72.8" y1="61.1" x2="79.7" y2="66.8" class="em-tick"/>
+            <line x1="70" y1="70" x2="73.5" y2="73.5" class="em-tick"/>
+            <line x1="61.1" y1="72.8" x2="66.8" y2="79.7" class="em-tick"/>
+            <line x1="56.8" y1="81.1" x2="59.7" y2="85.2" class="em-tick"/>
+            <line x1="45" y1="77.9" x2="52" y2="90.1" class="em-tick maj"/>
+            <line x1="41.8" y1="89.7" x2="44" y2="94.3" class="em-tick"/>
+            <line x1="32.5" y1="89.3" x2="35.6" y2="97.7" class="em-tick"/>
+            <line x1="25.6" y1="95.6" x2="26.9" y2="100.5" class="em-tick"/>
+            <line x1="16.5" y1="93.6" x2="18.1" y2="102.4" class="em-tick"/>
+            <line x1="8.6" y1="98.6" x2="9.1" y2="103.6" class="em-tick"/>
+            <line x1="0" y1="90" x2="0" y2="104" class="em-tick maj"/>
+            <line x1="-8.6" y1="98.6" x2="-9.1" y2="103.6" class="em-tick"/>
+            <line x1="-16.5" y1="93.6" x2="-18.1" y2="102.4" class="em-tick"/>
+            <line x1="-25.6" y1="95.6" x2="-26.9" y2="100.5" class="em-tick"/>
+            <line x1="-32.5" y1="89.3" x2="-35.6" y2="97.7" class="em-tick"/>
+            <line x1="-41.8" y1="89.7" x2="-44" y2="94.3" class="em-tick"/>
+            <line x1="-45" y1="77.9" x2="-52" y2="90.1" class="em-tick maj"/>
+            <line x1="-56.8" y1="81.1" x2="-59.7" y2="85.2" class="em-tick"/>
+            <line x1="-61.1" y1="72.8" x2="-66.8" y2="79.7" class="em-tick"/>
+            <line x1="-70" y1="70" x2="-73.5" y2="73.5" class="em-tick"/>
+            <line x1="-72.8" y1="61.1" x2="-79.7" y2="66.8" class="em-tick"/>
+            <line x1="-81.1" y1="56.8" x2="-85.2" y2="59.7" class="em-tick"/>
+            <line x1="-77.9" y1="45" x2="-90.1" y2="52" class="em-tick maj"/>
+            <line x1="-89.7" y1="41.8" x2="-94.3" y2="44" class="em-tick"/>
+            <line x1="-89.3" y1="32.5" x2="-97.7" y2="35.6" class="em-tick"/>
+            <line x1="-95.6" y1="25.6" x2="-100.5" y2="26.9" class="em-tick"/>
+            <line x1="-93.6" y1="16.5" x2="-102.4" y2="18.1" class="em-tick"/>
+            <line x1="-98.6" y1="8.6" x2="-103.6" y2="9.1" class="em-tick"/>
+            <line x1="-90" y1="0" x2="-104" y2="0" class="em-tick maj"/>
+            <line x1="-98.6" y1="-8.6" x2="-103.6" y2="-9.1" class="em-tick"/>
+            <line x1="-93.6" y1="-16.5" x2="-102.4" y2="-18.1" class="em-tick"/>
+            <line x1="-95.6" y1="-25.6" x2="-100.5" y2="-26.9" class="em-tick"/>
+            <line x1="-89.3" y1="-32.5" x2="-97.7" y2="-35.6" class="em-tick"/>
+            <line x1="-89.7" y1="-41.8" x2="-94.3" y2="-44" class="em-tick"/>
+            <line x1="-77.9" y1="-45" x2="-90.1" y2="-52" class="em-tick maj"/>
+            <line x1="-81.1" y1="-56.8" x2="-85.2" y2="-59.7" class="em-tick"/>
+            <line x1="-72.8" y1="-61.1" x2="-79.7" y2="-66.8" class="em-tick"/>
+            <line x1="-70" y1="-70" x2="-73.5" y2="-73.5" class="em-tick"/>
+            <line x1="-61.1" y1="-72.8" x2="-66.8" y2="-79.7" class="em-tick"/>
+            <line x1="-56.8" y1="-81.1" x2="-59.7" y2="-85.2" class="em-tick"/>
+            <line x1="-45" y1="-77.9" x2="-52" y2="-90.1" class="em-tick maj"/>
+            <line x1="-41.8" y1="-89.7" x2="-44" y2="-94.3" class="em-tick"/>
+            <line x1="-32.5" y1="-89.3" x2="-35.6" y2="-97.7" class="em-tick"/>
+            <line x1="-25.6" y1="-95.6" x2="-26.9" y2="-100.5" class="em-tick"/>
+            <line x1="-16.5" y1="-93.6" x2="-18.1" y2="-102.4" class="em-tick"/>
+            <line x1="-8.6" y1="-98.6" x2="-9.1" y2="-103.6" class="em-tick"/>
+            <text class="em-num card" transform="rotate(0) translate(0,-79)">N</text>
+            <text class="em-num" transform="rotate(30) translate(0,-79)">3</text>
+            <text class="em-num" transform="rotate(60) translate(0,-79)">6</text>
+            <text class="em-num card" transform="rotate(90) translate(0,-79)">E</text>
+            <text class="em-num" transform="rotate(120) translate(0,-79)">12</text>
+            <text class="em-num" transform="rotate(150) translate(0,-79)">15</text>
+            <text class="em-num card" transform="rotate(180) translate(0,-79)">S</text>
+            <text class="em-num" transform="rotate(210) translate(0,-79)">21</text>
+            <text class="em-num" transform="rotate(240) translate(0,-79)">24</text>
+            <text class="em-num card" transform="rotate(270) translate(0,-79)">W</text>
+            <text class="em-num" transform="rotate(300) translate(0,-79)">30</text>
+            <text class="em-num" transform="rotate(330) translate(0,-79)">33</text>
+            <path id="em-hold" d="M-44,-22 L36,-22 A22,22 0 0 1 36,22 L-44,22 A22,22 0 0 1 -44,-22 Z" class="em-hold"/>
+            <path d="M-44,-22 L36,-22" class="em-in"/>
+            <path d="M36,-31 L44,-17 L28,-17 Z" class="em-fix"/>
+            <circle r="5" class="em-dot" transform="translate(-4,-22)">
+              <animateMotion dur="16s" repeatCount="indefinite" begin="indefinite"><mpath xlink:href="#em-hold"/></animateMotion>
+            </circle>
+          </g>
+          <path d="M0,-108 L-7,-119 L7,-119 Z" class="em-lubber"/>
+        </svg>
+      </figure>
+      <h1 class="name" id="hero-name"><span>Robert</span> <span>Bettis</span></h1>
+      <p class="lede">Private pilot since August 2026, now working on my instrument rating in the R44, then commercial, CFI and CFII. The lessons here are the ones I'll teach from.</p>
+      <div class="acts">
+        <a class="btn btn-primary" href="#home" data-scroll="resume">View resume</a>
+        <a class="btn" href="#lessons">Lessons for students</a>
+      </div>
+    </section>
+
+    <section class="route-sec" aria-labelledby="route-h">
+      <div class="route-head">
+        <h2 id="route-h" class="label">Career flight plan</h2>
+        <p class="route-active">ACTIVE LEG · PVT → IR</p>
+      </div>
+      <ol class="route">
+        <li class="leg-active">
+          <svg class="wp-sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 22 20H2Z" class="sym-done"/></svg>
+          <span class="wp-code">PVT</span>
+          <span class="wp-name">Private Pilot</span>
+          <span class="pill pill-done">Complete</span>
+        </li>
+        <li class="is-now">
+          <svg class="wp-sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 22 20H2Z" class="sym-now"/></svg>
+          <span class="wp-code">IR</span>
+          <span class="wp-name">Instrument Rating</span>
+          <span class="pill pill-now">In training</span>
+        </li>
+        <li>
+          <svg class="wp-sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 21 19.5H3Z" class="sym-plan"/></svg>
+          <span class="wp-code">CPL</span>
+          <span class="wp-name">Commercial Pilot</span>
+          <span class="pill pill-plan">Planned</span>
+        </li>
+        <li>
+          <svg class="wp-sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 21 19.5H3Z" class="sym-plan"/></svg>
+          <span class="wp-code">CFI</span>
+          <span class="wp-name">Flight Instructor</span>
+          <span class="pill pill-plan">Planned</span>
+        </li>
+        <li>
+          <svg class="wp-sym" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 21 19.5H3Z" class="sym-plan"/></svg>
+          <span class="wp-code">CFII</span>
+          <span class="wp-name">Instrument Instructor</span>
+          <span class="pill pill-plan">Planned</span>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" id="resume" aria-labelledby="resume-h">
+      <div class="sec-head">
+        <h2 id="resume-h">Resume</h2>
+        <p class="mono small muted">Updated Dec 2026</p>
+      </div>
+      <div class="resume">
+        <div class="block span-7">
+          <h3>Summary</h3>
+          <p class="summary">Private helicopter pilot trained in the Robinson R22, now working on the instrument rating in the R44. Building toward commercial and flight instructor certificates, with the goal of teaching students as a CFI and CFII.</p>
+          <h3 class="mt">Flight training</h3>
+          <ol class="timeline">
+            <li>
+              <p class="when">2026 – present</p>
+              <p><b>Instrument Rating, Helicopter</b></p>
+              <p class="tbd">Flight school, city, state</p>
+              <p>Instrument training in the Robinson R44 and the simulator.</p>
+            </li>
+            <li>
+              <p class="when">Jul 2025 – Aug 2026</p>
+              <p><b>Private Pilot, Rotorcraft-Helicopter</b></p>
+              <p class="tbd">Flight school, city, state</p>
+              <p>Trained in the Robinson R22. Earned the certificate in August 2026.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="block span-5">
+          <h3>Certificates and ratings</h3>
+          <ul class="certs">
+            <li><span class="cert-name">Private Pilot</span><span class="cert-sub">Rotorcraft-Helicopter · Aug 2026</span><span class="pill pill-done">Held</span></li>
+            <li><span class="cert-name">Instrument Rating</span><span class="cert-sub">Helicopter</span><span class="pill pill-now">In training</span></li>
+            <li><span class="cert-name">Commercial Pilot</span><span class="cert-sub">Rotorcraft-Helicopter</span><span class="pill pill-plan">Planned</span></li>
+            <li><span class="cert-name">Flight Instructor (CFI)</span><span class="cert-sub">Rotorcraft-Helicopter</span><span class="pill pill-plan">Planned</span></li>
+            <li><span class="cert-name">Instrument Instructor (CFII)</span><span class="cert-sub">Instrument-Helicopter</span><span class="pill pill-plan">Planned</span></li>
+            <li><span class="cert-name">SFAR 73 awareness training</span><span class="cert-sub">Required to fly the Robinson R22 and R44</span><span class="pill pill-done">Complete</span></li>
+            <li><span class="cert-name">FAA medical certificate</span><span class="cert-sub tbd">Class and date</span></li>
+          </ul>
+        </div>
+        <div class="block span-12">
+          <div class="block-head">
+            <h3>Flight time</h3>
+            <p class="small muted">From my logbook, updated <time data-lb="asOf" datetime="2026-12-09">Dec 9, 2026</time></p>
+          </div>
+          <dl class="logbook">
+            <div><dt>Total time</dt><dd data-lb="total">96.4</dd></div>
+            <div><dt>Pilot in command</dt><dd data-lb="pic">21.5</dd></div>
+            <div><dt>Dual received</dt><dd data-lb="dual">91.6</dd></div>
+            <div><dt>Solo</dt><dd data-lb="solo">10.3</dd></div>
+            <div><dt>Cross-country</dt><dd data-lb="xc">10.4</dd></div>
+            <div><dt>Night</dt><dd data-lb="night">4.5</dd></div>
+            <div><dt>Simulated instrument</dt><dd data-lb="siminst">13.4</dd></div>
+            <div><dt>Sim / ATD</dt><dd data-lb="atd">7.5</dd></div>
+            <div><dt>Robinson R22</dt><dd data-lb="r22">85.6</dd></div>
+            <div><dt>Robinson R44</dt><dd data-lb="r44">10.8</dd></div>
+          </dl>
+        </div>
+        <div class="block span-6">
+          <h3>Aircraft flown</h3>
+          <ul class="tags"><li>Robinson R22</li><li data-lb-show="r44">Robinson R44</li></ul>
+        </div>
+        <div class="block span-6">
+          <h3>Experience and education</h3>
+          <p class="tbd">Add work history and education.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="teach" aria-labelledby="teach-h">
+      <div class="sec-head">
+        <h2 id="teach-h">Lessons</h2>
+        <a href="#lessons">All lessons</a>
+      </div>
+      <div class="teach">
+        <p class="summary">Twenty-one ground lessons and four practice tests for the instrument-helicopter rating, written for the students I'll teach. Each one has interactive tools, flash cards, practice questions and an instructor's lesson plan, with links to the FAA source.</p>
+        <ol class="teach-list"><li><a href="#r44-transition">R44 Transition<span>II.A</span></a></li><li><a href="#flight-instruments">IFR Flight Instruments<span>II.B</span></a></li><li><a href="#attitude-instrument-flying">Attitude Instrument Flying<span>IV.A</span></a></li><li><a href="#preflight-partial-panel">Instrument Checks, Partial Panel and Unusual Attitudes<span>II.C · IV.B · VII.C</span></a></li><li><a href="#radio-navigation">Radio Navigation<span>V.A · II.B</span></a></li><li><a href="#en-route">En Route Procedures<span>V.B</span></a></li><li><a href="#departures-arrivals">Departure and Arrival Procedures<span>V.B</span></a></li><li><a href="#holding-procedures">Holding Procedures<span>III.B</span></a></li><li><a href="#flight-plans-clearances">IFR Flight Plans and Clearances<span>III.A</span></a></li><li><a href="#airport-signs-regulations">Airport Signs, Lights and IFR Rules<span>I.A</span></a></li><li><a href="#instrument-approaches">Instrument Approach Procedures<span>VI.A–D</span></a></li><li><a href="#vor-approaches">VOR Approaches and DME Arcs<span>VI.A · V.A</span></a></li><li><a href="#gps-approaches">GPS Approaches<span>VI.A</span></a></li><li><a href="#precision-approaches">Precision Approaches: ILS and LPV<span>VI.B</span></a></li><li><a href="#ifr-emergencies">IFR Emergencies and Radio Failure<span>VII.A · VII.C</span></a></li><li><a href="#ifr-cross-country">IFR Cross-Country Planning<span>I.C</span></a></li><li><a href="#adm-aeromedical">Decisions, Resources and Your Body<span>All tasks (risk management)</span></a></li><li><a href="#weather-theory">Weather Theory<span>I.B</span></a></li><li><a href="#fronts-hazards">Air Masses, Fronts and Weather Hazards<span>I.B</span></a></li><li><a href="#observed-weather">Weather Reports: What Is Happening Now<span>I.B</span></a></li><li><a href="#forecast-weather">Weather Forecasts: What Is Coming<span>I.B</span></a></li></ol>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-h">
+      <div class="sec-head"><h2 id="contact-h">Contact</h2></div>
+      <dl class="contact">
+        <div><dt>Email</dt><dd class="tbd">Add email address</dd></div>
+        <div><dt>Phone</dt><dd class="tbd">Add phone number</dd></div>
+        <div><dt>Based in</dt><dd class="tbd">Add city and state</dd></div>
+        <div><dt>LinkedIn</dt><dd class="tbd">Optional</dd></div>
+      </dl>
+    </section>
+
+  </div>
+</main>
+
+<main id="view-lessons" class="view" hidden>
+  <div class="wrap">
+    <section class="page-head" aria-labelledby="lib-h">
+      <p class="label">For students</p>
+      <h1 class="page-title" id="lib-h">Lessons</h1>
+      <p class="lede">Ground lessons for helicopter students, organized by certificate and ACS task. Each one starts from zero and has the material, interactive tools, flash cards, practice questions and a lesson plan for the instructor. Every section tells you where to look it up in the FAA's own books.</p>
+      <p class="notice">These are study aids. Use them with instruction from a CFI and the current FAA publications.</p>
+    </section>
+    <ol class="howto" aria-label="How to use a lesson">
+      <li><b>Read</b> the lesson and its references.</li>
+      <li><b>Drill</b> until the answers are automatic.</li>
+      <li><b>Chair-fly</b> it out loud, radio calls included.</li>
+      <li><b>Fly</b> it in the sim, then the helicopter.</li>
+    </ol>
+    <section class="track" aria-labelledby="track-ir">
+      <div class="track-head">
+        <h2 id="track-ir">Instrument Rating, Helicopter</h2>
+        <p class="mono small muted">FAA-S-ACS-14</p>
+      </div>
+      <h3 class="stage-h">Stage 1: Instruments, navigation and the system</h3><ul class="lesson-grid"><li><a class="lesson-card" href="#r44-transition"><dl class="strip"><div><dt>ACS</dt><dd>II.A</dd></div><div><dt>Ground</dt><dd>2.0 h</dd></div><div><dt>Sim</dt><dd>None</dd></div><div><dt>Flight</dt><dd>See SFAR 73</dd></div></dl><h3 class="lc-title"><span class="lc-n">1</span> R44 Transition</h3><p>The rules, numbers and systems you need before you fly the R44. Includes an SFAR 73 checker and a rotor RPM gauge.</p><span class="lc-go">48 cards · 6 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#flight-instruments"><dl class="strip"><div><dt>ACS</dt><dd>II.B</dd></div><div><dt>Ground</dt><dd>2.5 h</dd></div><div><dt>Sim</dt><dd>0.5 h</dd></div><div><dt>Flight</dt><dd>None</dd></div></dl><h3 class="lc-title"><span class="lc-n">2</span> IFR Flight Instruments</h3><p>How each instrument works, how it lies to you, and what IFR requires. Includes a pitot-static failure tool and an altimeter tool.</p><span class="lc-go">42 cards · 10 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#attitude-instrument-flying"><dl class="strip"><div><dt>ACS</dt><dd>IV.A</dd></div><div><dt>Ground</dt><dd>1.5 h</dd></div><div><dt>Sim</dt><dd>2.0 h</dd></div><div><dt>Flight</dt><dd>3.0 h</dd></div></dl><h3 class="lc-title"><span class="lc-n">3</span> Attitude Instrument Flying</h3><p>Scan, understand, control. Which instrument matters most in each maneuver, and the math for clean turns.</p><span class="lc-go">33 cards · 9 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#preflight-partial-panel"><dl class="strip"><div><dt>ACS</dt><dd>II.C · IV.B · VII.C</dd></div><div><dt>Ground</dt><dd>2.0 h</dd></div><div><dt>Sim</dt><dd>1.5 h</dd></div><div><dt>Flight</dt><dd>2.0 h</dd></div></dl><h3 class="lc-title"><span class="lc-n">4</span> Instrument Checks, Partial Panel and Unusual Attitudes</h3><p>Check the instruments before you trust them, fly without the ones that fail, and recover when the attitude goes wrong.</p><span class="lc-go">35 cards · 8 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#radio-navigation"><dl class="strip"><div><dt>ACS</dt><dd>V.A · II.B</dd></div><div><dt>Ground</dt><dd>2.0 h</dd></div><div><dt>Sim</dt><dd>1.0 h</dd></div><div><dt>Flight</dt><dd>1.0 h</dd></div></dl><h3 class="lc-title"><span class="lc-n">5</span> Radio Navigation</h3><p>VOR, DME, NDB, GPS and transponder: what each one tells you and when not to trust it.</p><span class="lc-go">37 cards · 8 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#en-route"><dl class="strip"><div><dt>ACS</dt><dd>V.B</dd></div><div><dt>Ground</dt><dd>1.5 h</dd></div><div><dt>Sim</dt><dd>0.5 h</dd></div><div><dt>Flight</dt><dd>1.0 h</dd></div></dl><h3 class="lc-title"><span class="lc-n">6</span> En Route Procedures</h3><p>Read a low altitude chart, know how low you can fly, change over between VORs and make the right reports. Includes an altitude tool.</p><span class="lc-go">43 cards · 10 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#departures-arrivals"><dl class="strip"><div><dt>ACS</dt><dd>V.B</dd></div><div><dt>Ground</dt><dd>1.5 h</dd></div><div><dt>Sim</dt><dd>0.5 h</dd></div><div><dt>Flight</dt><dd>1.0 h</dd></div></dl><h3 class="lc-title"><span class="lc-n">7</span> Departure and Arrival Procedures</h3><p>Leave the airport clear of obstacles and arrive on a published route. Includes a climb gradient calculator.</p><span class="lc-go">33 cards · 8 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card is-test" href="#practice-test-1"><h3 class="lc-title"><span class="lc-n">8</span> Practice Test 1</h3><p>Cumulative. Covers Lessons 1 to 7.</p><span class="lc-go">25 questions · 50 minutes <span aria-hidden="true">→</span></span></a></li></ul><h3 class="stage-h">Stage 2: Holds, clearances and approaches</h3><ul class="lesson-grid"><li><a class="lesson-card" href="#holding-procedures"><dl class="strip"><div><dt>ACS</dt><dd>III.B</dd></div><div><dt>Ground</dt><dd>1.5 h</dd></div><div><dt>Sim</dt><dd>1.0 h</dd></div><div><dt>Flight</dt><dd>1.0 h</dd></div></dl><h3 class="lc-title"><span class="lc-n">9</span> Holding Procedures</h3><p>Clearances, entries, timing and wind correction, reports and lost comms. Includes an entry trainer and a wind corrector.</p><span class="lc-go">38 cards · 7 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#flight-plans-clearances"><dl class="strip"><div><dt>ACS</dt><dd>III.A</dd></div><div><dt>Ground</dt><dd>1.5 h</dd></div><div><dt>Sim</dt><dd>0.5 h</dd></div><div><dt>Flight</dt><dd>In use</dd></div></dl><h3 class="lc-title"><span class="lc-n">10</span> IFR Flight Plans and Clearances</h3><p>When you need a flight plan and clearance, how to copy one, and what release and void times mean. Includes a clearance-copying trainer.</p><span class="lc-go">37 cards · 12 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#airport-signs-regulations"><dl class="strip"><div><dt>ACS</dt><dd>I.A</dd></div><div><dt>Ground</dt><dd>2.0 h</dd></div><div><dt>Sim</dt><dd>—</dd></div><div><dt>Flight</dt><dd>In use</dd></div></dl><h3 class="lc-title"><span class="lc-n">11</span> Airport Signs, Lights and IFR Rules</h3><p>Signs, markings and lights, plus the rules for being legal: currency, the rating, special VFR and required equipment. Three tools.</p><span class="lc-go">44 cards · 11 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#instrument-approaches"><dl class="strip"><div><dt>ACS</dt><dd>VI.A–D</dd></div><div><dt>Ground</dt><dd>3.0 h</dd></div><div><dt>Sim</dt><dd>1.0 h</dd></div><div><dt>Flight</dt><dd>1.0 h</dd></div></dl><h3 class="lc-title"><span class="lc-n">12</span> Instrument Approach Procedures</h3><p>Approach segments, reading and briefing a chart, helicopter minimums, and when you may leave the MDA or DA. Two tools and the biggest card set.</p><span class="lc-go">297 cards · 6 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#vor-approaches"><dl class="strip"><div><dt>ACS</dt><dd>VI.A · V.A</dd></div><div><dt>Ground</dt><dd>1.5 h</dd></div><div><dt>Sim</dt><dd>1.0 h</dd></div><div><dt>Flight</dt><dd>1.0 h</dd></div></dl><h3 class="lc-title"><span class="lc-n">13</span> VOR Approaches and DME Arcs</h3><p>How a VOR approach works, three ways to find the missed approach point, and flying a DME arc. Includes a VOR simulator and an approach timer.</p><span class="lc-go">37 cards · 7 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card is-test" href="#practice-test-2"><h3 class="lc-title"><span class="lc-n">14</span> Practice Test 2</h3><p>Cumulative. Covers Lessons 1 to 13.</p><span class="lc-go">40 questions · 80 minutes <span aria-hidden="true">→</span></span></a></li></ul><h3 class="stage-h">Stage 3: Precision approaches, emergencies and planning</h3><ul class="lesson-grid"><li><a class="lesson-card" href="#gps-approaches"><dl class="strip"><div><dt>ACS</dt><dd>VI.A</dd></div><div><dt>Ground</dt><dd>1.5 h</dd></div><div><dt>Sim</dt><dd>1.0 h</dd></div><div><dt>Flight</dt><dd>1.0 h</dd></div></dl><h3 class="lc-title"><span class="lc-n">15</span> GPS Approaches</h3><p>Lines of minimums, terminal arrival areas, loading the approach, CDI scaling and the missed approach. Two tools built around Prescott.</p><span class="lc-go">43 cards · 6 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#precision-approaches"><dl class="strip"><div><dt>ACS</dt><dd>VI.B</dd></div><div><dt>Ground</dt><dd>1.5 h</dd></div><div><dt>Sim</dt><dd>1.0 h</dd></div><div><dt>Flight</dt><dd>1.5 h</dd></div></dl><h3 class="lc-title"><span class="lc-n">16</span> Precision Approaches: ILS and LPV</h3><p>Follow a localizer and a glide slope to a decision altitude, and see how LPV compares. Includes an ILS simulator.</p><span class="lc-go">34 cards · 7 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#ifr-emergencies"><dl class="strip"><div><dt>ACS</dt><dd>VII.A · VII.C</dd></div><div><dt>Ground</dt><dd>1.5 h</dd></div><div><dt>Sim</dt><dd>1.0 h</dd></div><div><dt>Flight</dt><dd>1.0 h</dd></div></dl><h3 class="lc-title"><span class="lc-n">17</span> IFR Emergencies and Radio Failure</h3><p>What to do when the radios, the electrics, the engine or the weather let you down. Includes a lost-communications trainer.</p><span class="lc-go">38 cards · 9 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#ifr-cross-country"><dl class="strip"><div><dt>ACS</dt><dd>I.C</dd></div><div><dt>Ground</dt><dd>2.0 h</dd></div><div><dt>Sim</dt><dd>1.0 h</dd></div><div><dt>Flight</dt><dd>3.0 h</dd></div></dl><h3 class="lc-title"><span class="lc-n">18</span> IFR Cross-Country Planning</h3><p>Plan a whole IFR trip in a sensible order: weather, route, altitude, fuel, alternate, paperwork. Includes a fuel planner.</p><span class="lc-go">27 cards · 6 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#adm-aeromedical"><dl class="strip"><div><dt>ACS</dt><dd>All tasks (risk management)</dd></div><div><dt>Ground</dt><dd>2.0 h</dd></div><div><dt>Sim</dt><dd>0.5 h</dd></div><div><dt>Flight</dt><dd>None</dd></div></dl><h3 class="lc-title"><span class="lc-n">19</span> Decisions, Resources and Your Body</h3><p>Why good pilots make bad choices, and why your inner ear can't be trusted in cloud. Includes two scenario games.</p><span class="lc-go">40 cards · 7 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card is-test" href="#practice-test-3"><h3 class="lc-title"><span class="lc-n">20</span> Practice Test 3</h3><p>Cumulative. Covers Lessons 1 to 19.</p><span class="lc-go">50 questions · 100 minutes <span aria-hidden="true">→</span></span></a></li></ul><h3 class="stage-h">Stage 4: Weather and the final test</h3><ul class="lesson-grid"><li><a class="lesson-card" href="#weather-theory"><dl class="strip"><div><dt>ACS</dt><dd>I.B</dd></div><div><dt>Ground</dt><dd>2.5 h</dd></div><div><dt>Sim</dt><dd>None</dd></div><div><dt>Flight</dt><dd>None</dd></div></dl><h3 class="lc-title"><span class="lc-n">21</span> Weather Theory</h3><p>Heat, pressure, wind, moisture and stability: why the weather happens. Includes cloud base and stability tools.</p><span class="lc-go">39 cards · 8 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#fronts-hazards"><dl class="strip"><div><dt>ACS</dt><dd>I.B</dd></div><div><dt>Ground</dt><dd>2.5 h</dd></div><div><dt>Sim</dt><dd>None</dd></div><div><dt>Flight</dt><dd>None</dd></div></dl><h3 class="lc-title"><span class="lc-n">22</span> Air Masses, Fronts and Weather Hazards</h3><p>What each front brings, and how to stay away from thunderstorms, ice, wind shear and turbulence.</p><span class="lc-go">42 cards · 9 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#observed-weather"><dl class="strip"><div><dt>ACS</dt><dd>I.B</dd></div><div><dt>Ground</dt><dd>2.0 h</dd></div><div><dt>Sim</dt><dd>None</dd></div><div><dt>Flight</dt><dd>None</dd></div></dl><h3 class="lc-title"><span class="lc-n">23</span> Weather Reports: What Is Happening Now</h3><p>Read METARs, pilot reports, radar, satellite and surface charts. Tap a real-looking METAR to decode it.</p><span class="lc-go">39 cards · 7 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card" href="#forecast-weather"><dl class="strip"><div><dt>ACS</dt><dd>I.B</dd></div><div><dt>Ground</dt><dd>2.0 h</dd></div><div><dt>Sim</dt><dd>None</dd></div><div><dt>Flight</dt><dd>None</dd></div></dl><h3 class="lc-title"><span class="lc-n">24</span> Weather Forecasts: What Is Coming</h3><p>TAFs, the graphical forecast, AIRMETs, SIGMETs and outlooks. Slide through a TAF hour by hour.</p><span class="lc-go">35 cards · 9 questions <span aria-hidden="true">→</span></span></a></li><li><a class="lesson-card is-test" href="#practice-test-4"><h3 class="lc-title"><span class="lc-n">25</span> Final Practice Test</h3><p>Cumulative. Covers every lesson, weather included.</p><span class="lc-go">60 questions · 120 minutes <span aria-hidden="true">→</span></span></a></li></ul>
+    </section>
+    <section class="track" aria-labelledby="track-tools"><div class="track-head"><h2 id="track-tools">Practice tools</h2><p class="mono small muted">Jump straight in</p></div><ul class="tool-list"><li><a href="#practice">All flash cards and questions<span>1061 cards · 170 questions</span></a></li><li><a href="#r44-transition" data-scroll="w-sfar-check">Can I be PIC of an R44?<span>R44 Transition</span></a></li><li><a href="#r44-transition" data-scroll="w-rotor-rpm">Rotor RPM gauge<span>R44 Transition</span></a></li><li><a href="#flight-instruments" data-scroll="w-pitot-static">Blocked pitot or static<span>IFR Flight Instruments</span></a></li><li><a href="#flight-instruments" data-scroll="w-altimeter-error">Altimeter error<span>IFR Flight Instruments</span></a></li><li><a href="#attitude-instrument-flying" data-scroll="w-primary-instruments">Primary instruments<span>Attitude Instrument Flying</span></a></li><li><a href="#attitude-instrument-flying" data-scroll="w-turn-math">Plan the turn<span>Attitude Instrument Flying</span></a></li><li><a href="#preflight-partial-panel" data-scroll="w-partial-panel">Fail an instrument<span>Instrument Checks, Partial Panel and Unusual Attitudes</span></a></li><li><a href="#preflight-partial-panel" data-scroll="w-compass-turns">Compass turns<span>Instrument Checks, Partial Panel and Unusual Attitudes</span></a></li><li><a href="#radio-navigation" data-scroll="w-service-volume">VOR range<span>Radio Navigation</span></a></li><li><a href="#radio-navigation" data-scroll="w-dme-slant">DME slant range<span>Radio Navigation</span></a></li><li><a href="#en-route" data-scroll="w-altitude-floor">How low can I fly?<span>En Route Procedures</span></a></li><li><a href="#departures-arrivals" data-scroll="w-climb-gradient">Can I make the climb?<span>Departure and Arrival Procedures</span></a></li><li><a href="#holding-procedures" data-scroll="w-hold-trainer">Hold entry trainer<span>Holding Procedures</span></a></li><li><a href="#holding-procedures" data-scroll="w-hold-timing">Hold wind corrector<span>Holding Procedures</span></a></li><li><a href="#flight-plans-clearances" data-scroll="w-clearance-trainer">Copy the clearance<span>IFR Flight Plans and Clearances</span></a></li><li><a href="#flight-plans-clearances" data-scroll="w-alternate-check">Do I need an alternate?<span>IFR Flight Plans and Clearances</span></a></li><li><a href="#airport-signs-regulations" data-scroll="w-sign-spotter">Sign and marking spotter<span>Airport Signs, Lights and IFR Rules</span></a></li><li><a href="#airport-signs-regulations" data-scroll="w-runway-lights">Runway lights<span>Airport Signs, Lights and IFR Rules</span></a></li><li><a href="#airport-signs-regulations" data-scroll="w-currency-check">Am I instrument current?<span>Airport Signs, Lights and IFR Rules</span></a></li><li><a href="#instrument-approaches" data-scroll="w-approach-explorer">Approach segments<span>Instrument Approach Procedures</span></a></li><li><a href="#instrument-approaches" data-scroll="w-heli-minimums">Helicopter visibility<span>Instrument Approach Procedures</span></a></li><li><a href="#vor-approaches" data-scroll="w-vor-sim">VOR simulator<span>VOR Approaches and DME Arcs</span></a></li><li><a href="#vor-approaches" data-scroll="w-approach-timer">Time to the missed approach point<span>VOR Approaches and DME Arcs</span></a></li><li><a href="#gps-approaches" data-scroll="w-taa-explorer">Arrive at Prescott<span>GPS Approaches</span></a></li><li><a href="#gps-approaches" data-scroll="w-cdi-scale">CDI scale<span>GPS Approaches</span></a></li><li><a href="#precision-approaches" data-scroll="w-ils-sim">ILS simulator<span>Precision Approaches: ILS and LPV</span></a></li><li><a href="#ifr-emergencies" data-scroll="w-lost-comm">Lost communications<span>IFR Emergencies and Radio Failure</span></a></li><li><a href="#ifr-cross-country" data-scroll="w-ifr-fuel">Helicopter IFR fuel<span>IFR Cross-Country Planning</span></a></li><li><a href="#adm-aeromedical" data-scroll="w-attitude-spotter">Name the attitude<span>Decisions, Resources and Your Body</span></a></li><li><a href="#adm-aeromedical" data-scroll="w-illusion-spotter">Name the illusion<span>Decisions, Resources and Your Body</span></a></li><li><a href="#weather-theory" data-scroll="w-cloud-base">Cloud bases<span>Weather Theory</span></a></li><li><a href="#weather-theory" data-scroll="w-stability">Stable or unstable?<span>Weather Theory</span></a></li><li><a href="#fronts-hazards" data-scroll="w-front-explorer">Fly through a front<span>Air Masses, Fronts and Weather Hazards</span></a></li><li><a href="#fronts-hazards" data-scroll="w-icing-type">What kind of ice?<span>Air Masses, Fronts and Weather Hazards</span></a></li><li><a href="#observed-weather" data-scroll="w-metar-decoder">Decode a METAR<span>Weather Reports: What Is Happening Now</span></a></li><li><a href="#observed-weather" data-scroll="w-flight-category">Flight category<span>Weather Reports: What Is Happening Now</span></a></li><li><a href="#forecast-weather" data-scroll="w-taf-reader">Slide through a TAF<span>Weather Forecasts: What Is Coming</span></a></li></ul></section>
+  </div>
+</main>
+
+<main id="view-practice" class="view" hidden><div class="wrap"><section class="page-head"><p class="crumbs"><a href="#lessons">Lessons</a></p><h1 class="page-title">Practice</h1><p class="lede">Every flash card and question from all the lessons. Pick a deck, or mix them all before a stage check or the knowledge test.</p></section><div id="practice-root" class="lesson-content"></div></div></main>
+
+<main id="view-lesson" class="view" hidden>
+  <div class="wrap" id="lesson-root"></div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>© 2026 Robert Bettis</p>
+    <p>Lessons are study aids. Fly with a CFI and current FAA publications.</p>
+  </div>
+</footer>
+
+<script src="assets/hold-trainer.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/tools-2.js"></script>
+<script>
+(function () {
+  'use strict';
+  var views = { home: document.getElementById('view-home'), lessons: document.getElementById('view-lessons'), lesson: document.getElementById('view-lesson'), practice: document.getElementById('view-practice') };
+  var LESSONS = {"r44-transition": "lessons/r44-transition.html", "flight-instruments": "lessons/flight-instruments.html", "attitude-instrument-flying": "lessons/attitude-instrument-flying.html", "preflight-partial-panel": "lessons/preflight-partial-panel.html", "radio-navigation": "lessons/radio-navigation.html", "en-route": "lessons/en-route.html", "departures-arrivals": "lessons/departures-arrivals.html", "holding-procedures": "lessons/holding-procedures.html", "flight-plans-clearances": "lessons/flight-plans-clearances.html", "airport-signs-regulations": "lessons/airport-signs-regulations.html", "instrument-approaches": "lessons/instrument-approaches.html", "vor-approaches": "lessons/vor-approaches.html", "gps-approaches": "lessons/gps-approaches.html", "precision-approaches": "lessons/precision-approaches.html", "ifr-emergencies": "lessons/ifr-emergencies.html", "ifr-cross-country": "lessons/ifr-cross-country.html", "adm-aeromedical": "lessons/adm-aeromedical.html", "weather-theory": "lessons/weather-theory.html", "fronts-hazards": "lessons/fronts-hazards.html", "observed-weather": "lessons/observed-weather.html", "forecast-weather": "lessons/forecast-weather.html", "practice-test-1": "lessons/practice-test-1.html", "practice-test-2": "lessons/practice-test-2.html", "practice-test-3": "lessons/practice-test-3.html", "practice-test-4": "lessons/practice-test-4.html"};
+  var TITLES = {"r44-transition": "R44 Transition", "flight-instruments": "IFR Flight Instruments", "attitude-instrument-flying": "Attitude Instrument Flying", "preflight-partial-panel": "Instrument Checks, Partial Panel and Unusual Attitudes", "radio-navigation": "Radio Navigation", "en-route": "En Route Procedures", "departures-arrivals": "Departure and Arrival Procedures", "holding-procedures": "Holding Procedures", "flight-plans-clearances": "IFR Flight Plans and Clearances", "airport-signs-regulations": "Airport Signs, Lights and IFR Rules", "instrument-approaches": "Instrument Approach Procedures", "vor-approaches": "VOR Approaches and DME Arcs", "gps-approaches": "GPS Approaches", "precision-approaches": "Precision Approaches: ILS and LPV", "ifr-emergencies": "IFR Emergencies and Radio Failure", "ifr-cross-country": "IFR Cross-Country Planning", "adm-aeromedical": "Decisions, Resources and Your Body", "weather-theory": "Weather Theory", "fronts-hazards": "Air Masses, Fronts and Weather Hazards", "observed-weather": "Weather Reports: What Is Happening Now", "forecast-weather": "Weather Forecasts: What Is Coming"};
+  var cache = {};
+  var pending = null;
+  var spy = null;
+  var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var behavior = reduced ? 'auto' : 'smooth';
+
+  function here() { return decodeURIComponent(location.hash.replace(/^#/, '')); }
+  function viewFor(name) { return LESSONS[name] ? 'lesson' : name === 'lessons' || name === 'practice' ? name : 'home'; }
+
+  function show(view) {
+    Object.keys(views).forEach(function (k) { views[k].hidden = k !== view; });
+    document.querySelectorAll('[data-nav]').forEach(function (a) {
+      var on = a.dataset.nav === view || ((view === 'lesson' || view === 'practice') && a.dataset.nav === 'lessons');
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+  }
+  function scrollToId(id) {
+    var el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: behavior, block: 'start' });
+  }
+  function settle() {
+    if (pending) { var id = pending; pending = null; requestAnimationFrame(function () { scrollToId(id); }); }
+    else window.scrollTo(0, 0);
+  }
+
+  function route() {
+    var name = here();
+    var view = viewFor(name);
+    show(view);
+    if (view === 'practice') openPractice();
+    if (view === 'lesson') openLesson(name); else settle();
+  }
+
+  function openLesson(slug) {
+    var root = document.getElementById('lesson-root');
+    if (root.dataset.slug === slug) { settle(); return; }
+    root.innerHTML = '<p class="loading">Loading lesson…</p>';
+    window.scrollTo(0, 0);
+    var got = cache[slug] ? Promise.resolve(cache[slug]) :
+      fetch(LESSONS[slug], { cache: 'no-cache' }).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.text();
+      });
+    got.then(function (html) {
+      cache[slug] = html;
+      if (here() !== slug) return;
+      var doc = new DOMParser().parseFromString(html, 'text/html');
+      var art = doc.querySelector('article');
+      if (!art) throw new Error('No lesson content');
+      root.replaceChildren(document.importNode(art, true));
+      root.dataset.slug = slug;
+      mountWidgets(root, slug);
+      watchSections(root);
+      settle();
+    }).catch(function () {
+      delete root.dataset.slug;
+      root.innerHTML = '<div class="lesson"><p class="callout">This lesson didn’t load. Check your connection, then reload the page.</p><p style="margin-top:14px"><a href="#lessons">Back to all lessons</a></p></div>';
+    });
+  }
+
+  function getPractice(slug) {
+    return fetch('data/practice/' + slug + '.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+  }
+  function noPractice(els) { els.forEach(function (el) { el.innerHTML = '<p class="callout">This part didn\u2019t load. Check your connection, then reload the page.</p>'; }); }
+  function mountWidgets(scope, slug) {
+    scope.querySelectorAll('[data-widget]').forEach(function (el) {
+      var k = el.dataset.widget;
+      if (k === 'cards' || k === 'quiz') return;
+      if (k === 'test') { mountTest(el); return; }
+      el.id = 'w-' + k;
+      try { if (k === 'hold-trainer') window.HoldTrainer.mount(el); else window.LessonTools.widgets[k](el); } catch (e) { console.error(k, e); }
+    });
+    var pr = Array.prototype.slice.call(scope.querySelectorAll('[data-widget="cards"],[data-widget="quiz"]'));
+    if (!pr.length) return;
+    getPractice(slug).then(function (d) {
+      pr.forEach(function (el) { window.LessonTools.widgets[el.dataset.widget](el, el.dataset.widget === 'cards' ? d : d.quiz); });
+    }).catch(function () { noPractice(pr); });
+  }
+  function mountTest(el) {
+    var c = JSON.parse(el.dataset.cfg);
+    el.innerHTML = '<p class="loading">Loading questions…</p>';
+    Promise.all(c.lessons.map(function (l) { return getPractice(l[0]); })).then(function (all) {
+      c.pools = all.map(function (d, i) { return { s: c.lessons[i][0], t: c.lessons[i][1], q: d.quiz }; });
+      window.LessonTools.widgets.test(el, c);
+    }).catch(function () { noPractice([el]); });
+  }
+  function openPractice() {
+    var root = document.getElementById('practice-root');
+    if (root.dataset.on) return;
+    root.dataset.on = '1';
+    root.innerHTML = '<div></div><div></div>';
+    var a = root.children[0], b = root.children[1], slugs = Object.keys(TITLES);
+    Promise.all(slugs.map(getPractice)).then(function (all) {
+      var decks = [], quiz = [];
+      all.forEach(function (d, i) { d.decks.forEach(function (k) { decks.push({ t: TITLES[slugs[i]] + ': ' + k.t, cards: k.cards }); }); quiz = quiz.concat(d.quiz); });
+      window.LessonTools.widgets.cards(a, { decks: decks }); window.LessonTools.widgets.quiz(b, quiz);
+    }).catch(function () { delete root.dataset.on; noPractice([a]); });
+  }
+
+  function watchSections(scope) {
+    if (spy) window.removeEventListener('scroll', spy);
+    var links = Array.prototype.slice.call(scope.querySelectorAll('.toc a[data-scroll]'));
+    var secs = links.map(function (a) { return document.getElementById(a.dataset.scroll); }).filter(Boolean);
+    var box = scope.querySelector('.toc');
+    var current = null, ticking = false;
+    function mark() {
+      ticking = false;
+      if (views.lesson.hidden || !secs.length) return;
+      var id = secs[0].id;
+      secs.forEach(function (s) { if (s.getBoundingClientRect().top < 170) id = s.id; });
+      if (id === current) return;
+      current = id;
+      links.forEach(function (a) {
+        var on = a.dataset.scroll === id;
+        a.classList.toggle('is-on', on);
+        if (on && box && box.scrollWidth > box.clientWidth + 4) {
+          box.scrollTo({ left: a.offsetLeft - box.clientWidth / 2 + a.offsetWidth / 2, behavior: behavior });
+        }
+      });
+    }
+    spy = function () { if (!ticking) { ticking = true; requestAnimationFrame(mark); } };
+    window.addEventListener('scroll', spy, { passive: true });
+    mark();
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var target = a.getAttribute('href').slice(1) || 'home';
+    var id = a.dataset.scroll || null;
+    var same = viewFor(target) === viewFor(here()) && (viewFor(target) !== 'lesson' || target === here());
+    if (same) {
+      e.preventDefault();
+      if (id) scrollToId(id); else window.scrollTo({ top: 0, behavior: behavior });
+      return;
+    }
+    pending = id;
+  });
+
+  window.addEventListener('hashchange', route);
+  route();
+
+  // Flight time: data/logbook.json is refreshed from the logbook sheet by a scheduled task.
+  // The numbers baked into the page show first; the file's numbers replace them when it loads.
+  var LB = ['total', 'pic', 'dual', 'solo', 'xc', 'night', 'siminst', 'atd', 'r22', 'r44'];
+  function showLogbook(d) {
+    if (!d || !d.hours) return;
+    LB.forEach(function (k) {
+      var v = Number(d.hours[k]), el = document.querySelector('[data-lb="' + k + '"]');
+      if (!el || !isFinite(v)) return;
+      el.textContent = v.toFixed(1);
+      el.classList.toggle('zero', v === 0);
+    });
+    var r44 = Number(d.hours.r44) > 0;
+    document.querySelectorAll('[data-lb-show="r44"]').forEach(function (el) { el.hidden = !r44; });
+    var ac = document.querySelector('[data-lb-aircraft]');
+    if (ac) ac.textContent = r44 ? 'Robinson R22 and R44' : 'Robinson R22';
+    var t = document.querySelector('[data-lb="asOf"]');
+    if (t && /^\d{4}-\d{2}-\d{2}$/.test(d.asOf || '')) {
+      var p = d.asOf.split('-');
+      t.textContent = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+      t.setAttribute('datetime', d.asOf);
+    }
+  }
+  fetch('data/logbook.json', { cache: 'no-cache' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(showLogbook)
+    .catch(function () { /* keep the numbers baked into the page */ });
+
+  // Hero instrument: let the card settle and fly the hold, unless the viewer prefers less motion.
+  if (!reduced) {
+    var dot = document.querySelector('.em-dot');
+    if (dot) dot.removeAttribute('transform');
+    document.querySelectorAll('.emblem animateTransform, .emblem animateMotion').forEach(function (an) {
+      try { an.beginElement(); } catch (_) { /* SMIL unsupported: the static picture stays */ }
+    });
+  }
+})();
+</script>
+</body>
+</html>
