@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Holding Procedures</title>
+</head>
+<body>
+<article class="lesson" data-lesson="holding-procedures">
+
+<header class="lesson-head">
+  <p class="crumbs"><a href="#lessons">Lessons</a> <span aria-hidden="true">/</span> Instrument Rating, Helicopter</p>
+  <h1>Holding Procedures</h1>
+  <p class="lede">A hold is how ATC parks you in the sky. After this lesson you can copy any holding clearance, picture the hold, choose the entry from your heading, fly the pattern with wind correction at R44 speeds, and make the reports ATC expects.</p>
+  <dl class="strip strip-lg">
+    <div><dt>ACS</dt><dd>III.B</dd></div>
+    <div><dt>Ground</dt><dd>1.5 h</dd></div>
+    <div><dt>Sim</dt><dd>1.0 h</dd></div>
+    <div><dt>Flight</dt><dd>1.0 h</dd></div>
+    <div class="wide"><dt>Before this lesson</dt><dd>Track VOR radials and GPS courses</dd></div>
+  </dl>
+  <div class="objectives">
+    <h2 class="label">By the end you can</h2>
+    <ol>
+      <li>Copy and read back a published or unpublished holding clearance.</li>
+      <li>Draw the hold and choose the entry from your heading at the fix.</li>
+      <li>Fly the entry and the pattern, correcting time and heading for wind.</li>
+      <li>Make the required reports, and know when to leave the hold if your radios fail.</li>
+    </ol>
+  </div>
+</header>
+
+<div class="lesson-body">
+  <nav class="toc" aria-label="Lesson contents"><ol><li><a href="#holding-procedures" data-scroll="hp-words"><span class="toc-num">1</span>Words</a></li><li><a href="#holding-procedures" data-scroll="hp-anatomy"><span class="toc-num">2</span>Anatomy</a></li><li><a href="#holding-procedures" data-scroll="hp-clearances"><span class="toc-num">3</span>Clearances</a></li><li><a href="#holding-procedures" data-scroll="hp-entries"><span class="toc-num">4</span>Entries</a></li><li><a href="#holding-procedures" data-scroll="hp-flying"><span class="toc-num">5</span>Flying the hold</a></li><li><a href="#holding-procedures" data-scroll="hp-reports"><span class="toc-num">6</span>Reports and rules</a></li><li><a href="#holding-procedures" data-scroll="hp-r44"><span class="toc-num">7</span>In the R44</a></li><li><a href="#holding-procedures" data-scroll="hp-check"><span class="toc-num">8</span>Check yourself</a></li><li><a href="#holding-procedures" data-scroll="hp-cards"><span class="toc-num">9</span>Flash cards</a></li><li><a href="#holding-procedures" data-scroll="hp-quiz"><span class="toc-num">10</span>Practice questions</a></li><li><a href="#holding-procedures" data-scroll="hp-plan"><span class="toc-num">11</span>Lesson plan</a></li></ol></nav>
+
+  <div class="lesson-content">
+
+  <section class="lsec" id="hp-words"><h2><span class="num">1</span>Words to know</h2><div class="table-wrap"><table><thead><tr><th>Word</th><th>Plain meaning</th></tr></thead><tbody><tr><td>Fix</td><td>A point you can find with your radios or GPS</td></tr><tr><td>VOR</td><td>A ground station that sends out courses, called radials, like spokes on a wheel</td></tr><tr><td>Inbound course</td><td>The course you fly to the fix</td></tr><tr><td>Abeam</td><td>Directly off your side</td></tr><tr><td>EFC</td><td>Expect further clearance: the time ATC plans to let you go</td></tr><tr><td>Clearance limit</td><td>How far you may go without another clearance</td></tr></tbody></table></div></section>
+  <section class="lsec" id="hp-anatomy">
+    <h2><span class="num">2</span>Anatomy of a hold</h2>
+    <p>A hold is a racetrack that keeps you inside protected airspace while you wait. You fly inbound to the fix, turn 180°, fly an outbound leg, and turn 180° back to the inbound course. At or below 14,000 ft MSL with no wind, one lap takes 4 minutes.</p>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 410 200" role="img" aria-labelledby="hp-anat-t">
+        <title id="hp-anat-t">A standard holding pattern: the inbound leg to the holding fix, a 180-degree right turn, the outbound leg on the holding side, and a 180-degree turn back to the inbound leg.</title>
+        <text x="205" y="24" class="dg-side">NON-HOLDING SIDE</text>
+        <path d="M120,70 L290,70 A38,38 0 0 1 290,146 L120,146 A38,38 0 0 1 120,70 Z" class="dg-hold"/>
+        <path d="M120,70 L290,70" class="dg-in"/>
+        <path d="M194,64 L206,70 L194,76 Z" class="dg-in-arrow"/>
+        <path d="M196,140 L184,146 L196,152 Z" class="dg-arrow"/>
+        <path d="M290,80 L290,140" class="dg-abeam"/>
+        <circle cx="290" cy="146" r="4" class="dg-dot"/>
+        <path d="M290,61 L298,75 L282,75 Z" class="dg-fix"/>
+        <text x="290" y="47" class="dg-label">Holding fix</text>
+        <text x="180" y="58" class="dg-label">Inbound leg · 1 min</text>
+        <text x="205" y="112" class="dg-side">HOLDING SIDE</text>
+        <text x="190" y="172" class="dg-label">Outbound leg · adjust for wind</text>
+        <text x="290" y="192" class="dg-note">Abeam the fix</text>
+        <text x="336" y="102" class="dg-note dg-start">180° turn</text>
+        <text x="336" y="120" class="dg-note dg-start">1 min</text>
+        <text x="74" y="102" class="dg-note dg-end">180° turn</text>
+        <text x="74" y="120" class="dg-note dg-end">1 min</text>
+      </svg>
+      <figcaption>Standard hold, right turns. Only the magenta inbound leg has course guidance.</figcaption>
+    </figure>
+
+    <div class="table-wrap">
+      <table class="stack">
+        <thead><tr><th>Part</th><th>What it is</th><th>Numbers to know</th></tr></thead>
+        <tbody>
+          <tr><td>Holding fix</td><td data-label="What it is">Where you hold: a VOR, NDB, intersection, DME fix or GPS waypoint.</td><td data-label="Numbers to know">At a VOR, start the outbound turn at the first complete reversal of the TO/FROM flag.</td></tr>
+          <tr><td>Inbound leg</td><td data-label="What it is">The course to the fix, and the only leg with course guidance.</td><td data-label="Numbers to know">1 min at or below 14,000 ft MSL, 1½ min above.</td></tr>
+          <tr><td>Turns</td><td data-label="What it is">Standard rate, in the holding direction.</td><td data-label="Numbers to know">180° takes 1 min. Right turns are standard; left turns make the hold nonstandard.</td></tr>
+          <tr><td>Outbound leg</td><td data-label="What it is">Parallel to the inbound course, on the holding side.</td><td data-label="Numbers to know">Start timing over or abeam the fix, whichever is later. Adjust its length so the inbound leg comes out right.</td></tr>
+          <tr><td>Holding side</td><td data-label="What it is">The side of the inbound course the racetrack sits on.</td><td data-label="Numbers to know">Protected airspace is built around it. The other side is the non-holding side.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Why ATC holds you</h3>
+    <ul class="cols">
+      <li>To meter traffic into a busy area</li>
+      <li>To separate traffic where there's no radar</li>
+      <li>You've reached a clearance limit</li>
+      <li>After a missed approach</li>
+      <li>To climb or descend in the hold</li>
+      <li>To wait for the weather to improve</li>
+      <li>As a course reversal: a hold in lieu of a procedure turn</li>
+    </ul>
+
+    <h3>Maximum holding speeds</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Altitude</th><th>Maximum</th></tr></thead>
+        <tbody>
+          <tr><td>MHA to 6,000 ft MSL</td><td class="tnum">200 KIAS</td></tr>
+          <tr><td>6,001 to 14,000 ft MSL</td><td class="tnum">230 KIAS <span class="muted small">(210 where a chart icon shows it)</span></td></tr>
+          <tr><td>14,001 ft MSL and above</td><td class="tnum">265 KIAS</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small muted">MHA is the minimum holding altitude: the lowest altitude for a hold that guarantees navigation signal, communications and obstacle clearance.</p>
+    <p class="callout"><b>Helicopters.</b> Helicopter holding is based on a minimum of 90 KIAS, and holds on COPTER procedures assume at least 90 KIAS unless the chart says otherwise (AIM 5-3-8). The maximums never limit an R44. In anything faster, start slowing when you're 3 minutes or less from the fix and cross it at or below the maximum.</p>
+
+    <h3>DME and GPS holds</h3>
+    <p>Leg length is in nautical miles instead of minutes, and the DME or GPS distance ends the outbound leg.</p>
+    <ul>
+      <li>Inbound course toward the NAVAID, fix at 10 DME, 5 NM legs: turn inbound at 15 DME.</li>
+      <li>Inbound course away from the NAVAID, fix at 28 DME, 8 NM legs: turn inbound at 20 DME.</li>
+    </ul>
+  <p class="src"><b>Look it up:</b> <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html">AIM 5-3-8</a>; <a href="https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf">IFH pp. 10-10 to 10-12</a></p>
+  </section>
+
+  <section class="lsec" id="hp-clearances">
+    <h2><span class="num">3</span>Holding clearances</h2>
+    <p>When ATC expects a delay at a fix short of your destination, it owes you holding instructions (unless the hold is charted), an expect-further-clearance (EFC) time, and its best estimate of any extra delay. Expect them at least 5 minutes before you reach the fix.</p>
+    <div class="table-wrap">
+      <table class="compare">
+        <thead><tr><th>Published hold</th><th>Unpublished hold</th></tr></thead>
+        <tbody>
+          <tr><td>Direction of holding from the fix</td><td>Direction from the fix (one of eight compass points)</td></tr>
+          <tr><td>The holding fix</td><td>The holding fix (may be left out if it's already the clearance limit)</td></tr>
+          <tr><td>"As published"</td><td>Radial, course, bearing, airway or route to hold on</td></tr>
+          <tr><td>EFC time</td><td>Leg length in miles if DME or RNAV is used (minutes only on request, or if ATC thinks it's needed)</td></tr>
+          <tr><td class="muted">—</td><td>Turn direction, if left turns are required</td></tr>
+          <tr><td class="muted">—</td><td>EFC time and any other delay information</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Altitude isn't one of the holding items. You keep your last assigned altitude unless the clearance gives you a new one. If ATC says only "hold east as published," fly the charted pattern; ATC must give you full instructions if you ask.</p>
+
+    <h3>Copy it on one line</h3>
+    <p class="clearance">"Helicopter 123AB, cleared to the MARIE intersection, hold northeast on Victor 15, 4-mile legs, left turns, expect further clearance at 0215, maintain 8,000."</p>
+    <dl class="copy" aria-label="Clearance copied in shorthand">
+      <div><dt>Fix</dt><dd>MARIE</dd></div>
+      <div><dt>Dir</dt><dd>NE</dd></div>
+      <div><dt>Course</dt><dd>V15</dd></div>
+      <div><dt>Legs</dt><dd>4 NM</dd></div>
+      <div><dt>Turns</dt><dd>L</dd></div>
+      <div><dt>EFC</dt><dd>0215</dd></div>
+      <div><dt>Alt</dt><dd>8,000</dd></div>
+    </dl>
+    <p>Write fix, direction, course, legs, turns, EFC and altitude in that order, then draw the hold before you reach the fix. <span class="muted small">(Practice example. MARIE isn't a real hold.)</span></p>
+
+    <h3>No holding instructions yet?</h3>
+    <ol>
+      <li>If a hold is charted at the fix, fly it as depicted.</li>
+      <li>If nothing is charted, ask ATC for holding instructions before you reach the fix.</li>
+      <li>If you still have nothing at the fix (a stuck mike, a busy frequency), enter a standard hold on the course you arrived on and ask for further clearance as soon as you can. ATC protects your altitude there.</li>
+    </ol>
+    <p>If no delay is expected, ATC should clear you beyond the fix as soon as possible, and whenever it can, at least 5 minutes before you get there.</p>
+
+    <h3>What the EFC is for</h3>
+    <p>It's your fuel-planning number. If you lose two-way radio, it's also when you leave the hold (14 CFR 91.185, section 6).</p>
+  <p class="src"><b>Look it up:</b> <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html">AIM 5-3-8</a>; <a href="https://www.law.cornell.edu/cfr/text/14/91.185">14 CFR 91.185</a></p>
+  </section>
+
+  <section class="lsec" id="hp-entries">
+    <h2><span class="num">4</span>Hold entries</h2>
+    <p>Your heading as you cross the fix picks the entry: direct, teardrop or parallel. The entries are FAA recommendations rather than regulations (the requirement is to stay in protected airspace), but the protected airspace was sized around them, and your examiner will expect them.</p>
+
+    <div class="rulebox">
+      <h3>One rule for any hold</h3>
+      <p>Compare your heading at the fix with the <b>outbound</b> course.</p>
+      <ul>
+        <li class="c-teardrop"><b>Teardrop:</b> within 70° of the outbound course, swung toward the holding side.</li>
+        <li class="c-parallel"><b>Parallel:</b> within 110° of the outbound course, swung toward the non-holding side.</li>
+        <li class="c-direct"><b>Direct:</b> everything else, the 180° that faces the inbound leg.</li>
+      </ul>
+      <p class="small">Within 5° of a boundary, either entry is fine. Take the simpler one.</p>
+    </div>
+
+    <div data-widget="hold-trainer"></div>
+
+    <div class="table-wrap">
+      <table class="stack">
+        <thead><tr><th>Entry</th><th>Sector</th><th>At the fix</th></tr></thead>
+        <tbody>
+          <tr><td>Direct</td><td data-label="Sector" class="tnum">180°</td><td data-label="At the fix">Turn in the holding direction to the outbound heading and fly the pattern.</td></tr>
+          <tr><td>Teardrop</td><td data-label="Sector" class="tnum">70°</td><td data-label="At the fix">Turn to a heading 30° off the outbound course toward the holding side, fly 1 min, then turn in the holding direction to intercept the inbound course.</td></tr>
+          <tr><td>Parallel</td><td data-label="Sector" class="tnum">110°</td><td data-label="At the fix">Turn to the outbound heading on the non-holding side, fly 1 min, then turn toward the holding side through more than 180° to the fix or the inbound course.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Two memory aids</h3>
+    <dl class="mnemonics">
+      <div><dt>LARS</dt><dd>Teardrop heading: <b>L</b>eft turns <b>A</b>dd 30° to the outbound course, <b>R</b>ight turns <b>S</b>ubtract 30°.</dd></div>
+      <div><dt>POTS</dt><dd>The turn back inbound: <b>P</b>arallel turns <b>O</b>pposite the holding direction, <b>T</b>eardrop turns the <b>S</b>ame way.</dd></div>
+    </dl>
+
+    <h3>Worked examples</h3>
+    <div class="table-wrap">
+      <table class="stack">
+        <thead><tr><th>Clearance</th><th>Heading at fix</th><th>Entry</th><th>What you do</th></tr></thead>
+        <tbody>
+          <tr><td>South of the VOR on the 180 radial (inbound 360°, right turns)</td><td data-label="Heading at fix" class="tnum">050°</td><td data-label="Entry">Direct</td><td data-label="What you do">Cross the fix, turn right to 180°.</td></tr>
+          <tr><td>Same hold</td><td data-label="Heading at fix" class="tnum">140°</td><td data-label="Entry">Teardrop</td><td data-label="What you do">Turn right to 150°, fly 1 min, turn right to intercept 360°.</td></tr>
+          <tr><td>Same hold</td><td data-label="Heading at fix" class="tnum">260°</td><td data-label="Entry">Parallel</td><td data-label="What you do">Turn left to 180°, fly 1 min, turn left through more than 180° to intercept 360°.</td></tr>
+          <tr><td>East of the VOR on the 090 radial, left turns (inbound 270°)</td><td data-label="Heading at fix" class="tnum">180°</td><td data-label="Entry">Direct</td><td data-label="What you do">Cross the fix, turn left to 090°.</td></tr>
+          <tr><td>Same hold</td><td data-label="Heading at fix" class="tnum">120°</td><td data-label="Entry">Teardrop</td><td data-label="What you do">Stay on 120°, fly 1 min, turn left to intercept 270°.</td></tr>
+          <tr><td>North of a GPS waypoint, inbound 180°, left turns</td><td data-label="Heading at fix" class="tnum">300°</td><td data-label="Entry">Parallel</td><td data-label="What you do">Turn right to 360°, fly 1 min, turn right through more than 180° to intercept 180°.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="callout"><b>The most common mistake.</b> Holding toward a VOR, the inbound course is the reciprocal of the radial. "Hold east on the 090 radial" means a 270° inbound course.</p>
+  <p class="src"><b>Look it up:</b> <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html">AIM 5-3-8</a></p>
+  </section>
+
+  <section class="lsec" id="hp-flying">
+    <h2><span class="num">5</span>Flying the hold</h2>
+
+    <h3>Set up before the fix</h3>
+    <ol>
+      <li>Picture the hold: fix, inbound course, turn direction.</li>
+      <li>Tune and identify the VOR, or load the GPS fix.</li>
+      <li>Set the OBS (or GPS course) to the inbound course.</li>
+      <li>Bug the first heading you'll fly, and say the entry out loud.</li>
+    </ol>
+
+    <h3>The 5 Ts at every fix and every turn</h3>
+    <ol class="ts">
+      <li><b>Turn</b> to the new heading.</li>
+      <li><b>Time:</b> start or stop the clock.</li>
+      <li><b>Twist</b> the OBS to the inbound course.</li>
+      <li><b>Throttle:</b> set power for holding speed (in the R44, that's collective).</li>
+      <li><b>Talk:</b> report entering or leaving the hold.</li>
+    </ol>
+
+    <h3>Turns</h3>
+    <p>Turn at standard rate (3° per second), 30° of bank, or 25° with a flight director, whichever needs the least bank. At R44 speeds standard rate always wins, at about 14° of bank for 90 KTAS.</p>
+
+    <h3>Timing</h3>
+    <ul>
+      <li>Fly the first outbound leg for 1 minute (1½ above 14,000 ft MSL).</li>
+      <li>Start the outbound clock over or abeam the fix, whichever comes later. Abeam a VOR, the TO/FROM flag flips with the OBS on the inbound course. Abeam an NDB, the needle points off the wingtip. With GPS, watch the TO/FROM indication or the abeam point on the map.</li>
+      <li>If you can't tell when you're abeam, start the clock at wings level after the turn.</li>
+      <li>Time the inbound leg from wings level to the fix, then adjust the next outbound leg.</li>
+    </ul>
+
+    <h3>Wind correction</h3>
+    <p>Only the inbound leg has course guidance, so the first lap is your trial run.</p>
+    <div class="two-up">
+      <div class="card-flat">
+        <h4>Head or tailwind: fix the time</h4>
+        <p>Change the next outbound leg by about the inbound error, second for second.</p>
+        <ul class="mono-list">
+          <li>Inbound 1:15 → next outbound 0:45</li>
+          <li>Inbound 0:45 → next outbound 1:15</li>
+        </ul>
+        <p class="small">When the inbound leg is short, add a little more than the error, because you fly the extra distance at the slower outbound groundspeed. Re-time every inbound leg; the wind changes.</p>
+      </div>
+      <div class="card-flat">
+        <h4>Crosswind: triple it outbound</h4>
+        <p>Note the correction that holds the inbound course, then fly three times that outbound, into the wind. The extra covers your drift in both turns.</p>
+        <ul class="mono-list">
+          <li>5° left inbound → 15° right outbound</li>
+          <li>8° right inbound → 24° left outbound</li>
+        </ul>
+      </div>
+    </div>
+
+    <div data-widget="hold-timing"></div>
+    <h3>Leaving at a set time</h3>
+    <p>If ATC tells you when to leave the fix, shorten the pattern (never widen it) so you cross the fix right at that time.</p>
+  <p class="src"><b>Look it up:</b> <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html">AIM 5-3-8</a></p>
+  </section>
+
+  <section class="lsec" id="hp-reports">
+    <h2><span class="num">6</span>Reports and regulations</h2>
+
+    <h3>The two hold reports</h3>
+    <p>Every hold needs two reports to ATC (AIM 5-3-3): the time and altitude when you reach the holding fix, and a call when you leave it.</p>
+    <div class="radio">
+      <p><span class="who">YOU</span><span>"Albuquerque Center, Helicopter 123AB, MARIE at 0158, eight thousand, entering the hold."</span></p>
+      <p><span class="who">YOU</span><span>"Helicopter 123AB, leaving MARIE."</span></p>
+    </div>
+
+    <h3>Other calls around a hold</h3>
+    <ul>
+      <li>Read back the holding clearance before you reach the fix.</li>
+      <li>No holding instructions as you near a clearance limit? Ask before the fix.</li>
+      <li>Can't comply with part of the hold, such as the speed, entry or leg length? Tell ATC right away.</li>
+      <li>The EFC cuts into your reserve? Tell ATC early ("minimum fuel"), or declare an emergency if it comes to that.</li>
+      <li>Radios fail? Squawk 7600 and follow 14 CFR 91.185, below.</li>
+    </ul>
+
+    <h3>MARVELOUS LEW: reports you make without being asked</h3>
+    <div class="table-wrap">
+      <table class="stack mnem-table">
+        <thead><tr><th>Letter</th><th>Report</th><th>AIM 5-3-3</th></tr></thead>
+        <tbody>
+          <tr><td class="letter">M</td><td data-label="Report">Missed approach, and what you want next</td><td data-label="AIM 5-3-3" class="tnum">a.1(d)</td></tr>
+          <tr><td class="letter">A</td><td data-label="Report">Altitude: leaving an assigned altitude for a newly assigned one</td><td data-label="AIM 5-3-3" class="tnum">a.1(a)</td></tr>
+          <tr><td class="letter">R</td><td data-label="Report">Reaching a holding fix or clearance limit: time and altitude</td><td data-label="AIM 5-3-3" class="tnum">a.1(f)</td></tr>
+          <tr><td class="letter">V</td><td data-label="Report">VFR-on-top: any altitude change</td><td data-label="AIM 5-3-3" class="tnum">a.1(b)</td></tr>
+          <tr><td class="letter">E</td><td data-label="Report">Estimated true airspeed change of 5% or 10 kt, whichever is greater</td><td data-label="AIM 5-3-3" class="tnum">a.1(e)</td></tr>
+          <tr><td class="letter">L</td><td data-label="Report">Leaving an assigned holding fix or point</td><td data-label="AIM 5-3-3" class="tnum">a.1(g)</td></tr>
+          <tr><td class="letter">O</td><td data-label="Report">Outage: loss of navigation, approach or communication capability</td><td data-label="AIM 5-3-3" class="tnum">a.1(h)</td></tr>
+          <tr><td class="letter">U</td><td data-label="Report">Unable to climb or descend at least 500 fpm</td><td data-label="AIM 5-3-3" class="tnum">a.1(c)</td></tr>
+          <tr><td class="letter">S</td><td data-label="Report">Safety of flight: anything that affects it</td><td data-label="AIM 5-3-3" class="tnum">a.1(i)</td></tr>
+          <tr><td class="letter">L</td><td data-label="Report">Non-radar: leaving the final approach fix inbound</td><td data-label="AIM 5-3-3" class="tnum">a.2(a)</td></tr>
+          <tr><td class="letter">E</td><td data-label="Report">Non-radar: an ETA that's off by more than 2 minutes</td><td data-label="AIM 5-3-3" class="tnum">a.2(b)</td></tr>
+          <tr><td class="letter">W</td><td data-label="Report">Weather that wasn't forecast, or hazardous weather that was</td><td data-label="AIM 5-3-3" class="tnum">b</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>The regulations</h3>
+    <div class="table-wrap">
+      <table class="stack">
+        <thead><tr><th>Rule</th><th>What it means in a hold</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://www.law.cornell.edu/cfr/text/14/91.123">14 CFR 91.123</a></td><td data-label="In a hold">Fly the hold as cleared. Don't deviate without an amended clearance or an emergency. Unsure of the clearance? Ask right away.</td></tr>
+          <tr><td><a href="https://www.law.cornell.edu/cfr/text/14/91.183">14 CFR 91.183</a></td><td data-label="In a hold">Keep a continuous listening watch. Report reporting points (in radar contact, only the ones ATC asks for), unforecast weather, and anything else affecting safety.</td></tr>
+          <tr><td><a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-B/subject-group-ECFRef6e8c57f580cfd/section-91.185">14 CFR 91.185</a></td><td data-label="In a hold">Lost comms: route, altitude, and when to leave the clearance limit (below).</td></tr>
+          <tr><td><a href="https://www.law.cornell.edu/cfr/text/14/91.187">14 CFR 91.187</a></td><td data-label="In a hold">Report any navigation, approach or communication failure as soon as practical: aircraft ID, equipment, how your IFR capability is affected, and the help you want.</td></tr>
+          <tr><td><a href="https://www.law.cornell.edu/cfr/text/14/91.167">14 CFR 91.167</a></td><td data-label="In a hold">IFR fuel. Helicopters need enough to reach the destination and any required alternate, then 30 minutes at normal cruise.</td></tr>
+          <tr><td><a href="https://www.law.cornell.edu/cfr/text/14/61.57">14 CFR 61.57(c)</a></td><td data-label="In a hold">Instrument currency: six approaches, holding procedures and tasks, and intercepting and tracking courses within the preceding 6 calendar months.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Lost comms at a clearance limit (14 CFR 91.185)</h3>
+    <ul>
+      <li>In VFR conditions, stay VFR and land as soon as practicable.</li>
+      <li>Route, <b>AVEF</b>: assigned, vectored, expected, filed. Fly the first one that applies.</li>
+      <li>Altitude, <b>MEA</b>: the highest of the minimum IFR altitude, the expected altitude and the assigned altitude.</li>
+    </ul>
+    <div class="table-wrap">
+      <table class="stack">
+        <thead><tr><th>Your clearance limit is</th><th>EFC received</th><th>No EFC</th></tr></thead>
+        <tbody>
+          <tr><td>A fix where an approach begins</td><td data-label="EFC received">Start the descent or approach as close as possible to the EFC.</td><td data-label="No EFC">Start as close as possible to your ETA (filed or amended ETE).</td></tr>
+          <tr><td>Any other fix</td><td data-label="EFC received">Leave at the EFC, go to a fix where an approach begins, and start the approach as close as possible to your ETA.</td><td data-label="No EFC">Leave when you arrive over the fix, then the same.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="callout"><b>Worked example.</b> You're holding at MARIE, which isn't an approach fix, with an EFC of 0215. Your radios fail at 0150. Squawk 7600, keep holding until 0215, then proceed to a fix where an approach begins and start the approach as close as possible to your ETA.</p>
+  <p class="src"><b>Look it up:</b> <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html">AIM 5-3-3</a>; <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html">AIM 5-3-8</a></p>
+  </section>
+
+  <section class="lsec" id="hp-r44">
+    <h2><span class="num">7</span>Holding in the R44</h2>
+    <p>You fly holds in the R44 the same way, just slower. The racetrack is small, and the wind is a big share of your airspeed. Plan on 90 KIAS and about 14° of bank, and expect bigger wind corrections than the textbook examples.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>At 90 KTAS, no wind</th><th>Value</th></tr></thead>
+        <tbody>
+          <tr><td>Standard-rate bank</td><td>About 14° (the "15% of airspeed" rule gives 13.5°)</td></tr>
+          <tr><td>180° turn</td><td>1 min, about 0.95 NM across</td></tr>
+          <tr><td>1-minute leg</td><td>1.5 NM</td></tr>
+          <tr><td>Whole racetrack</td><td>About 2.5 × 1 NM</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="spaced">
+      <li><b>Speed.</b> Helicopter holding is based on a minimum of 90 KIAS. The 200, 230 and 265-knot maximums never limit an R44.</li>
+      <li><b>Bank.</b> At R44 speeds standard rate always needs less than 30° of bank, so standard rate is your turn.</li>
+      <li><b>Wind.</b> A 10-knot crosswind at 90 KTAS needs about 6° inbound, so about 19° outbound. A 20-knot crosswind needs about 13° inbound, and tripling that gives about 38°. Treat triple as a starting point and refine it from what the next inbound leg shows.</li>
+      <li><b>The aircraft.</b> The R44 POH approves VFR day and night operations only, so you fly holds under a view-limiting device with your CFII watching for traffic, or in the sim.</li>
+      <li><b>Fuel.</b> When you copy an EFC, work out the fuel you'll have at that time, then add the approach, any alternate, and the 30-minute IFR reserve. The ACS expects you to recalculate when you're given an EFC.</li>
+    </ul>
+  <p class="src"><b>Look it up:</b> <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html">AIM 5-3-8</a>; <a href="https://www.law.cornell.edu/cfr/text/14/91.167">14 CFR 91.167</a>; <a href="https://shop.robinsonheli.com/wp-content/uploads/2024/04/r44_poh_jan2024.pdf">R44 POH Section 2</a></p>
+  </section>
+
+  <section class="lsec" id="hp-check">
+    <h2><span class="num">8</span>Check yourself</h2>
+    <p>Answer out loud before you open each one.</p>
+    <div class="qa">
+      <details><summary><span class="qn">1</span><span>"Hold west of the VOR on the 270 radial." What's the inbound course?</span></summary><p class="ans">090°. Holding toward a VOR, the inbound course is the reciprocal of the radial.</p></details>
+      <details><summary><span class="qn">2</span><span>Standard hold, inbound course 360°. You cross the fix heading 140°. Which entry, and what heading first?</span></summary><p class="ans">Teardrop. The outbound course is 180°, and 140° is 40° from it toward the holding side. Fly 150°: right turns subtract 30° from the outbound course.</p></details>
+      <details><summary><span class="qn">3</span><span>Same hold, heading 260° at the fix. After the minute outbound, which way do you turn?</span></summary><p class="ans">Left, toward the holding side, through more than 180°. It's a parallel entry, and a parallel turns opposite the holding direction.</p></details>
+      <details><summary><span class="qn">4</span><span>Your first inbound leg took 45 seconds. How long is the next outbound leg?</span></summary><p class="ans">About 1:15, a little more in a strong wind. Then time the next inbound leg and adjust again.</p></details>
+      <details><summary><span class="qn">5</span><span>You need 6° of left correction to hold the inbound course. What do you fly outbound?</span></summary><p class="ans">About 18° of right correction, into the wind.</p></details>
+      <details><summary><span class="qn">6</span><span>When do you start timing the outbound leg?</span></summary><p class="ans">Over or abeam the fix, whichever comes later. If you can't tell, at wings level after the turn.</p></details>
+      <details><summary><span class="qn">7</span><span>What two reports does every hold need?</span></summary><p class="ans">Time and altitude reaching the holding fix, and leaving the holding fix.</p></details>
+      <details><summary><span class="qn">8</span><span>You're holding at a fix that isn't an approach fix, EFC 0215, and your radios fail at 0150. When do you leave?</span></summary><p class="ans">At 0215. Then proceed to a fix where an approach begins and start the approach as close as possible to your ETA.</p></details>
+      <details><summary><span class="qn">9</span><span>DME hold, inbound toward the VOR, fix at 10 DME, 5 NM legs. Where do you turn inbound?</span></summary><p class="ans">At 15 DME.</p></details>
+    </div>
+  </section>
+
+  <section class="lsec" id="hp-cards"><h2><span class="num">9</span>Flash cards</h2><p>38 cards. Tap one to flip it, then mark it. Your marks stay on this device.</p><div data-widget="cards"></div></section><section class="lsec" id="hp-quiz"><h2><span class="num">10</span>Practice questions</h2><p>Written in the style of the FAA knowledge test. They are not actual FAA test questions.</p><div data-widget="quiz"></div></section>
+  <section class="lsec" id="hp-plan">
+    <h2><span class="num">11</span>Lesson plan for instructors</h2>
+    <div class="plan">
+      <dl>
+        <div><dt>Objective</dt><dd>The student understands holding clearances, entries and procedures, and flies holds by reference to instruments in the sim and the helicopter to ACS standards.</dd></div>
+        <div><dt>Elements</dt><dd>
+          <ol>
+            <li>Why we hold, and the parts of a hold</li>
+            <li>Published and unpublished clearances, and the EFC</li>
+            <li>Choosing and flying the three entries</li>
+            <li>Timing, wind correction and speeds</li>
+            <li>DME and GPS holds</li>
+            <li>Reports and lost comms</li>
+            <li>R44 considerations</li>
+          </ol>
+        </dd></div>
+        <div><dt>Schedule</dt><dd>
+          <div class="table-wrap">
+            <table>
+              <tbody>
+                <tr><td>Introduction: why we hold, what the student will do</td><td class="tnum">5 min</td></tr>
+                <tr><td>Anatomy and clearances</td><td class="tnum">20 min</td></tr>
+                <tr><td>Entries, with the trainer drill</td><td class="tnum">25 min</td></tr>
+                <tr><td>Flying the hold: 5 Ts, timing, wind</td><td class="tnum">20 min</td></tr>
+                <tr><td>Reports, regulations, lost comms</td><td class="tnum">10 min</td></tr>
+                <tr><td>Review and questions</td><td class="tnum">10 min</td></tr>
+                <tr><td>Sim: direct, teardrop, parallel, and one nonstandard or DME/GPS hold</td><td class="tnum">1.0 h</td></tr>
+                <tr><td>Flight: holds under the hood, then debrief</td><td class="tnum">1.0 h</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </dd></div>
+        <div><dt>Equipment</dt><dd>Whiteboard, this lesson and its entry trainer, AIM, Instrument Flying Handbook, an en route chart and approach charts with charted holds, a sim or AATD, a view-limiting device, and an R44 with VOR and GPS navigation.</dd></div>
+        <div><dt>Instructor actions</dt><dd>
+          <ul>
+            <li>Draw a standard and a nonstandard hold, and name every part.</li>
+            <li>Read clearances aloud; the student copies, reads back and draws each one.</li>
+            <li>Run the entry drill until answers come in under 10 seconds.</li>
+            <li>Demonstrate one hold in the sim, then coach the rest.</li>
+            <li>Debrief with the student's own timing and wind numbers.</li>
+          </ul>
+        </dd></div>
+        <div><dt>Student actions</dt><dd>
+          <ul>
+            <li>Read AIM 5-3-8 and IFH Chapter 10 before the lesson.</li>
+            <li>Copy, read back, draw and name the entry for every clearance.</li>
+            <li>Fly at least four holds in the sim, one of each entry plus a nonstandard or DME/GPS hold.</li>
+            <li>Make every radio call out loud.</li>
+          </ul>
+        </dd></div>
+        <div><dt>Common errors</dt><dd>
+          <ul>
+            <li>Using the radial as the inbound course</li>
+            <li>Turning the wrong way after the parallel outbound leg</li>
+            <li>Starting the outbound clock at the wrong point</li>
+            <li>Flying the inbound wind correction outbound instead of tripling it</li>
+            <li>Forgetting the entering and leaving reports</li>
+            <li>Letting altitude wander while managing the timing</li>
+          </ul>
+        </dd></div>
+        <div><dt>Completion standards</dt><dd>ACS Area III, Task B. The student uses the correct entry, timing, wind correction and reports, recalculates fuel when given an EFC, and holds altitude ±100 ft, airspeed ±10 kt and heading ±10°, tracking courses within ¾-scale CDI deflection.</dd></div>
+        <div><dt>References</dt><dd>
+          <ul class="refs">
+            <li><a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html">AIM 5-3-3 Additional Reports and 5-3-8 Holding</a></li>
+            <li><a href="https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf">Instrument Flying Handbook (FAA-H-8083-15B), Chapter 10</a></li>
+            <li><a href="https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_2.pdf">Instrument Procedures Handbook (FAA-H-8083-16B), Chapter 2</a></li>
+            <li><a href="https://www.faa.gov/training_testing/testing/acs/instrument_helicopter_acs_14.pdf">Instrument Rating – Helicopter ACS (FAA-S-ACS-14)</a></li>
+            <li>14 CFR 61.57(c), 91.123, 91.167, 91.183, 91.185 and 91.187 (linked above)</li>
+          </ul>
+        </dd></div>
+      </dl>
+    </div>
+    <p class="fine">Written as a study aid from FAA publications. It doesn't replace the regulations, the AIM, the flight manual or instruction from a CFII. Checked December 2026 against AIM Change 3 (July 9, 2026) and the regulations as then published. Check current publications before you fly.</p><nav class="pager" aria-label="More lessons"><a href="#practice-test-1"><span class="label">Previous</span>Practice Test 1</a><a class="nx" href="#flight-plans-clearances"><span class="label">Next</span>IFR Flight Plans and Clearances</a></nav>
+  </section>
+
+  </div>
+</div>
+</article>
+</body>
+</html>

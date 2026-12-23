@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Weather Reports: What Is Happening Now</title></head><body>
+<article class="lesson" data-lesson="observed-weather"><header class="lesson-head"><p class="crumbs"><a href="#lessons">Lessons</a> <span aria-hidden="true">/</span> Instrument Rating, Helicopter</p><h1>Weather Reports: What Is Happening Now</h1><p class="lede">An observation tells you what the weather was a few minutes ago. A forecast tells you what someone expects. After this lesson you can read the main reports quickly and know how old each one might be.</p><dl class="strip strip-lg"><div><dt>ACS</dt><dd>I.B</dd></div><div><dt>Ground</dt><dd>2.0 h</dd></div><div><dt>Sim</dt><dd>None</dd></div><div><dt>Flight</dt><dd>None</dd></div><div class="wide"><dt>Before this lesson</dt><dd>Weather Theory, Fronts and Hazards</dd></div></dl><div class="objectives"><h2 class="label">By the end you can</h2><ol><li>Decode a METAR without a key.</li><li>Read and give a pilot report.</li><li>Use radar and satellite pictures safely.</li><li>Name the flight categories.</li><li>Know which old products are gone.</li></ol></div></header><div class="lesson-body"><nav class="toc" aria-label="Lesson contents"><ol><li><a href="#observed-weather" data-scroll="ow23-words"><span class="toc-num">1</span>Words</a></li><li><a href="#observed-weather" data-scroll="ow23-where"><span class="toc-num">2</span>Where to get it</a></li><li><a href="#observed-weather" data-scroll="ow23-metar"><span class="toc-num">3</span>METAR</a></li><li><a href="#observed-weather" data-scroll="ow23-category"><span class="toc-num">4</span>Flight categories</a></li><li><a href="#observed-weather" data-scroll="ow23-pirep"><span class="toc-num">5</span>Pilot reports</a></li><li><a href="#observed-weather" data-scroll="ow23-radar"><span class="toc-num">6</span>Radar</a></li><li><a href="#observed-weather" data-scroll="ow23-satellite"><span class="toc-num">7</span>Satellite</a></li><li><a href="#observed-weather" data-scroll="ow23-charts"><span class="toc-num">8</span>Charts of what is</a></li><li><a href="#observed-weather" data-scroll="ow23-cards"><span class="toc-num">9</span>Flash cards</a></li><li><a href="#observed-weather" data-scroll="ow23-quiz"><span class="toc-num">10</span>Practice questions</a></li><li><a href="#observed-weather" data-scroll="ow23-plan"><span class="toc-num">11</span>Lesson plan</a></li></ol></nav><div class="lesson-content"><section class="lsec" id="ow23-words"><h2><span class="num">1</span>Words to know</h2><div class="table-wrap"><table class="">
+<thead>
+<tr>
+<th>Word</th>
+<th>Plain meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>METAR</td>
+<td>The hourly weather report from an airport</td>
+</tr>
+<tr>
+<td>SPECI</td>
+<td>An extra METAR sent when something important changes</td>
+</tr>
+<tr>
+<td>PIREP</td>
+<td>A pilot report of weather in flight</td>
+</tr>
+<tr>
+<td>Zulu (Z)</td>
+<td>World time. Prescott is 7 hours behind it all year</td>
+</tr>
+<tr>
+<td>Ceiling</td>
+<td>The lowest broken or overcast layer</td>
+</tr>
+<tr>
+<td>dBZ</td>
+<td>How strong a radar echo is</td>
+</tr>
+</tbody>
+</table></div></section><section class="lsec" id="ow23-where"><h2><span class="num">2</span>Where to get it</h2><ul>
+<li><strong>Online:</strong> aviationweather.gov, and Flight Service at 1800wxbrief.com.</li>
+<li>
+<p><strong>Phone:</strong> 1-800-WX-BRIEF.</p>
+</li>
+<li>
+<p><strong>In flight:</strong> Flight Service on the radio, ATC, or ADS-B weather (FIS-B) on a screen.</p>
+</li>
+</ul>
+<p>Flight Service and the National Weather Service are the official sources. If you use an app, check where its data comes from and how old it is.</p>
+<p class="callout"><b>Some things in older books are gone.</b> Flight Watch on 122.0, HIWAS broadcasts over VORs, and the recorded telephone briefing (TIBS) have all been shut down. So have the weather depiction chart and the radar summary chart.</p>
+<p class="src"><b>Look it up:</b> <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html">AIM 7-1-2</a>; <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html">AIM 7-1-9</a>; <a href="https://www.faa.gov/documentLibrary/media/Notice/N_JO_7110.769_Hazardous_Inflight_Weather_Advisory_Service_-_HIWAS.pdf">HIWAS notice</a></p></section><section class="lsec" id="ow23-metar"><h2><span class="num">3</span>METAR</h2><p>Tap each piece to see what it means.</p>
+<div data-widget="metar-decoder"></div>
+<ul>
+<li>Wind is from <strong>true</strong> north in a METAR. The tower and ATIS give you <strong>magnetic</strong>, to match the runway.</li>
+<li>
+<p>Cloud heights are above the <strong>ground</strong>.</p>
+</li>
+<li>
+<p>Reports come out about once an hour, near the top of the hour.</p>
+</li>
+</ul>
+<div class="table-wrap"><table class="stack">
+<thead>
+<tr>
+<th>Code</th>
+<th>Eighths of the sky covered</th>
+<th>A ceiling?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Code">SKC or CLR</td>
+<td data-label="Eighths of the sky covered">None</td>
+<td data-label="A ceiling?">No</td>
+</tr>
+<tr>
+<td data-label="Code">FEW</td>
+<td data-label="Eighths of the sky covered">1 to 2</td>
+<td data-label="A ceiling?">No</td>
+</tr>
+<tr>
+<td data-label="Code">SCT</td>
+<td data-label="Eighths of the sky covered">3 to 4</td>
+<td data-label="A ceiling?">No</td>
+</tr>
+<tr>
+<td data-label="Code">BKN</td>
+<td data-label="Eighths of the sky covered">5 to 7</td>
+<td data-label="A ceiling?"><strong>Yes</strong></td>
+</tr>
+<tr>
+<td data-label="Code">OVC</td>
+<td data-label="Eighths of the sky covered">8</td>
+<td data-label="A ceiling?"><strong>Yes</strong></td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table class="">
+<thead>
+<tr>
+<th>Weather code</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Weather code">RA, SN, DZ</td>
+<td data-label="Meaning">Rain, snow, drizzle</td>
+</tr>
+<tr>
+<td data-label="Weather code">FG, BR, HZ</td>
+<td data-label="Meaning">Fog, mist, haze</td>
+</tr>
+<tr>
+<td data-label="Weather code">TS, SH, FZ</td>
+<td data-label="Meaning">Thunderstorm, showers, freezing</td>
+</tr>
+<tr>
+<td data-label="Weather code">− or +</td>
+<td data-label="Meaning">Light or heavy</td>
+</tr>
+<tr>
+<td data-label="Weather code">VC</td>
+<td data-label="Meaning">Nearby: 5 to 10 miles</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>AO1</strong> stations can't tell rain from snow. <strong>AO2</strong> stations can.</p>
+<p class="src"><b>Look it up:</b> <a href="https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf">Aviation Weather Handbook 24.4</a>; <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html">AIM 7-1-29</a></p></section><section class="lsec" id="ow23-category"><h2><span class="num">4</span>Flight categories</h2><div data-widget="flight-category"></div>
+<p>Use whichever is <strong>worse</strong>, ceiling or visibility.</p>
+<p class="src"><b>Look it up:</b> <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html">AIM 7-1-7</a></p></section><section class="lsec" id="ow23-pirep"><h2><span class="num">5</span>Pilot reports</h2><p>A PIREP is the only direct word on ice, turbulence and cloud tops. <strong>UA</strong> is routine and <strong>UUA</strong> is urgent.</p>
+<div class="clearance">
+<p>KPRC UA /OV PRC090010/TM 1915/FL085/TP R44/SK BKN080/TA 04/TB LGT/RM SMOOTH ABOVE 090</p>
+</div>
+<p>Over a point 10 miles east of the Prescott VOR, at 1915Z and 8,500 ft, an R44 reports: broken cloud at 8,000 ft, 4°C, light turbulence, and smooth above 9,000 ft.</p>
+<p>Every PIREP needs a location, time, altitude, aircraft type and at least one weather item. Give them freely. For wind shear, say how much <strong>airspeed you gained or lost</strong> and at what altitude. Don't say "positive" or "negative".</p>
+<p class="src"><b>Look it up:</b> <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html">AIM 7-1-18</a>; <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html">AIM 7-1-22</a>; <a href="https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf">Aviation Weather Handbook 24.5</a></p></section><section class="lsec" id="ow23-radar"><h2><span class="num">6</span>Radar</h2><p>Radar sees rain, snow and hail. It does <strong>not</strong> see cloud, fog or turbulence.</p>
+<div class="table-wrap"><table class="">
+<thead>
+<tr>
+<th>Echo strength</th>
+<th>ATC will call it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Echo strength">Below 26 dBZ</td>
+<td data-label="ATC will call it">Light</td>
+</tr>
+<tr>
+<td data-label="Echo strength">26 to 40</td>
+<td data-label="ATC will call it">Moderate</td>
+</tr>
+<tr>
+<td data-label="Echo strength">Above 40 to 50</td>
+<td data-label="ATC will call it">Heavy</td>
+</tr>
+<tr>
+<td data-label="Echo strength">Above 50</td>
+<td data-label="ATC will call it">Extreme</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Base reflectivity:</strong> the lowest slice. Shows rain near the ground.</li>
+<li>
+<p><strong>Composite reflectivity:</strong> the strongest echo at any height. Shows storms building.</p>
+</li>
+<li>
+<p>Mountains block the beam, and far from the station it passes over the top of low weather.</p>
+</li>
+</ul>
+<p class="callout"><b>The picture in your cockpit is old.</b> It can be 15 to 20 minutes behind what it shows. Use it to choose a route around storms, never to pick a gap between them.</p>
+<p class="src"><b>Look it up:</b> <a href="https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf">Aviation Weather Handbook Ch. 15</a>; <a href="https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf">Aviation Weather Handbook 24.6</a>; <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html">AIM 7-1-12</a>; <a href="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html">AIM 7-1-27</a></p></section><section class="lsec" id="ow23-satellite"><h2><span class="num">7</span>Satellite</h2><div class="table-wrap"><table class="stack">
+<thead>
+<tr>
+<th>Picture</th>
+<th>Works</th>
+<th>Bright means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Picture">Visible</td>
+<td data-label="Works">Day only</td>
+<td data-label="Bright means">Thick cloud, or snow on the ground</td>
+</tr>
+<tr>
+<td data-label="Picture">Infrared</td>
+<td data-label="Works">Day and night</td>
+<td data-label="Bright means">Cold, so high cloud tops</td>
+</tr>
+<tr>
+<td data-label="Picture">Water vapor</td>
+<td data-label="Works">Day and night</td>
+<td data-label="Bright means">Moist air higher up</td>
+</tr>
+</tbody>
+</table></div>
+<p class="src"><b>Look it up:</b> <a href="https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf">Aviation Weather Handbook 24.7</a></p></section><section class="lsec" id="ow23-charts"><h2><span class="num">8</span>Charts of what is</h2><ul>
+<li><strong>Surface analysis:</strong> highs, lows, fronts and isobars. Made every 3 hours. Best for the big picture.</li>
+<li>
+<p><strong>Constant pressure charts:</strong> wind and temperature up high. They're named by pressure.</p>
+</li>
+<li>
+<p><strong>Freezing level graphics:</strong> the lowest altitude where the air reaches 0°C. Updated hourly.</p>
+</li>
+</ul>
+<div class="table-wrap"><table class="">
+<thead>
+<tr>
+<th>Chart</th>
+<th>About how high</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Chart">850 mb</td>
+<td data-label="About how high">5,000 ft</td>
+</tr>
+<tr>
+<td data-label="Chart">700 mb</td>
+<td data-label="About how high">10,000 ft</td>
+</tr>
+<tr>
+<td data-label="Chart">500 mb</td>
+<td data-label="About how high">18,000 ft</td>
+</tr>
+<tr>
+<td data-label="Chart">300 mb</td>
+<td data-label="About how high">30,000 ft</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Wind barbs:</strong> the staff points to where the wind comes from. A half barb is 5 knots, a full barb 10, a flag 50.</p>
+<p class="src"><b>Look it up:</b> <a href="https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf">Aviation Weather Handbook Ch. 25</a></p></section><section class="lsec" id="ow23-cards"><h2><span class="num">9</span>Flash cards</h2><p>39 cards. Tap one to flip it, then mark it. Your marks stay on this device.</p><div data-widget="cards"></div></section><section class="lsec" id="ow23-quiz"><h2><span class="num">10</span>Practice questions</h2><p>Written in the style of the FAA knowledge test. They are not actual FAA test questions.</p><div data-widget="quiz"></div></section><section class="lsec" id="ow23-plan"><h2><span class="num">11</span>Lesson plan for instructors</h2><div class="table-wrap"><table class="stack">
+<thead>
+<tr>
+<th>Part</th>
+<th>Plan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objective</td>
+<td>The student decodes current reports and explains how old and how reliable each one is</td>
+</tr>
+<tr>
+<td>Schedule</td>
+<td>Sources 10 min; METARs 40 min; PIREPs 15 min; radar and satellite 30 min; charts 20 min; review 5 min</td>
+</tr>
+<tr>
+<td>Equipment</td>
+<td>Live aviationweather.gov, this lesson</td>
+</tr>
+<tr>
+<td>Student actions</td>
+<td>Decodes five current METARs aloud. Writes a PIREP for the last flight</td>
+</tr>
+<tr>
+<td>Common errors</td>
+<td>Using magnetic wind in a METAR; calling scattered a ceiling; steering through gaps on a cockpit radar picture</td>
+</tr>
+<tr>
+<td>Completion</td>
+<td>Decodes three METARs and one PIREP with no errors. ACS task I.B</td>
+</tr>
+</tbody>
+</table></div></section><p class="fine">Written as a study aid from FAA publications. It doesn't replace the regulations, the AIM, the flight manual or instruction from a CFII. Checked December 2026 against AIM Change 3 (July 9, 2026) and the regulations as then published. Check current publications before you fly.</p><nav class="pager" aria-label="More lessons"><a href="#fronts-hazards"><span class="label">Previous</span>Air Masses, Fronts and Weather Hazards</a><a class="nx" href="#forecast-weather"><span class="label">Next</span>Weather Forecasts: What Is Coming</a></nav></div></div></article></body></html>
