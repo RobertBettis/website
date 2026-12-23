@@ -1,0 +1,389 @@
+{
+"decks": [
+{
+"t": "GPS basics",
+"cards": [
+{
+"i": "b005e89f",
+"f": "What does RNAV stand for?",
+"b": "Area navigation: flying to any point. GPS is one kind.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-22</a>"
+},
+{
+"i": "807b37e4",
+"f": "How many satellites for a position in three dimensions?",
+"b": "Four.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-26</a>"
+},
+{
+"i": "a608476a",
+"f": "How many satellites does RAIM need?",
+"b": "Five, or four plus the altimeter.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-26</a>"
+},
+{
+"i": "b7546b1a",
+"f": "What does RAIM do?",
+"b": "Checks that the GPS position can be trusted.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-26</a>"
+},
+{
+"i": "3145890e",
+"f": "What does WAAS add?",
+"b": "Corrections and an integrity check that make a glidepath possible.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-32</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-18</a>"
+},
+{
+"i": "506c86ce",
+"f": "What do you need to fly a GPS approach?",
+"b": "An IFR-approved unit, a current database with the approach in it, integrity (RAIM or WAAS), and GPS in the title.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-17</a>"
+},
+{
+"i": "5a2aed11",
+"f": "May you type in the waypoints of an approach yourself?",
+"b": "No. Load it from the database by name.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-17</a>"
+},
+{
+"i": "16a09a64",
+"f": "Can a handheld GPS be used for IFR?",
+"b": "No, however it's mounted.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-26</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-17</a>"
+},
+{
+"i": "d5392b2b",
+"f": "No WAAS: what do you check before the flight?",
+"b": "A RAIM prediction for your arrival time.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-17</a>"
+}
+]
+},
+{
+"t": "Lines of minimums",
+"cards": [
+{
+"i": "caa74c7b",
+"f": "Which lines have a glidepath and a DA?",
+"b": "LPV and LNAV/VNAV.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "dd0ab310",
+"f": "Which lines are flown to an MDA?",
+"b": "LP, LNAV and circling.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "a78a37dc",
+"f": "Your GPS has no WAAS. Which lines can you fly?",
+"b": "LNAV and circling.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "98c96645",
+"f": "Is LPV a precision approach?",
+"b": "No. It's an approach with vertical guidance (APV).",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-18</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-50</a>"
+},
+{
+"i": "d36910a9",
+"f": "How low can LPV minimums go?",
+"b": "200 ft above touchdown and ½ SM.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-18</a>"
+},
+{
+"i": "36d435ee",
+"f": "You see a glidepath on the LNAV line. May you just follow it?",
+"b": "It's only advisory. Stay at or above every published altitude.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-23</a>"
+},
+{
+"i": "7b7a6be3",
+"f": "What does \"RNP APCH – GPS\" on a chart mean?",
+"b": "You must have GPS to fly it.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_2.html\">AIM 1-2-2</a>"
+},
+{
+"i": "dd859c9f",
+"f": "Without WAAS, can you plan GPS approaches at both destination and alternate?",
+"b": "No. At one or the other, not both.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-17</a>"
+}
+]
+},
+{
+"t": "Arriving",
+"cards": [
+{
+"i": "fabd9a80",
+"f": "What does TAA stand for, and what does it replace?",
+"b": "Terminal arrival area. It replaces the MSA on many RNAV charts.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-18</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "376c4aef",
+"f": "What shape is a standard TAA?",
+"b": "A T.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-18</a>"
+},
+{
+"i": "cf4bf2f6",
+"f": "TAA boundaries: radials from the fix or courses to it?",
+"b": "Magnetic courses to the fix.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "a7a91799",
+"f": "Your area says NoPT. Do you fly the hold?",
+"b": "No, unless ATC clears you for it.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(j)</a>"
+},
+{
+"i": "f23be545",
+"f": "Your area doesn't say NoPT and a hold is drawn at the fix. What do you do?",
+"b": "Fly the hold once to turn around, with the charted leg length.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-9</a>"
+},
+{
+"i": "7364e8ea",
+"f": "Cleared to the IAF but not for the approach. May you descend?",
+"b": "No. Keep your assigned altitude.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/91.123\">14 CFR 91.123</a>"
+},
+{
+"i": "3a69003e",
+"f": "Load or activate: what's the difference?",
+"b": "Load adds the approach to your plan. Activate starts guidance to its first fix now.",
+"s": "GPS unit guide"
+},
+{
+"i": "0e85b40e",
+"f": "What isn't guaranteed if you join partway along on your own?",
+"b": "Terrain clearance.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-30</a>"
+}
+]
+},
+{
+"t": "Scale, turns and the missed approach",
+"cards": [
+{
+"i": "03c1607a",
+"f": "CDI full scale en route, without WAAS?",
+"b": "5 NM each side.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-30</a>"
+},
+{
+"i": "9597bd62",
+"f": "CDI full scale within 30 NM of the airport?",
+"b": "1 NM each side.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-30</a>"
+},
+{
+"i": "2cf01e0f",
+"f": "CDI full scale from the FAF, without WAAS?",
+"b": "0.3 NM each side.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-30</a>"
+},
+{
+"i": "0970a5dc",
+"f": "When does the scale start narrowing?",
+"b": "2 NM before the FAF.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-30</a>"
+},
+{
+"i": "43082611",
+"f": "The needle moves out near the FAF, but you're flying straight. Why?",
+"b": "The scale is tightening. The same distance off course shows as a bigger deflection.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-30</a>"
+},
+{
+"i": "523b87ff",
+"f": "APR doesn't come on by the FAF. What do you do?",
+"b": "Don't descend. Fly to the missed approach waypoint and go missed.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-30</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-17</a>"
+},
+{
+"i": "af86ae34",
+"f": "RAIM fails before the FAF?",
+"b": "Don't descend. Fly to the MAWP and go missed.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-17</a>"
+},
+{
+"i": "4df7d6bb",
+"f": "RAIM fails after the FAF?",
+"b": "Climb and fly the missed approach.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-17</a>"
+},
+{
+"i": "023bdb0e",
+"f": "Fly-by waypoint: when do you turn?",
+"b": "Before it, so you roll out on the next course.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_2.html\">AIM 1-2-1</a>"
+},
+{
+"i": "ed1765b8",
+"f": "Fly-over waypoint: when do you turn?",
+"b": "After you cross it.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_2.html\">AIM 1-2-1</a>"
+},
+{
+"i": "d517256a",
+"f": "Which approach waypoints are usually fly-over?",
+"b": "The missed approach waypoint and the missed approach hold.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-18</a>"
+},
+{
+"i": "3ac87fc8",
+"f": "Does the GPS go past the missed approach waypoint by itself?",
+"b": "No. You must tell it to continue.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-17</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-30</a>"
+},
+{
+"i": "2b79f66b",
+"f": "Going missed early: when may you turn?",
+"b": "Not before the missed approach waypoint.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-17</a>"
+}
+]
+},
+{
+"t": "Prescott RNAV (GPS) RWY 21L, Amdt 2D",
+"cards": [
+{
+"i": "f17716db",
+"f": "Final approach course and fix?",
+"b": "208°, with the FAF at HUMTY, 7,900 ft.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">Prescott RNAV (GPS) RWY 21L</a>"
+},
+{
+"i": "e21f501e",
+"f": "Center fix and its hold?",
+"b": "PEVYU: inbound 208°, right turns, 7 NM legs, at or above 9,100 ft.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">Prescott RNAV (GPS) RWY 21L</a>"
+},
+{
+"i": "7ff30152",
+"f": "LNAV minimums, Category A?",
+"b": "5,480 ft and ½ SM. A helicopter at 90 KIAS or less may use ¼ SM.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">Prescott RNAV (GPS) RWY 21L</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "31b8bf24",
+"f": "Missed approach?",
+"b": "Climb to 5,500, then a climbing right turn to 9,100 direct DILLY and hold.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">Prescott RNAV (GPS) RWY 21L</a>"
+},
+{
+"i": "102eabd9",
+"f": "Arriving from the southwest: straight in?",
+"b": "No. That half isn't marked NoPT, so fly the hold at PEVYU.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">Prescott RNAV (GPS) RWY 21L</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "You are flying a COPTER RNAV (GPS) approach. Which statement is correct?",
+"a": [
+"You may halve the published visibility, as on other approaches.",
+"You may fly the final segment at any speed up to 120 KIAS.",
+"Use the published minimums with no reduction, and fly no faster than 70 KIAS on the final and missed approach segments unless the chart says otherwise."
+],
+"c": 2,
+"why": "Copter procedures are built for helicopters, so their minimums are used as published with no visibility reduction. Copter approaches are flown at 90 KIAS or less, and RNAV (GPS) Copter approaches are limited to 70 KIAS on the final and missed approach segments, unless the chart shows a different speed.",
+"src": [
+{
+"t": "AIM 10-1-2",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html"
+},
+{
+"t": "14 CFR 97.3",
+"u": "https://www.law.cornell.edu/cfr/text/14/97.3"
+}
+]
+},
+{
+"q": "Your IFR GPS has no WAAS. Which line of minimums do you use?",
+"a": [
+"LNAV",
+"LPV",
+"LP"
+],
+"c": 0,
+"why": "LPV and LP need WAAS. LNAV can be flown by any IFR approach GPS.",
+"src": [
+{
+"t": "AIM 5-4-5",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html"
+}
+]
+},
+{
+"q": "ATC says \"proceed direct PEVYU\" with no approach clearance. The TAA altitude is lower than yours. May you descend?",
+"a": [
+"No, keep your assigned altitude",
+"Yes, once inside 30 NM",
+"Yes, once inside 10 NM"
+],
+"c": 0,
+"why": "You may use TAA altitudes only when cleared for the approach. Cleared to a fix is not cleared to descend.",
+"src": [
+{
+"t": "AIM 5-4-5",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html"
+}
+]
+},
+{
+"q": "You are 2 NM from the FAF and approach mode (APR) has not come on. What do you do?",
+"a": [
+"Don't descend; fly to the missed approach waypoint and go missed",
+"Descend to the MDA with extra care",
+"Type the final approach fix in by hand"
+],
+"c": 0,
+"why": "Without approach mode you don't have the tight scale or integrity check that the final descent needs.",
+"src": [
+{
+"t": "IFH p. 9-30",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "What is full-scale CDI deflection at the FAF on a GPS without WAAS?",
+"a": [
+"0.3 NM",
+"1 NM",
+"5 NM"
+],
+"c": 0,
+"why": "It is 5 NM en route, 1 NM within 30 NM of the airport, and narrows to 0.3 NM over the last 2 NM to the FAF.",
+"src": [
+{
+"t": "IFH p. 9-30",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "You start the missed approach a mile before the missed approach waypoint. When may you turn?",
+"a": [
+"After crossing the missed approach waypoint",
+"Right away, once climbing",
+"At 400 ft above the ground"
+],
+"c": 0,
+"why": "Climb at once, but the procedure protects the turn only from the missed approach waypoint.",
+"src": [
+{
+"t": "AIM 1-1-17",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+}
+]
+}
+]
+}

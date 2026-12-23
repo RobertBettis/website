@@ -1,0 +1,426 @@
+{
+"decks": [
+{
+"t": "Air masses and fronts",
+"cards": [
+{
+"i": "7adf2857",
+"f": "What is an air mass?",
+"b": "A large body of air with about the same temperature and moisture throughout.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 11</a>"
+},
+{
+"i": "fa7697e7",
+"f": "Maritime tropical air is what?",
+"b": "Warm and moist.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 11</a>"
+},
+{
+"i": "fdfd930c",
+"f": "Continental polar air is what?",
+"b": "Cold and dry.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 11</a>"
+},
+{
+"i": "e9fb8389",
+"f": "What is a front?",
+"b": "The boundary between two air masses.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 11</a>"
+},
+{
+"i": "0cce0b1e",
+"f": "Cold front symbol?",
+"b": "Blue line with triangles pointing the way it moves.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 11</a>"
+},
+{
+"i": "4c82fd98",
+"f": "Warm front symbol?",
+"b": "Red line with half circles pointing the way it moves.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 11</a>"
+},
+{
+"i": "b05d4e6b",
+"f": "Stationary front symbol?",
+"b": "Blue triangles and red half circles on opposite sides.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 11</a>"
+},
+{
+"i": "6633446c",
+"f": "Occluded front symbol?",
+"b": "Purple triangles and half circles on the same side.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 11</a>"
+},
+{
+"i": "fb5b3083",
+"f": "Weather at a cold front?",
+"b": "A narrow band of showers and thunderstorms, gusts, then cooler and drier air.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 11</a>"
+},
+{
+"i": "6fc760cb",
+"f": "Weather at a warm front?",
+"b": "Wide layers of cloud, steady rain, low ceilings and fog.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 11</a>"
+},
+{
+"i": "be468e42",
+"f": "How does an occluded front form?",
+"b": "A cold front catches up with a warm front.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 11</a>"
+},
+{
+"i": "7d3c86fd",
+"f": "What is a dryline?",
+"b": "A boundary between moist and hot, dry air. Storms often form along it.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 11</a>"
+},
+{
+"i": "316b0b60",
+"f": "Which front brings freezing rain most often?",
+"b": "A warm front.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 20</a>"
+}
+]
+},
+{
+"t": "Turbulence and wind shear",
+"cards": [
+{
+"i": "bd968baf",
+"f": "Four causes of turbulence?",
+"b": "Rising warm air, wind over obstacles, mountain waves and wind shear.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 19</a>"
+},
+{
+"i": "4a01730c",
+"f": "Clouds that mark a mountain wave?",
+"b": "Lens-shaped (lenticular), cap and rotor clouds.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 16</a>"
+},
+{
+"i": "df0eadaa",
+"f": "Where is the worst mountain wave turbulence?",
+"b": "In and near the rotor, downwind of the ridge.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 16</a>"
+},
+{
+"i": "0f09d3c2",
+"f": "Moderate turbulence?",
+"b": "Changes in altitude or attitude, but you stay in control.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-21</a>"
+},
+{
+"i": "1c01ba13",
+"f": "Severe turbulence?",
+"b": "Large, abrupt changes. You may lose control for a moment.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-21</a>"
+},
+{
+"i": "f0f25438",
+"f": "Extreme turbulence?",
+"b": "Tossed violently. Nearly impossible to control.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-21</a>"
+},
+{
+"i": "132fa19c",
+"f": "How strong can a microburst's downdraft be?",
+"b": "Up to 6,000 ft per minute.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-24</a>"
+},
+{
+"i": "8ab3570c",
+"f": "How long does a microburst last?",
+"b": "Seldom more than 15 minutes.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-24</a>"
+},
+{
+"i": "9093edd1",
+"f": "Order of winds as you fly through a microburst?",
+"b": "Headwind, downdraft, tailwind.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-24</a>"
+},
+{
+"i": "cf893873",
+"f": "Can a microburst happen without rain at the ground?",
+"b": "Yes. Blowing dust may be the only sign.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-24</a>"
+}
+]
+},
+{
+"t": "Thunderstorms",
+"cards": [
+{
+"i": "b1246223",
+"f": "Three things a thunderstorm needs?",
+"b": "Moisture, unstable air and lift.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 22.2</a>"
+},
+{
+"i": "ee0d81f0",
+"f": "Three stages of a thunderstorm?",
+"b": "Towering cumulus, mature, dissipating.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 22.3</a>"
+},
+{
+"i": "0eb439aa",
+"f": "What marks the start of the mature stage?",
+"b": "Rain reaches the ground.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 22.3</a>"
+},
+{
+"i": "b6dd9b77",
+"f": "What makes a thunderstorm severe?",
+"b": "Wind of 50 knots, hail ¾ inch, or a tornado.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-26</a>"
+},
+{
+"i": "6ee8e7b8",
+"f": "How far to stay from a severe storm?",
+"b": "At least 20 miles.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-27</a>"
+},
+{
+"i": "b28dff09",
+"f": "How far apart must two strong storms be to fly between them?",
+"b": "At least 40 miles.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 22.8</a>"
+},
+{
+"i": "c74769fb",
+"f": "What does embedded mean?",
+"b": "Hidden inside other cloud.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 22</a>"
+},
+{
+"i": "c183845c",
+"f": "What is a squall line?",
+"b": "A line of thunderstorms, sometimes hundreds of miles long.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 22.4</a>"
+},
+{
+"i": "e5fba490",
+"f": "At what temperatures is a lightning strike most likely?",
+"b": "From −5°C to +5°C.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-26</a>"
+},
+{
+"i": "6afaadbc",
+"f": "Storm tops at 35,000 ft mean what?",
+"b": "Extremely hazardous.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-27</a>"
+}
+]
+},
+{
+"t": "Ice",
+"cards": [
+{
+"i": "2c2aea0f",
+"f": "What does structural ice need?",
+"b": "Visible moisture and a surface at or below 0°C.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 20</a>"
+},
+{
+"i": "af42456b",
+"f": "What does rime ice look like?",
+"b": "White, rough and milky.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 20.3</a>"
+},
+{
+"i": "dfcf41f2",
+"f": "What does clear ice look like?",
+"b": "Glossy, like glass.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 20.3</a>"
+},
+{
+"i": "95424760",
+"f": "Which kind of ice is more dangerous?",
+"b": "Clear. It's heavy, hard to see and hard to remove.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 20.3</a>"
+},
+{
+"i": "d2a361d8",
+"f": "Temperatures for almost all icing?",
+"b": "0 to −20°C.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 20.3</a>"
+},
+{
+"i": "a2605e6a",
+"f": "Ice pellets at your altitude tell you what?",
+"b": "There is freezing rain above.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 14.4</a>"
+},
+{
+"i": "02e5c0e5",
+"f": "Moderate icing rate?",
+"b": "1 to 3 inches an hour.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-19</a>"
+},
+{
+"i": "63a15621",
+"f": "Severe icing rate?",
+"b": "More than 3 inches an hour. Leave at once.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-19</a>"
+},
+{
+"i": "f5b6bc2a",
+"f": "What ice protection does an R44 have?",
+"b": "None. Flight in known icing is prohibited.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "What marks the start of the mature stage of a thunderstorm cell?",
+"a": [
+"The cloud top reaches the freezing level.",
+"Precipitation reaches the surface.",
+"The updraft ends and only downdrafts remain."
+],
+"c": 1,
+"why": "A cell has three stages: towering cumulus, mature and dissipating. It becomes mature when precipitation reaches the surface. The dissipating stage is marked by a strong downdraft within the precipitation area as sinking air replaces the updraft. A cell needs three ingredients to form: sufficient water vapor, unstable air and a lifting mechanism.",
+"src": [
+{
+"t": "Aviation Weather Handbook 22.2 and 22.3, pp. 22-2 to 22-3",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "How long does an individual microburst usually last once it strikes the ground, and how strong can its downdraft be?",
+"a": [
+"Seldom longer than 15 minutes; downdrafts as strong as 6,000 feet per minute.",
+"About an hour; downdrafts up to 1,500 feet per minute.",
+"Two to five minutes; downdrafts up to 600 feet per minute."
+],
+"c": 0,
+"why": "The AIM says an individual microburst seldom lasts longer than 15 minutes from the time it strikes the ground until it dissipates, with downdrafts as strong as 6,000 feet per minute. Horizontal winds near the surface can reach 45 knots, so an aircraft crossing it can meet a 90-knot shear: a 45-knot headwind that becomes a 45-knot tailwind.",
+"src": [
+{
+"t": "AIM 7-1-24",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html"
+}
+]
+},
+{
+"q": "You are flying at an outside air temperature of −3°C and meet freezing rain. What does that tell you about the air above you?",
+"a": [
+"A layer above you is warmer than freezing.",
+"The temperature falls steadily all the way up.",
+"The air above is too dry to cause icing."
+],
+"c": 0,
+"why": "Freezing rain begins as rain in a layer of above-freezing air aloft and then falls into a shallow below-freezing layer, where the drops freeze on contact with objects such as an aircraft. So warmer air lies above you. Freezing rain and freezing drizzle below a front are a favored place for severe clear icing.",
+"src": [
+{
+"t": "Aviation Weather Handbook 14.4, pp. 14-4 to 14-5",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+},
+{
+"t": "Aviation Weather Handbook 20.3, pp. 20-2 to 20-5",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "What weather is typical as a fast cold front passes?",
+"a": [
+"A narrow band of showers and storms, a wind shift, then cooler air",
+"Hours of steady rain and fog",
+"No change in wind or temperature"
+],
+"c": 0,
+"why": "Cold air wedges under warm air and lifts it steeply.",
+"src": [
+{
+"t": "Aviation Weather Handbook Ch. 11",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "You see ice pellets at your altitude. What is likely above you?",
+"a": [
+"Freezing rain",
+"Clear, dry air",
+"Only snow"
+],
+"c": 0,
+"why": "Ice pellets are rain that fell from a warm layer and froze on the way down. Climbing takes you into the freezing rain.",
+"src": [
+{
+"t": "Aviation Weather Handbook 14.4",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "What marks the most dangerous stage of a thunderstorm?",
+"a": [
+"Updrafts and downdrafts at the same time, with rain at the ground",
+"Only updrafts, with no rain",
+"Only light downdrafts"
+],
+"c": 0,
+"why": "That is the mature stage. It begins when rain first reaches the ground.",
+"src": [
+{
+"t": "Aviation Weather Handbook 22.3",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "Two severe storms are 25 miles apart. May you plan to fly between them?",
+"a": [
+"No, you want at least 40 miles between them",
+"Yes, if you stay in the middle",
+"Yes, if both are moving away"
+],
+"c": 0,
+"why": "You should stay 20 miles from each, so the gap must be at least 40.",
+"src": [
+{
+"t": "Aviation Weather Handbook 22.8",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "Large supercooled drops hit a helicopter at −4°C. What ice forms?",
+"a": [
+"Clear ice",
+"Rime ice",
+"Frost"
+],
+"c": 0,
+"why": "Large drops spread before they freeze, which makes smooth, clear ice. It is more likely warmer than −10°C.",
+"src": [
+{
+"t": "Aviation Weather Handbook 20.3",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "Lens-shaped clouds sit over a ridge on a windy day. What should you expect?",
+"a": [
+"Strong turbulence downwind of the ridge",
+"Smooth air at all altitudes",
+"Fog in the valley"
+],
+"c": 0,
+"why": "Lenticular clouds mark a mountain wave. The rotor below and downwind can be violent.",
+"src": [
+{
+"t": "Aviation Weather Handbook Ch. 16",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+}
+]
+}

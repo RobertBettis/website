@@ -1,0 +1,337 @@
+{
+"decks": [
+{
+"t": "The ILS",
+"cards": [
+{
+"i": "6e452922",
+"f": "What does ILS stand for?",
+"b": "Instrument landing system.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+},
+{
+"i": "48006edd",
+"f": "What does the localizer give you?",
+"b": "Left and right guidance to the runway.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+},
+{
+"i": "6f226c9a",
+"f": "What does the glide slope give you?",
+"b": "Up and down guidance, usually along a 3° path.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+},
+{
+"i": "65f673ed",
+"f": "Localizer frequency range?",
+"b": "108.10 to 111.95 MHz, odd tenths only.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-35</a>"
+},
+{
+"i": "4fa3f9ce",
+"f": "How do you tune the glide slope?",
+"b": "You don't. It is paired with the localizer frequency.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-39</a>"
+},
+{
+"i": "a6cc49f2",
+"f": "What Morse letter begins an ILS identifier?",
+"b": "I, which is two dots.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+},
+{
+"i": "a5bb37ae",
+"f": "Where is the localizer antenna?",
+"b": "Past the departure end of the runway.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-35</a>"
+},
+{
+"i": "b688908d",
+"f": "Where is the glide slope antenna?",
+"b": "Beside the runway, 750 to 1,250 ft from the approach end.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+},
+{
+"i": "a78da145",
+"f": "How wide is the localizer at the threshold?",
+"b": "700 ft, from full left to full right.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+},
+{
+"i": "f27a919b",
+"f": "How far out can you use the localizer?",
+"b": "18 NM within 10° of course. 10 NM from 10° to 35°.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+},
+{
+"i": "307a5b3e",
+"f": "How thick is the glide slope?",
+"b": "1.4°.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+},
+{
+"i": "a1753365",
+"f": "How far out is the glide slope normally usable?",
+"b": "10 NM.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+},
+{
+"i": "3413065a",
+"f": "Why join the glide slope from below?",
+"b": "False glide slopes sit at steeper angles, so you meet the real one first.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-40</a>"
+},
+{
+"i": "697cb3d3",
+"f": "Outer marker light and sound?",
+"b": "Blue light, low-pitched dashes.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-40</a>"
+},
+{
+"i": "e2ffb4e9",
+"f": "Middle marker light and sound?",
+"b": "Amber light, dots and dashes. The FAA no longer requires them.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-40</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+},
+{
+"i": "fc961fa6",
+"f": "Inner marker light and sound?",
+"b": "White light, high-pitched dots.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-40</a>"
+},
+{
+"i": "88d80ad0",
+"f": "What is a compass locator?",
+"b": "A low-power radio beacon placed at a marker site.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+}
+]
+},
+{
+"t": "Flying it",
+"cards": [
+{
+"i": "8ee7082c",
+"f": "Glide slope needle above center. Where are you?",
+"b": "Below the path. Descend less.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-40</a>"
+},
+{
+"i": "21f1881a",
+"f": "Localizer needle left of center on the front course. Which way do you turn?",
+"b": "Left, toward the needle.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-40</a>"
+},
+{
+"i": "cc9f4bcc",
+"f": "Quick descent rate for a 3° path?",
+"b": "Groundspeed times 5. 80 knots is about 400 ft per minute.",
+"s": "Computed from the angle"
+},
+{
+"i": "d52b3308",
+"f": "You pick up a 15-knot headwind on the glide slope. What happens to your descent rate?",
+"b": "It needs to be lower, because your groundspeed is lower.",
+"s": "Computed from the angle"
+},
+{
+"i": "51cbd61b",
+"f": "Glide slope fails on final. What now?",
+"b": "Fly the localizer-only approach to its MDA if it's published and you briefed it. Otherwise go missed.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+},
+{
+"i": "a8c726e0",
+"f": "Localizer fails. What now?",
+"b": "Go missed. There is no ILS without a localizer.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+},
+{
+"i": "61564164",
+"f": "How does a plain needle read when you fly inbound on a back course?",
+"b": "Backwards. You fly away from the needle.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-40</a>"
+},
+{
+"i": "9af6a31d",
+"f": "Largest deflection allowed on the checkride?",
+"b": "¾ scale on either needle.",
+"s": "<a href=\"https://www.faa.gov/training_testing/testing/acs/instrument_helicopter_acs_14.pdf\">FAA-S-ACS-14</a>"
+}
+]
+},
+{
+"t": "Decision and minimums",
+"cards": [
+{
+"i": "92930c14",
+"f": "What is a DA?",
+"b": "Decision altitude: the altitude on a glidepath where you go missed unless you have what you need to land.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175</a>"
+},
+{
+"i": "e684802a",
+"f": "Three things you need to go below the DA?",
+"b": "A normal descent to the runway, the required flight visibility, and a runway reference in sight.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175</a>"
+},
+{
+"i": "4de5224c",
+"f": "How low can approach lights alone take you?",
+"b": "100 ft above the touchdown zone, unless you also see the red terminating or side row bars.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175</a>"
+},
+{
+"i": "a66b20e2",
+"f": "Lowest Category I decision height?",
+"b": "200 ft.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+},
+{
+"i": "0c161e15",
+"f": "Standard Category I runway visual range?",
+"b": "2,400 ft, or 1,800 ft with extra lighting or equipment.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+},
+{
+"i": "cb2fe17e",
+"f": "Who may fly Category II and III?",
+"b": "Only pilots with special approval, in approved aircraft, at approved runways.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-35</a>"
+},
+{
+"i": "e8625124",
+"f": "Is an LPV a precision approach?",
+"b": "Officially no. It is an approach with vertical guidance, though it can have a 200 ft decision height.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "15c1bfe1",
+"f": "What makes an LPV possible?",
+"b": "WAAS, which corrects the GPS signal.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-18</a>"
+},
+{
+"i": "ff5551f9",
+"f": "When is the ILS critical area protected?",
+"b": "When the ceiling is below 800 ft or visibility is below 2 miles, and an arrival is inside the outer marker.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-9</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "On an ILS the glide slope needle is one dot above center. Where are you?",
+"a": [
+"Below the glide slope",
+"Above the glide slope",
+"Left of the localizer"
+],
+"c": 0,
+"why": "The needle shows where the path is. A needle above center means the path is above you.",
+"src": [
+{
+"t": "IFH p. 9-40",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "You track a 3° glide slope at a groundspeed of 90 knots. About what descent rate do you need?",
+"a": [
+"450 to 480 ft per minute",
+"270 ft per minute",
+"900 ft per minute"
+],
+"c": 0,
+"why": "Five times groundspeed gives 450. The exact figure for 3° is about 480.",
+"src": [
+{
+"t": "IFH pp. 9-40 to 9-42",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "The glide slope flag appears inside the final approach fix. The localizer is fine. What may you do?",
+"a": [
+"Continue as a localizer approach to its MDA, if published and briefed",
+"Continue to the ILS decision altitude by timing",
+"Follow the localizer to 200 ft above the runway"
+],
+"c": 0,
+"why": "Without a glide slope the ILS becomes a nonprecision localizer approach with its own, higher minimums.",
+"src": [
+{
+"t": "AIM 1-1-9",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+}
+]
+},
+{
+"q": "Why should you join the glide slope from below?",
+"a": [
+"False glide slopes exist at steeper angles",
+"The localizer is wider below the path",
+"The marker beacons work only below the path"
+],
+"c": 0,
+"why": "False courses sit well above the real one, at about 9° to 12°. At the charted altitude you meet the real path first.",
+"src": [
+{
+"t": "IFH p. 9-40",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "How far from course can you count on a localizer at 15 NM out?",
+"a": [
+"10° either side",
+"35° either side",
+"90° either side"
+],
+"c": 0,
+"why": "From 10 to 18 NM the localizer is reliable only within 10° of course. Inside 10 NM it is good to 35°.",
+"src": [
+{
+"t": "AIM 1-1-9",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+}
+]
+},
+{
+"q": "How does an LPV approach differ from an ILS?",
+"a": [
+"Its guidance comes from GPS corrected by WAAS",
+"It has no decision altitude",
+"It needs a radio altimeter"
+],
+"c": 0,
+"why": "You fly it the same way, to a DA, but it needs no transmitters at the airport.",
+"src": [
+{
+"t": "AIM 1-1-18",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+}
+]
+},
+{
+"q": "The weather is 1,500 overcast and 5 miles. What should you expect on a practice ILS?",
+"a": [
+"The needles may wander because the critical area may not be protected",
+"The localizer will be turned off",
+"The glide slope will read backwards"
+],
+"c": 0,
+"why": "With a ceiling of 800 ft or more and 2 miles or more, controllers don't protect the critical area unless you ask.",
+"src": [
+{
+"t": "AIM 1-1-9",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+}
+]
+}
+]
+}

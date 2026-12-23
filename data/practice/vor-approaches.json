@@ -1,0 +1,355 @@
+{
+"decks": [
+{
+"t": "The VOR",
+"cards": [
+{
+"i": "4243ab8c",
+"f": "What is a radial?",
+"b": "A course leading away from the station, named by its direction.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 9-8 to 9-16</a>"
+},
+{
+"i": "71de5d21",
+"f": "Needle centered, 090 selected, FROM showing. Where are you?",
+"b": "On the 090° radial, east of the station.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-11</a>"
+},
+{
+"i": "8edde00a",
+"f": "Does TO/FROM depend on your heading?",
+"b": "No. It depends on the course you selected and where you are.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 9-8 to 9-16</a>"
+},
+{
+"i": "4b2f89e7",
+"f": "How many degrees is each dot?",
+"b": "2°. Full scale is 10°.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-11</a>"
+},
+{
+"i": "ba609217",
+"f": "How do you know you've crossed the station?",
+"b": "The flag flips from TO to FROM.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 9-8 to 9-16</a>"
+},
+{
+"i": "344f2fd2",
+"f": "What makes a VOR needle read backwards?",
+"b": "Setting the opposite of the course you're flying. It's called reverse sensing.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 9-8 to 9-16</a>"
+},
+{
+"i": "704dd415",
+"f": "How often must the receiver be checked for IFR?",
+"b": "Within the last 30 days.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.171\">14 CFR 91.171</a>"
+},
+{
+"i": "684f9294",
+"f": "VOR check limits?",
+"b": "±4° on the ground or with a VOT, ±6° in the air, and 4° between two receivers.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.171\">14 CFR 91.171</a>"
+},
+{
+"i": "7e1d3f62",
+"f": "What do you log after a VOR check?",
+"b": "Date, place, bearing error, and your signature.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.171\">14 CFR 91.171</a>"
+},
+{
+"i": "a5ee5417",
+"f": "What can rotor speed do to the needle?",
+"b": "Make it swing by up to 6°.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-16</a>"
+}
+]
+},
+{
+"t": "The approach",
+"cards": [
+{
+"i": "9f24f74b",
+"f": "Is a VOR approach precision or non-precision?",
+"b": "Non-precision: course guidance only, down to an MDA.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-66</a>"
+},
+{
+"i": "4896527d",
+"f": "VOR on the airport: what is usually the missed approach point?",
+"b": "The VOR itself: station passage.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH pp. 4-39 to 4-41</a>"
+},
+{
+"i": "0a0949c5",
+"f": "VOR away from the airport: how do you find the missed approach point?",
+"b": "A DME distance, or time from the FAF.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH pp. 4-39 to 4-41</a>"
+},
+{
+"i": "81986922",
+"f": "No FAF is charted. Where does final start?",
+"b": "Where you're established inbound on the final course after the procedure turn.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-21</a>"
+},
+{
+"i": "b4d64ea1",
+"f": "When do you start the clock?",
+"b": "Crossing the FAF, every time.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-27</a>"
+},
+{
+"i": "becb2ea4",
+"f": "Which speed do you use in the time table?",
+"b": "Groundspeed.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-27</a>"
+},
+{
+"i": "259924eb",
+"f": "4 NM at 80 knots groundspeed: how long?",
+"b": "3:00.",
+"s": "Computed"
+},
+{
+"i": "461fe60e",
+"f": "4 NM at 70 knots groundspeed: how long?",
+"b": "About 3:26.",
+"s": "Computed"
+},
+{
+"i": "50a8d921",
+"f": "Rule of thumb for true airspeed?",
+"b": "Add 2% for every 1,000 ft of density altitude.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf\">PHAK p. 8-9</a>"
+},
+{
+"i": "5688d9c2",
+"f": "Headwind: add it or subtract it for groundspeed?",
+"b": "Subtract it. Add a tailwind.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf\">PHAK p. 8-9</a>"
+},
+{
+"i": "7c2c9cd5",
+"f": "No time table, and your DME fails. What now?",
+"b": "You can't identify the missed approach point, so go missed.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH pp. 4-39 to 4-41</a>"
+},
+{
+"i": "485e810e",
+"f": "What is a VDP?",
+"b": "Visual descent point: where a normal descent from the MDA to the runway can begin. It's a V on the chart.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "59bc0cdd",
+"f": "May you leave the MDA before the VDP?",
+"b": "No.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "f960e8c8",
+"f": "What does HAT stand for?",
+"b": "Height above touchdown: the MDA above the touchdown zone.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-8</a>"
+},
+{
+"i": "8a2107d6",
+"f": "What does HAA stand for?",
+"b": "Height above airport: the circling MDA above the airport elevation.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-8</a>"
+}
+]
+},
+{
+"t": "DME arcs and equipment",
+"cards": [
+{
+"i": "a2886424",
+"f": "What is a DME arc?",
+"b": "A track at a constant distance from the station.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-17</a>"
+},
+{
+"i": "c19d04b8",
+"f": "Which segment are arcs usually in?",
+"b": "The initial segment.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-43</a>"
+},
+{
+"i": "d6eb8146",
+"f": "How early do you turn onto an arc?",
+"b": "0.5 NM before it, at 150 knots or less.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 9-17 to 9-19</a>"
+},
+{
+"i": "a12b51ed",
+"f": "What does \"twist 10, turn 10\" mean?",
+"b": "Set the OBS 10° ahead. When the needle centers, turn 10° toward the station. Repeat.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">Based on IFH pp. 9-17 to 9-19</a>"
+},
+{
+"i": "f95f9670",
+"f": "The DME is growing on the arc. What do you do?",
+"b": "Turn toward the station.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 9-17 to 9-19</a>"
+},
+{
+"i": "66e861da",
+"f": "Do you fly a procedure turn from an arc marked NoPT?",
+"b": "No, unless ATC clears you for it.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(j)</a>"
+},
+{
+"i": "3d0b2314",
+"f": "Checkride limit on a DME arc?",
+"b": "Within 1 NM of it.",
+"s": "<a href=\"https://www.faa.gov/training_testing/testing/acs/instrument_helicopter_acs_14.pdf\">ACS</a>"
+},
+{
+"i": "7b40dd54",
+"f": "What does DME measure?",
+"b": "Slant range: the straight line from you to the station.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-19</a>"
+},
+{
+"i": "44d422e8",
+"f": "Title says \"VOR or GPS\". What do you need?",
+"b": "Either one.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-16</a>"
+},
+{
+"i": "373a31d3",
+"f": "Notes say \"DME required\" and you have none. What can replace it?",
+"b": "An IFR GPS with a current database.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_2.html\">AIM 1-2-3</a>"
+},
+{
+"i": "e261bc1f",
+"f": "Can GPS replace the VOR on the final course of a VOR approach?",
+"b": "Only as a helper. The VOR must work and be monitored, unless the title says \"or GPS\".",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_2.html\">AIM 1-2-3</a>"
+},
+{
+"i": "0da38d83",
+"f": "Why are VOR approaches being removed?",
+"b": "The FAA is keeping a smaller network of VORs as a backup to GPS.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-3</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "You check your VOR receiver at a designated airborne checkpoint. What is the largest bearing error permitted for IFR flight?",
+"a": [
+"±4°.",
+"±6°.",
+"±10°."
+],
+"c": 1,
+"why": "The limits are ±4° with a VOT or a designated ground checkpoint, ±6° at an airborne checkpoint, and 4° between two independent VOR systems checked against each other. The check must have been made within the preceding 30 days, and the person who makes it records the date, place and bearing error and signs the entry.",
+"src": [
+{
+"t": "14 CFR 91.171",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.171"
+}
+]
+},
+{
+"q": "Your VOR shows a centered needle with 090 set on the OBS and a FROM indication. Where are you?",
+"a": [
+"On the 090° radial, east of the station, whatever your heading.",
+"On the 270° radial, west of the station.",
+"Flying a heading of 090° away from the station."
+],
+"c": 0,
+"why": "A centered needle with FROM means the course you selected is the radial you are on, so you are on the 090° radial, east of the station. The VOR indicator knows nothing about your heading. The TO/FROM indicator only shows whether the selected course, if you intercepted and flew it, would take you to or from the station.",
+"src": [
+{
+"t": "Instrument Flying Handbook p. 9-11",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "You set 180 on the OBS. The needle centers with a TO flag. Which radial are you on?",
+"a": [
+"The 360° radial",
+"The 180° radial",
+"The 090° radial"
+],
+"c": 0,
+"why": "With TO, the selected course leads to the station, so you are on the opposite radial: north of the station.",
+"src": [
+{
+"t": "IFH p. 9-11",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "Your groundspeed on final is 80 knots and the FAF to MAP distance is 4 NM. When do you reach the MAP?",
+"a": [
+"3 minutes",
+"2 minutes 40 seconds",
+"4 minutes"
+],
+"c": 0,
+"why": "4 ÷ 80 × 60 = 3 minutes. Use groundspeed, not airspeed.",
+"src": [
+{
+"t": "IFH p. 1-27",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "The VOR is on the airport and the approach has no FAF. What usually marks the missed approach point?",
+"a": [
+"The TO/FROM flag flipping",
+"Time from the procedure turn",
+"The middle marker"
+],
+"c": 0,
+"why": "You fly toward the station the whole way, so crossing it, shown by the flag, is the missed approach point.",
+"src": [
+{
+"t": "IPH pp. 4-39 to 4-41",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf"
+}
+]
+},
+{
+"q": "On a 10 DME arc the DME reads 10.6 and rising. What do you do?",
+"a": [
+"Turn toward the station",
+"Turn away from the station",
+"Hold heading and wait"
+],
+"c": 0,
+"why": "A growing distance means you're outside the arc. Turn toward the station to get back to it.",
+"src": [
+{
+"t": "IFH pp. 9-17 to 9-19",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "An approach is titled \"VOR or GPS RWY 11\". Your VOR has failed but your IFR approach GPS works. Can you fly it?",
+"a": [
+"Yes, the word \"or\" means either is enough",
+"No, the VOR is always required",
+"Only down to circling minimums"
+],
+"c": 0,
+"why": "\"Or GPS\" in the title lets an approach-approved GPS fly it alone. A slash would mean both are required.",
+"src": [
+{
+"t": "IFH p. 1-16",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+}
+]
+}

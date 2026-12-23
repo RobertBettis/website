@@ -1,0 +1,1961 @@
+{
+"decks": [
+{
+"t": "Acronyms and definitions",
+"cards": [
+{
+"i": "fff6606",
+"f": "What does ATC stand for?",
+"b": "Air traffic control: the service that keeps air traffic safe, orderly and moving.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-3</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "8d09bef",
+"f": "What does IFR stand for?",
+"b": "Instrument flight rules: the FAA's rules for flying when it is not safe to fly by looking outside. You fly by the instruments and navigate by electronic signals.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-9</a>"
+},
+{
+"i": "2b64608",
+"f": "What does VFR stand for?",
+"b": "Visual flight rules: the FAA's rules for flying by visual references. They set the ceiling and visibility you must have.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-20</a>"
+},
+{
+"i": "b8f26a6",
+"f": "What do IMC and VMC stand for?",
+"b": "Instrument meteorological conditions: weather below the minimums for visual flight, so you must fly under IFR. VMC is visual meteorological conditions: weather at or above those minimums.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary pp. G-9 and G-20</a>"
+},
+{
+"i": "32a3b65",
+"f": "What is a clearance?",
+"b": "ATC's permission for an aircraft to proceed under stated traffic conditions in controlled airspace.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-4</a>"
+},
+{
+"i": "493f43a",
+"f": "What do FAA and 14 CFR stand for?",
+"b": "Federal Aviation Administration, and Title 14 of the Code of Federal Regulations: the federal aviation regulations, often called the FARs.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary pp. G-7 and G-18</a>"
+},
+{
+"i": "a26c7d9",
+"f": "What do AIM, IFH and IPH stand for?",
+"b": "Aeronautical Information Manual, Instrument Flying Handbook and Instrument Procedures Handbook: the three FAA books this lesson draws on most.",
+"s": "FAA publication titles"
+},
+{
+"i": "58bc7ae",
+"f": "What do p. and pp. mean in a source line?",
+"b": "p. is one page and pp. is several pages. IFH p. 1-27 is page 1-27 of the Instrument Flying Handbook: chapter 1, page 27.",
+"s": ""
+},
+{
+"i": "557b292",
+"f": "What does NOTAM stand for?",
+"b": "Notice to Airmen: a notice that alerts pilots to hazards en route or at a specific location.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-13</a>"
+},
+{
+"i": "6a4de99",
+"f": "What does POH stand for?",
+"b": "Pilot's Operating Handbook: the FAA-approved document from the manufacturer that lists the operating conditions for a model of aircraft.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-14</a>"
+},
+{
+"i": "2dd70cf",
+"f": "What does ACS stand for?",
+"b": "Airman Certification Standards: the checkride standards.",
+"s": "<a href=\"https://www.faa.gov/training_testing/testing/acs/instrument_helicopter_acs_14.pdf\">FAA-S-ACS-14</a>"
+},
+{
+"i": "e2f0da8",
+"f": "What does NAVAID stand for?",
+"b": "Navigational aid: a station or system you navigate by, such as a VOR.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-13</a>"
+},
+{
+"i": "e81ad8f",
+"f": "What does VOR stand for?",
+"b": "Very-high frequency omnidirectional range: navigation equipment that tells you which radial from the station you are on, measured in degrees clockwise from magnetic north.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-19</a>"
+},
+{
+"i": "248e999",
+"f": "What is a radial?",
+"b": "A course oriented from a station. On a chart, R-305 is the 305 radial.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-15</a>"
+},
+{
+"i": "154892e",
+"f": "What is a VORTAC?",
+"b": "A station that combines a VOR and a TACAN, the military's navigation system. It gives azimuth and distance (DME) at one site.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary pp. G-18 and G-20</a>"
+},
+{
+"i": "7260305",
+"f": "What does DME stand for?",
+"b": "Distance measuring equipment: it shows the number of nautical miles between the aircraft and a ground station or waypoint.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-6</a>"
+},
+{
+"i": "05a1699",
+"f": "What is a DME arc?",
+"b": "A flight track that stays a constant distance from the station or waypoint.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-6</a>"
+},
+{
+"i": "7ffe0e9",
+"f": "What does NDB stand for?",
+"b": "Nondirectional radio beacon: a ground transmitter that sends radio energy in all directions.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-13</a>"
+},
+{
+"i": "750dc78",
+"f": "What does GPS stand for?",
+"b": "Global positioning system: a navigation system that uses satellites instead of ground stations for position.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-7</a>"
+},
+{
+"i": "906ba62",
+"f": "What does RNAV stand for?",
+"b": "Area navigation: it lets you fly a chosen course to a point without flying over ground stations, by using waypoints.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-2</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "c5785a6",
+"f": "What does WAAS stand for?",
+"b": "Wide area augmentation system: it improves GPS accuracy by working out the position error and sending corrections to the receiver.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-20</a>"
+},
+{
+"i": "51ad9c0",
+"f": "What is a waypoint?",
+"b": "A designated geographical location, defined by latitude and longitude, used to define a route or report progress.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-20</a>"
+},
+{
+"i": "013582b",
+"f": "What is an airway?",
+"b": "A route based on a centerline from one navigation aid or intersection to another, used for en route flying between terminal areas.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-2</a>"
+},
+{
+"i": "1965c46",
+"f": "What is vectoring?",
+"b": "Navigation guidance from ATC by assigned headings.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-19</a>"
+},
+{
+"i": "6b4f69b",
+"f": "What does CDI stand for?",
+"b": "Course deviation indicator: a needle that moves left and right across the instrument face. It centers when you are on the selected course.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-11</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-4</a>"
+},
+{
+"i": "5059a9a",
+"f": "What does HSI stand for?",
+"b": "Horizontal situation indicator: an instrument that combines the heading indicator with a CDI.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-8</a>"
+},
+{
+"i": "42bf477",
+"f": "What does ILS stand for?",
+"b": "Instrument landing system: an electronic system that gives both horizontal and vertical guidance to a specific runway. It is used for a precision approach.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-9</a>"
+},
+{
+"i": "0b78f1d",
+"f": "What does LOC stand for?",
+"b": "Localizer: the part of an ILS that gives left and right guidance down the centerline of the runway.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-11</a>"
+},
+{
+"i": "78c2d3c",
+"f": "What is a glideslope (GS)?",
+"b": "The part of an ILS that gives vertical guidance: a radio beam angled up about 3° from the approach end of the runway.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-7</a>"
+},
+{
+"i": "067fe46",
+"f": "What is a marker beacon?",
+"b": "A low-powered transmitter that sends its signal upward in a small fan shape. It tells you, by sound and light, when you are directly over it on the way to the runway.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-11</a>"
+},
+{
+"i": "3ee9d56",
+"f": "What does ATIS stand for?",
+"b": "Automatic terminal information service: a continuous broadcast of recorded, non-control information in selected terminal areas.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-3</a>"
+},
+{
+"i": "0fe09d3",
+"f": "What does IAP stand for?",
+"b": "Instrument approach procedure: a series of set maneuvers that takes an aircraft under IFR from the start of the initial approach to a landing, or to a point where it can land visually.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-9</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "c6b44f3",
+"f": "Precision and non-precision approach: what is the difference?",
+"b": "A precision approach gives both vertical and horizontal guidance. A non-precision approach gives horizontal guidance only.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary pp. G-13 and G-14</a>"
+},
+{
+"i": "df276af",
+"f": "What does APV stand for?",
+"b": "Approach with vertical guidance: course and glidepath guidance that is not built to precision standards, such as LPV or LNAV/VNAV.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "36190c5",
+"f": "What does LPV stand for?",
+"b": "Localizer performance with vertical guidance: an RNAV (GPS) line of minimums flown to a DA.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "3835532",
+"f": "What does LNAV/VNAV stand for?",
+"b": "Lateral navigation/vertical navigation: an RNAV (GPS) line of minimums flown to a DA.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "1b1e73b",
+"f": "What does LNAV stand for?",
+"b": "Lateral navigation: an RNAV (GPS) line of minimums flown to an MDA.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "656de94",
+"f": "What does LP stand for?",
+"b": "Localizer performance: an RNAV (GPS) line of minimums flown to an MDA.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "71bbfe9",
+"f": "What does PAR stand for?",
+"b": "Precision approach radar: radar a controller uses to guide you through the final stage of landing, with horizontal and vertical guidance.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-14</a>"
+},
+{
+"i": "b59fa6b",
+"f": "What does ASR stand for?",
+"b": "Airport surveillance radar: approach control radar that shows an aircraft's position in the terminal area. On an ASR approach the controller gives course guidance only.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary pp. G-1 and G-2</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-11</a>"
+},
+{
+"i": "ccc37aa",
+"f": "What does IAF stand for?",
+"b": "Initial approach fix: the fix on the chart where the approach procedure begins, unless ATC authorizes otherwise.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-9</a>"
+},
+{
+"i": "1492228",
+"f": "What does IF stand for?",
+"b": "Intermediate fix: where the intermediate segment begins.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "f08a5a6",
+"f": "What does FAF stand for?",
+"b": "Final approach fix: the fix where the final approach segment begins. A Maltese cross marks it on a non-precision approach, and a lightning bolt on a precision approach.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-7</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "90fbc5e",
+"f": "What does MAP stand for?",
+"b": "Missed approach point: the point in each approach where you must fly the missed approach if you do not have the required visual reference.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-12</a>"
+},
+{
+"i": "88c8efe",
+"f": "What is a missed approach?",
+"b": "The maneuver you fly when an instrument approach cannot be completed to a landing.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-12</a>"
+},
+{
+"i": "0b9045a",
+"f": "What is a procedure turn?",
+"b": "A maneuver used when you must reverse direction to get established on the intermediate segment or the final approach course.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-14</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "144d949",
+"f": "What does NoPT stand for?",
+"b": "No procedure turn: printed with a course and altitude to show that the procedure turn is not required.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-13</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "2eac96d",
+"f": "What is a holding pattern?",
+"b": "A racetrack pattern of two turns and two legs that keeps an aircraft within a set airspace around a fix. A standard pattern uses right turns.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-8</a>"
+},
+{
+"i": "0f987a9",
+"f": "What does TAA stand for?",
+"b": "Terminal Arrival Area: an arrival layout for aircraft with GPS or a flight management system. It is built on a T-shaped set of fixes and normally needs no procedure turn.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-18</a>"
+},
+{
+"i": "27c6fd2",
+"f": "What is a circling approach?",
+"b": "A maneuver you start to line up with a runway for landing when a straight-in landing from the instrument approach is not possible or not desirable.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-4</a>"
+},
+{
+"i": "2365212",
+"f": "What is an aircraft approach category?",
+"b": "A grouping of aircraft by approach speed, based on 1.3 times the stall speed in the landing configuration at maximum landing weight. Helicopters use Category A.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-1</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "2468880",
+"f": "What does TPP stand for?",
+"b": "United States Terminal Procedures Publication: the FAA's regional booklets of approach charts, departure procedures and arrival routes.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-19</a>"
+},
+{
+"i": "f2ef5a6",
+"f": "What does TERPS stand for?",
+"b": "United States Standard for Terminal Instrument Procedures: the rules for designing procedures.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-12</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP legend</a>"
+},
+{
+"i": "749e964",
+"f": "On a chart, what do RWY, Amdt and NA mean?",
+"b": "Runway, amendment and not authorized. The amendment number and date tell you which revision of the procedure you have.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-2</a>"
+},
+{
+"i": "11ae1b2",
+"f": "On the Prescott chart, what are PRC and DRK?",
+"b": "PRC is the Prescott Regional airport, Ernest A. Love Field. DRK is the Drake VORTAC, the NAVAID for the VOR RWY 12 approach.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "7654c96",
+"f": "What does MSL stand for?",
+"b": "Mean sea level: the average height of the sea surface. Chart altitudes such as the MDA are in feet MSL.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary pp. G-11 and G-12</a>"
+},
+{
+"i": "13c6655",
+"f": "What is an altimeter setting?",
+"b": "The barometric pressure at a station, corrected for the station's height above sea level. You set it in the altimeter.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary pp. G-2 and G-10</a>"
+},
+{
+"i": "77d32fe",
+"f": "On an approach chart, what are the minimums?",
+"b": "The lowest altitude and visibility requirements for the approach. They are in the minimums section of the chart.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-12</a>"
+},
+{
+"i": "b9b225d",
+"f": "What does MSA stand for?",
+"b": "Minimum safe altitude: the altitude on an approach chart that gives at least 1,000 feet of obstacle clearance, for emergency use, within a set distance of the named navigation facility.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-12</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "b970b37",
+"f": "What does MDA stand for?",
+"b": "Minimum descent altitude: the lowest altitude, in feet MSL, you may descend to on final approach or while circling on a non-precision approach.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-12</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "bc5d7c6",
+"f": "What does DA stand for?",
+"b": "Decision altitude: an altitude in feet MSL where you must start a missed approach if you do not have the required visual reference.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-5</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "89644d6",
+"f": "What does DH stand for?",
+"b": "Decision height: the same kind of decision point as a DA, given as a height above the ground instead of above sea level.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-5</a>"
+},
+{
+"i": "23aaf07",
+"f": "What does HAT stand for?",
+"b": "Height above touchdown: the DA or MDA measured above the highest runway elevation in the touchdown zone.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-8</a>"
+},
+{
+"i": "674c3a9",
+"f": "What does HAA stand for?",
+"b": "Height above airport: the height of the MDA above the published airport elevation.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-8</a>"
+},
+{
+"i": "69da7dc",
+"f": "What does TDZE stand for?",
+"b": "Touchdown zone elevation: the highest elevation in the first 3,000 feet of the landing surface.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-18</a>"
+},
+{
+"i": "f8718a3",
+"f": "What is the touchdown zone?",
+"b": "The first 3,000 feet of the runway.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-8</a>"
+},
+{
+"i": "16ce5f6",
+"f": "What does TCH stand for?",
+"b": "Threshold crossing height: the height of the aircraft's glide slope antenna above the runway threshold when the aircraft is on the glidepath.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-18</a>"
+},
+{
+"i": "d1b9d91",
+"f": "What does VDP stand for?",
+"b": "Visual descent point: a point on the final approach course of a non-precision straight-in approach where a normal descent from the MDA to the runway may begin, if the runway environment is clearly in sight.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-20</a>"
+},
+{
+"i": "ffaeaae",
+"f": "What is a ceiling?",
+"b": "The height above the ground of the lowest cloud layer reported as broken or overcast, or of an obscuration.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "751cdaa",
+"f": "What is flight visibility?",
+"b": "The average forward distance, from the cockpit in flight, at which you can see and identify prominent unlighted objects by day and prominent lighted objects by night.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "40b4ab7",
+"f": "What is ground visibility?",
+"b": "The prevailing horizontal visibility near the earth's surface, as reported by the National Weather Service or an accredited observer.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "8114925",
+"f": "What does RVR stand for?",
+"b": "Runway visual range: the distance a pilot should be able to see down the runway from the approach end, measured by instruments. On a chart it is printed in hundreds of feet: 24 means 2,400 feet.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-16</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-23</a>"
+},
+{
+"i": "3843fa6",
+"f": "What do SM and NM stand for, and where is each used?",
+"b": "Statute miles and nautical miles. Chart visibility is in statute miles. Distances along the approach are in nautical miles.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-23</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-13</a>"
+},
+{
+"i": "57df688",
+"f": "What does KIAS stand for?",
+"b": "Knots indicated airspeed: the speed shown on the airspeed indicator, in knots.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary pp. G-9 and G-10</a>"
+},
+{
+"i": "8fa5ff8",
+"f": "What is groundspeed?",
+"b": "Your speed over the ground.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-8</a>"
+},
+{
+"i": "91e0bdf",
+"f": "What is an alternate airport?",
+"b": "An airport named in an IFR flight plan where you can land if landing at your destination becomes inadvisable.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-2</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "ca95d86",
+"f": "What does ALS stand for?",
+"b": "Approach lighting system: lights that reach far enough out from touchdown to give direction, distance and glide path information as you go from instrument to visual flight.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-2</a>"
+},
+{
+"i": "159aaa2",
+"f": "What does MALSR stand for?",
+"b": "Medium Intensity Approach Lighting System with Runway Alignment Indicator Lights: one kind of approach lighting system.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-27</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP legend</a>"
+},
+{
+"i": "b689eed",
+"f": "What does REIL stand for?",
+"b": "Runway end identifier lights: a pair of synchronized flashing lights, one on each side of the runway threshold, that identify the approach end of the runway.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-16</a>"
+},
+{
+"i": "d9c045f",
+"f": "What do PAPI and VASI stand for?",
+"b": "Precision approach path indicator and visual approach slope indicator: light systems that show whether you are on the correct glide slope to the runway.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary pp. G-14 and G-20</a>"
+}
+]
+},
+{
+"t": "The approach and its segments",
+"cards": [
+{
+"i": "db41222",
+"f": "What is an instrument approach procedure (IAP)?",
+"b": "A published path that takes you from the en route structure down to a point where you can land by looking outside, or climb away if you cannot.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "517f203",
+"f": "What are the two ways to fly an instrument approach?",
+"b": "A full approach: you navigate yourself from an IAF or a feeder route. With radar vectors: ATC gives headings and altitudes to the final approach course, and you finish with the chart.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 10-13</a>"
+},
+{
+"i": "53ec836",
+"f": "Name the four approach segments the FAA counts, in order.",
+"b": "Initial, intermediate, final and missed approach.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-42</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "080b09f",
+"f": "Is a feeder route an approach segment?",
+"b": "No. It is not a segment, but it is part of your approach clearance.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH pp. 4-18 and 4-42</a>"
+},
+{
+"i": "5f2de70",
+"f": "A feeder route takes you from where to where?",
+"b": "From a fix or NAVAID in the en route structure to the initial approach fix (IAF).",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-42</a>"
+},
+{
+"i": "ff0b91c",
+"f": "Where does the initial segment start and end?",
+"b": "It starts at the initial approach fix (IAF). It ends at the intermediate fix (IF), or where you join the intermediate segment.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-49</a>"
+},
+{
+"i": "0f99b31",
+"f": "What is the initial segment for?",
+"b": "To line you up with the intermediate or final approach course.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-49</a>"
+},
+{
+"i": "a009b5c",
+"f": "What five forms can an initial segment take?",
+"b": "A radial, a DME arc, a procedure turn, a holding pattern or radar vectors.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-49</a>"
+},
+{
+"i": "80baa4b",
+"f": "Where does the intermediate segment start and end?",
+"b": "From the intermediate fix (IF) to the final approach fix (FAF).",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-49</a>"
+},
+{
+"i": "4966156",
+"f": "What is the intermediate segment for?",
+"b": "To position you for the final descent, normally within 30° of the final course.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-49</a>"
+},
+{
+"i": "ec363a3",
+"f": "Where does the final segment start and end?",
+"b": "From the final approach fix (FAF) to the missed approach point (MAP), or the landing.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH pp. 4-49 and 4-50</a>"
+},
+{
+"i": "84a9a8f",
+"f": "What happens in the final segment?",
+"b": "You descend to the MDA or DA and look for the runway.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-50</a>"
+},
+{
+"i": "a31263f",
+"f": "Where does the missed approach segment start and end?",
+"b": "It starts at the missed approach point (MAP). It ends at a fix where you can hold, start another approach or go en route.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-50</a>"
+},
+{
+"i": "6a03693",
+"f": "What is the missed approach segment for?",
+"b": "To climb you clear of obstacles. It usually ends in a holding pattern.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-50</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 10-21</a>"
+},
+{
+"i": "f2c8075",
+"f": "Non-precision approach with a FAF: where does the final segment start, and what symbol marks it?",
+"b": "At the FAF. A Maltese cross marks it in the profile view.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-21</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-49</a>"
+},
+{
+"i": "a1867e5",
+"f": "Precision approach: where does the final segment start, and what symbol marks it?",
+"b": "Where you meet the glidepath at the charted glide slope intercept altitude. A lightning bolt marks it in the profile view.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5 b</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-49</a>"
+},
+{
+"i": "5dbd071",
+"f": "The VOR is on the airport and the approach has no FAF. Where does the final segment start?",
+"b": "At the final approach point: established inbound on the final course after the procedure turn. No symbol marks it.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH pp. 4-49 and 4-50</a>"
+},
+{
+"i": "bcbb2b3",
+"f": "What are the three types of instrument approach?",
+"b": "Precision, approach with vertical guidance (APV) and non-precision.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "274ccd1",
+"f": "Precision approach: what guidance do you get, what do you descend to, and what are two examples?",
+"b": "Course and glidepath. You descend to a DA (or DH). Examples: ILS and PAR.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "ce3add1",
+"f": "What is an approach with vertical guidance (APV)?",
+"b": "Course and glidepath guidance that is not built to precision standards. You descend to a DA. Examples: LPV and LNAV/VNAV.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "c0fecac",
+"f": "Non-precision approach: what guidance do you get, and what do you descend to?",
+"b": "Course guidance only. You descend to an MDA. Examples: VOR, NDB, LOC, LNAV, LP and ASR.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "c9fd4c6",
+"f": "What is a radar approach, and what equipment do you need?",
+"b": "A controller watches you on radar and talks you down. You need only a working radio.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-11</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 10-15</a>"
+},
+{
+"i": "7897918",
+"f": "What two kinds of guidance does a controller give you on a radar approach?",
+"b": "Course and altitude guidance. A PAR gives both azimuth and elevation. An ASR gives azimuth only, and the controller tells you when to descend to the MDA.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 10-15 and 10-17</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-11</a>"
+},
+{
+"i": "5c6d91d",
+"f": "Are all instrument approach procedures published as charts?",
+"b": "No. Radar approach minimums are printed as a table in the TPP.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5 a</a>"
+}
+]
+},
+{
+"t": "Chart layout, title and symbols",
+"cards": [
+{
+"i": "fc60cfc",
+"f": "Name the six areas of an approach chart, from the top down.",
+"b": "Margins, pilot briefing, plan view, profile view, minimums and airport sketch.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-12</a>"
+},
+{
+"i": "61e1482",
+"f": "What is printed in the margins of an approach chart?",
+"b": "The procedure title, the city and airport, the amendment number and date, and the date of the latest revision.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-12</a>"
+},
+{
+"i": "f902a72",
+"f": "What is in the pilot briefing area?",
+"b": "The NAVAID and frequency, final approach course, runway landing distance, touchdown zone elevation and airport elevation. Then the notes, the missed approach in words, and the frequencies.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-16</a>"
+},
+{
+"i": "bbbd437",
+"f": "In what order are the frequencies listed in the pilot briefing?",
+"b": "In the order you use them during the approach.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-16</a>"
+},
+{
+"i": "0300dd0",
+"f": "What does the plan view show?",
+"b": "The approach from above: feeder routes, IAFs, the procedure track, the procedure turn barb, the missed approach track, holding patterns, obstacles and the MSA circle.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-18</a>"
+},
+{
+"i": "1173ab9",
+"f": "What does the profile view show?",
+"b": "The approach from the side: the procedure turn altitude and distance, the altitude at each fix, the FAF, stepdown fixes, the VDP, the descent angle and the MAP.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-21</a>"
+},
+{
+"i": "7194545",
+"f": "What does the minimums section give you?",
+"b": "A row for each kind of landing and a column for each category: the MDA or DA, the visibility, and the height above touchdown or above the airport.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-23</a>"
+},
+{
+"i": "ce3204e",
+"f": "What does the airport sketch show?",
+"b": "Runways and lighting, airport elevation and TDZE, the final course arrow, and the time from FAF to MAP by groundspeed.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-27</a>"
+},
+{
+"i": "2215766",
+"f": "What two things does an approach title name?",
+"b": "The equipment that gives the final approach course, then the runway. Example: VOR RWY 12.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 1-12 and 1-16</a>"
+},
+{
+"i": "20c11fc",
+"f": "A title has a letter in place of the runway, such as VOR-A. What does that mean?",
+"b": "Circling minimums only. The final course is more than 30° off the runway, or the descent is steeper than 400 feet per NM.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-12</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-11</a>"
+},
+{
+"i": "866eecc",
+"f": "In a title, what does a slash mean, as in VOR/DME?",
+"b": "You need both systems.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 1-12 and 1-16</a>"
+},
+{
+"i": "dec622b",
+"f": "In a title, what does the word \"or\" mean, as in VOR or GPS?",
+"b": "Either system will do.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 1-12 and 1-16</a>"
+},
+{
+"i": "0357df0",
+"f": "What do Z, Y and X mean in a title such as ILS Z RWY 28?",
+"b": "They separate approaches of the same kind to the same runway. The letters start with Z and work backward.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-9</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-16</a>"
+},
+{
+"i": "6fc0232",
+"f": "What does COPTER in a title mean?",
+"b": "A helicopter-only approach.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 1-12 and 1-16</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-9</a>"
+},
+{
+"i": "333886d",
+"f": "What does a T in a triangle mean in the notes box?",
+"b": "Nonstandard takeoff minimums, a published departure procedure, or both. Look in the takeoff minimums section of the TPP.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-16</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP legend</a>"
+},
+{
+"i": "664fdeb",
+"f": "What does an A in a triangle mean in the notes box?",
+"b": "Nonstandard alternate minimums. Look in the alternate minimums section of the TPP.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-16</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP legend</a>"
+},
+{
+"i": "5747969",
+"f": "What does an A in a triangle with NA mean?",
+"b": "Alternate minimums are not authorized: the facility is unmonitored or there is no weather reporting.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-16</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP legend</a>"
+},
+{
+"i": "3e2d5d9",
+"f": "What does TERPS set, and where does the FAA publish the charts?",
+"b": "TERPS sets how every instrument procedure is designed. The FAA publishes the charts in the Terminal Procedures Publication (TPP).",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-12</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP legend</a>"
+},
+{
+"i": "5fa0e9e",
+"f": "On a current chart, what do the amendment date and the five-digit Julian date tell you?",
+"b": "The amendment with its calendar date, such as Amdt 3 24MAR22, identifies the procedure. The Julian date is when the chart was last revised.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP legend</a>; PRC chart"
+}
+]
+},
+{
+"t": "Plan view, profile view and airport sketch",
+"cards": [
+{
+"i": "764bdfa",
+"f": "Plan view: what do the thick line, the medium line and the thin dashed line show?",
+"b": "Thick: the procedure track. Medium: a feeder route with its course, distance and altitude. Thin dashed: the missed approach track.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-18</a>"
+},
+{
+"i": "faeaa66",
+"f": "What does the barbed arrow on the plan view tell you?",
+"b": "The side of the outbound course on which you make the procedure turn.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-18</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-9</a>"
+},
+{
+"i": "7d94c1e",
+"f": "What does NoPT on a route mean?",
+"b": "No procedure turn when you arrive that way.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-9</a>"
+},
+{
+"i": "2ea0dae",
+"f": "What does a heavy-lined NAVAID box on the plan view mean?",
+"b": "It is the primary NAVAID for the approach.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-18</a>"
+},
+{
+"i": "32a6fae",
+"f": "Which plan view symbol marks an obstacle?",
+"b": "An inverted V with a dot.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-18</a>"
+},
+{
+"i": "fe11004",
+"f": "How much obstacle clearance does the MSA give, and how far out?",
+"b": "1,000 feet over all obstacles, normally within 25 NM of the NAVAID or waypoint named in the circle.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5 c</a>"
+},
+{
+"i": "03fcca8",
+"f": "When may you use the MSA?",
+"b": "In an emergency only.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5 c</a>"
+},
+{
+"i": "67bb450",
+"f": "Does the MSA guarantee navigation signal coverage?",
+"b": "No. It guarantees obstacle clearance only.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5 c</a>"
+},
+{
+"i": "e949a8c",
+"f": "Profile view: a line under an altitude means what?",
+"b": "Minimum: stay at or above it.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-19</a>"
+},
+{
+"i": "9924e67",
+"f": "Profile view: a line over an altitude means what?",
+"b": "Maximum: stay at or below it.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-19</a>"
+},
+{
+"i": "28b2520",
+"f": "Profile view: lines over and under an altitude mean what?",
+"b": "Mandatory: fly that altitude.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-19</a>"
+},
+{
+"i": "9f55624",
+"f": "Profile view: an altitude with no lines means what?",
+"b": "Recommended.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-19</a>"
+},
+{
+"i": "8c025ba",
+"f": "What is a stepdown fix?",
+"b": "A fix where a lower altitude begins. Stay at or above the altitude charted before it until you pass it.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-21</a>"
+},
+{
+"i": "f646015",
+"f": "You cannot identify a stepdown fix in the final segment. What becomes your MDA?",
+"b": "The stepdown fix altitude.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-21</a>"
+},
+{
+"i": "2a2c198",
+"f": "What is a visual descent point (VDP), and how is it shown?",
+"b": "The point on final from which a normal descent from the MDA to the runway can begin. It is shown as a V. Do not go below the MDA before it.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5 h</a>"
+},
+{
+"i": "a3c625d",
+"f": "What does a published descent angle give you, and what does it not give you?",
+"b": "A steady descent on a non-precision approach. It does not guarantee obstacle protection below the MDA.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5 k</a>"
+},
+{
+"i": "4b5250c",
+"f": "RNAV chart: what does a gray shaded line from the MDA to the runway mean? What does no shading mean?",
+"b": "Shaded: the visual segment is clear of obstacles on a 34:1 slope. No shading: it is not clear.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-39</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP legend</a>"
+},
+{
+"i": "43d63a9",
+"f": "Is the profile view drawn to scale?",
+"b": "No.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-21</a>"
+},
+{
+"i": "4218c95",
+"f": "Where is the airport elevation printed on the airport sketch?",
+"b": "In a box at the top left of the sketch.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-27</a>"
+},
+{
+"i": "383ff93",
+"f": "What is the touchdown zone elevation (TDZE)?",
+"b": "The highest point in the first 3,000 feet of the landing runway.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-27</a>"
+},
+{
+"i": "b6650f9",
+"f": "Which speed do you use in the time table under the airport sketch?",
+"b": "Groundspeed, not airspeed. The table gives the time from the FAF to the MAP.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-27</a>"
+},
+{
+"i": "b867424",
+"f": "Airport sketch: what does a white-on-black lighting symbol mean?",
+"b": "Pilot-controlled lighting.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-27</a>"
+},
+{
+"i": "3e14756",
+"f": "RNAV (GPS) chart: which lines of minimums use a DA, and which use an MDA?",
+"b": "LPV and LNAV/VNAV use a DA. LP and LNAV use an MDA.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "3a2d6a0",
+"f": "What is a Terminal Arrival Area (TAA)?",
+"b": "A T-shaped set of fixes with sector altitudes that takes the place of the MSA on an RNAV chart. Once cleared for the approach, you may descend to the altitude for your sector.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5 d</a>"
+},
+{
+"i": "1a270de",
+"f": "With an alternate altimeter setting source, may WAAS receivers still use LNAV/VNAV minimums?",
+"b": "Yes. Baro-VNAV is not authorized with that source, but WAAS receivers may still use them.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5 a</a>"
+}
+]
+},
+{
+"t": "Minimums: DA, MDA and categories",
+"cards": [
+{
+"i": "3bdabce",
+"f": "Read this line of minimums: S-12 5460-1 433 (500-1).",
+"b": "Straight-in landing on runway 12. MDA 5,460 feet MSL. Visibility 1 statute mile. 433 is the height above touchdown (HAT). The numbers in parentheses are for military pilots only.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-23</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP legend</a>"
+},
+{
+"i": "17ad7c0",
+"f": "In a line of minimums, what does a slash mean, as in 1065/24?",
+"b": "The visibility is RVR in hundreds of feet: 1,065 feet MSL and RVR 2,400. A hyphen means statute miles.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-23</a>"
+},
+{
+"i": "5f7b6f6",
+"f": "HAT and HAA: what is the difference?",
+"b": "HAT is the height of the MDA or DA above the touchdown zone, on a straight-in line. HAA is the height above the airport, on a circling line.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-23</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP legend</a>"
+},
+{
+"i": "9f5c5f1",
+"f": "On which approaches do you find a DA?",
+"b": "Approaches with a glidepath: ILS, PAR, LPV and LNAV/VNAV.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "4f0ec8f",
+"f": "On which approaches do you find an MDA?",
+"b": "Approaches with course guidance only (VOR, LOC, NDB, LNAV, LP, ASR), and all circling.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "6b79625",
+"f": "What do you do at the DA?",
+"b": "Decide. Continue only if you meet 91.175(c). Otherwise start the missed approach at once.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(c) and (e)</a>"
+},
+{
+"i": "204c08f",
+"f": "What do you do at the MDA?",
+"b": "Level off. You may fly at the MDA as far as the missed approach point.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-5</a>"
+},
+{
+"i": "af89e74",
+"f": "DA and DH: what is the difference?",
+"b": "A DA is measured in feet MSL. A decision height (DH) is the same idea in feet above the ground.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/1.1\">14 CFR 1.1</a>"
+},
+{
+"i": "d194bb6",
+"f": "May you dip below the DA or the MDA without the runway in sight?",
+"b": "DA: a momentary dip while you start the missed approach is allowed for in the design. MDA: going below is not authorized.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-30</a>"
+},
+{
+"i": "fb97605",
+"f": "Give the speed range for each approach category, A to E.",
+"b": "A: less than 91 knots.\nB: 91 to 120.\nC: 121 to 140.\nD: 141 to 165.\nE: 166 or more.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "1577548",
+"f": "Which speed sets an aircraft's approach category?",
+"b": "VREF, or 1.3 VSO, at maximum certificated landing weight.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "20e06ef",
+"f": "Which category of minimums may a helicopter use?",
+"b": "Category A. The IPH adds: provided you fly at Category A speeds.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-8</a>"
+},
+{
+"i": "0236e52",
+"f": "You fly faster than the top of your category. Which minimums do you use?",
+"b": "The next category's. The AIM's example: a helicopter flying a straight-in approach at 130 knots uses Category C.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-7</a>"
+},
+{
+"i": "4b8bb68",
+"f": "Your MDA or DA is the highest of which three?",
+"b": "The chart's, the one prescribed for you as pilot, and the one your equipment allows.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(b)</a>"
+},
+{
+"i": "90cb88a",
+"f": "Which category of approach may a new instrument pilot fly?",
+"b": "Category I. Category II and III operations need a separate pilot authorization.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/61.3\">14 CFR 61.3(f) and (g)</a>"
+},
+{
+"i": "b003066",
+"f": "Who decides whether the flight visibility meets the chart?",
+"b": "Only the pilot. ATC reports visibility, but the flight visibility is your call.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 10-22</a>"
+},
+{
+"i": "130e482",
+"f": "The chart gives RVR 2,400 but RVR is not reported. What visibility do you use?",
+"b": "½ statute mile.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(h)</a>"
+},
+{
+"i": "fd9f858",
+"f": "Convert these RVR values to statute miles: 1,600, 2,400, 3,200, 4,000, 4,500, 5,000, 6,000.",
+"b": "¼, ½, ⅝, ¾, ⅞, 1 and 1¼.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(h)</a>"
+},
+{
+"i": "f290abf",
+"f": "Part 91: may you start an approach with the weather reported below minimums?",
+"b": "Yes. You may fly the approach and take a look. You may not go below the MDA or DA, or land, unless 91.175(c) and (d) are met.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175</a>"
+},
+{
+"i": "42e955a",
+"f": "Which two kinds of operation need the weather at minimums before they may start or continue an approach?",
+"b": "Part 135: the latest weather report must be at or above landing minimums before you begin. Part 121: you may not continue past the FAF unless the reported visibility is at or above the minimum.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/135.225\">14 CFR 135.225 and 121.651</a>"
+},
+{
+"i": "91ab00c",
+"f": "Do the standard takeoff minimums in 91.175(f) apply to a Part 91 flight?",
+"b": "No. They apply to Part 121, 125, 129 and 135 operators, and give helicopters ½ SM. Read the departure procedure anyway: it is how you clear the terrain.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(f)</a>"
+},
+{
+"i": "fce6bdb",
+"f": "What are the helicopter weather minimums at an alternate?",
+"b": "A ceiling 200 feet above the minimum for the approach you would fly. Visibility of at least 1 SM, and never less than that approach's minimum.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.169\">14 CFR 91.169(c)</a>"
+},
+{
+"i": "32ec6a2",
+"f": "What can better equipment or a closer altimeter setting source do to the minimums?",
+"b": "Lower them. A chart can carry two sets: with and without a stepdown fix, or one for each altimeter setting source.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-23</a>"
+}
+]
+},
+{
+"t": "Helicopter visibility and inoperative lights",
+"cards": [
+{
+"i": "89cd813",
+"f": "On an approach that is not a Copter approach, how far may a helicopter reduce the visibility?",
+"b": "To half the Category A visibility.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+},
+{
+"i": "c1f211f",
+"f": "What is the lowest a reduced helicopter visibility can go?",
+"b": "¼ SM, or 1,200 RVR where RVR is reported.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "734edc7",
+"f": "To use the helicopter visibility reduction, how slow must you be, and where?",
+"b": "90 KIAS or less at the missed approach point.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+},
+{
+"i": "0a5d0f4",
+"f": "May a helicopter reduce the MDA or DA?",
+"b": "Never. Only the visibility is reduced.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+},
+{
+"i": "3ee6d46",
+"f": "What does the chart note \"Visibility Reduction by Helicopters NA\" mean?",
+"b": "No reduction at all. Use the published Category A visibility.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+},
+{
+"i": "69d898e",
+"f": "Is there a helicopter visibility reduction on Copter approaches or Category II approaches?",
+"b": "No. Copter minimums are flown as published, and there is none on Category II approaches.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+},
+{
+"i": "21738e5",
+"f": "Say the five steps for helicopter visibility.",
+"b": "1. Start with the Category A visibility.\n2. Raise it for inoperative lights or components.\n3. Halve it, not below ¼ SM or 1,200 RVR.\n4. Read the chart notes.\n5. Be at 90 KIAS or less at the MAP.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+},
+{
+"i": "1efb1bc",
+"f": "Approach lights are out. Do you raise the visibility before or after you halve it?",
+"b": "Before. The AIM says to work out the Category A minimums with the Inoperative Components table first, then apply the helicopter rule.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+},
+{
+"i": "607bb9a",
+"f": "What is the Inoperative Components table, and where is it?",
+"b": "A one-page table inside the front cover of every TPP book (front matter page A1). It lists how much visibility to add when approach lights or other visual aids are out.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP front matter p. A1</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 10-22</a>"
+},
+{
+"i": "ca54325",
+"f": "Published minimums assume what about the approach's components and visual aids?",
+"b": "That every one is working. Higher minimums apply when one is out.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 10-22</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP legend</a>"
+},
+{
+"i": "9f0c88c",
+"f": "Several components are out at once. How do you adjust the visibility?",
+"b": "Use the single largest increase, not the sum.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 10-22</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP legend</a>"
+},
+{
+"i": "c8a9c6a",
+"f": "The glide slope is out on an ILS. Which minimums do you fly?",
+"b": "The localizer minimums printed on the chart.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 10-22</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP legend</a>"
+},
+{
+"i": "a570257",
+"f": "The IFH's example: an ILS with its MALSR approach lights out. How much visibility do you add?",
+"b": "¼ mile. Read the amount from the current table: it depends on the approach and the light system.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-27</a>"
+},
+{
+"i": "929a79a",
+"f": "Prescott VOR RWY 12: S-12 5460-1, note \"helicopter visibility reduction below ¾ SM NA\", 80 KIAS at the MAP. Helicopter visibility?",
+"b": "¾ SM. Half of 1 is ½, but the note stops the reduction at ¾.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "df5c4bb",
+"f": "Practice: ILS, Category A 250-½, 90 KIAS at the MAP. Helicopter visibility?",
+"b": "¼ SM: half of ½.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "5f90db0",
+"f": "Practice: ILS, Category A 200/18, 90 KIAS at the MAP. Helicopter visibility?",
+"b": "1,200 RVR. Half of 1,800 is 900, which is below the 1,200 floor.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "c0ae519",
+"f": "Practice: VOR approach, Category A 720-1¼, 85 KIAS at the MAP. Helicopter visibility?",
+"b": "⅝ SM: half of 1¼.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "13f8554",
+"f": "Practice: LOC approach, 600-¾ in both the A and B columns, 100 KIAS at the MAP. Helicopter visibility?",
+"b": "¾ SM. Above 90 KIAS there is no reduction, and you read the Category B column.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-7</a>"
+},
+{
+"i": "5a603d1",
+"f": "Practice: VOR approach, 880-1, note \"Visibility Reduction by Helicopters NA\", 80 KIAS at the MAP. Helicopter visibility?",
+"b": "1 SM. The note removes the reduction.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+},
+{
+"i": "fd6a166",
+"f": "Practice: COPTER ILS 600-½, 70 KIAS at the MAP. Helicopter visibility?",
+"b": "½ SM. Copter minimums are flown as published.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+},
+{
+"i": "af2ab55",
+"f": "Practice: ILS, Category A 250-½, approach lights out and the table adds ¼ mile, 90 KIAS at the MAP. Helicopter visibility?",
+"b": "⅜ SM. Add first: ½ + ¼ = ¾. Then halve.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+},
+{
+"i": "4c9c965",
+"f": "Why can a reduced visibility with a high MDA be a trap?",
+"b": "It can leave you too high and too close to see the runway in time. Be ready for a missed approach even when the weather is reported at or above minimums.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+}
+]
+},
+{
+"t": "Clearances, set-up and briefing",
+"cards": [
+{
+"i": "a406391",
+"f": "ATC says \"cleared approach\" and names no approach. What may you fly?",
+"b": "Any authorized instrument approach for that airport. It is not approval for a visual or contact approach.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-6</a>"
+},
+{
+"i": "068629c",
+"f": "ATC says \"cleared VOR runway one two approach\". What do you fly?",
+"b": "That approach, the whole procedure, starting at an IAF or a feeder route.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-6</a>"
+},
+{
+"i": "bf28e21",
+"f": "ATC vectors you, then clears you for the approach. What do you fly?",
+"b": "Join the final approach course and finish with the chart. No procedure turn.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-6 and 5-4-9</a>"
+},
+{
+"i": "413bac4",
+"f": "What does \"cleared straight-in\" change?",
+"b": "You skip the procedure turn.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-9</a>"
+},
+{
+"i": "6df194c",
+"f": "On vectors or an unpublished route, which altitude do you hold after you are cleared for the approach?",
+"b": "Your last assigned altitude, until you are established on a published segment.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(i)</a>"
+},
+{
+"i": "00680c2",
+"f": "When may you leave the published procedure?",
+"b": "Only for a new clearance, or after you cancel IFR. Good weather alone changes nothing.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-6</a>"
+},
+{
+"i": "348e2dd",
+"f": "You want a different approach from the one ATC names. What do you do?",
+"b": "Say so at once.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-7</a>"
+},
+{
+"i": "8cdca0d",
+"f": "How far out can in-flight planning for an approach begin?",
+"b": "100 to 200 NM from the destination.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-1</a>"
+},
+{
+"i": "52bd041",
+"f": "Which four items does the IPH name for the approach briefing?",
+"b": "Approach speed, the primary NAVAID, the FAF or glide slope intercept altitude, and the MDA or DA.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH pp. 4-9 and 4-17 to 4-20</a>"
+},
+{
+"i": "8325893",
+"f": "Brief a chart from the top down. What are the seven items?",
+"b": "1. Chart: airport, title, amendment date.\n2. NAVAID frequency and final course.\n3. Altitudes: MSA, procedure turn, FAF.\n4. Minimums: MDA or DA, helicopter visibility.\n5. MAP: how you will know you are there.\n6. Missed approach.\n7. Notes, runway and lighting, approach speed.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH pp. 4-9 to 4-20</a>"
+},
+{
+"i": "475198f",
+"f": "Why start the clock at the FAF on every approach, even with DME or on an ILS?",
+"b": "If the DME or glide slope fails, time still finds the missed approach point.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-27</a>"
+}
+]
+},
+{
+"t": "Procedure turns and the missed approach",
+"cards": [
+{
+"i": "14320bd",
+"f": "What is a course reversal for?",
+"b": "It turns you around so you can fly inbound.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-9</a>"
+},
+{
+"i": "5180575",
+"f": "What are the three ways a chart shows a course reversal?",
+"b": "A procedure turn with a barb, a holding pattern in lieu of a procedure turn, or a teardrop.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-20</a>"
+},
+{
+"i": "9e2c694",
+"f": "Name the four times you do not fly a depicted procedure turn.",
+"b": "Your route is marked NoPT.\nATC vectors you to the final approach course.\nYou fly a timed approach from a holding fix.\nATC clears you straight-in.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(j)</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-9</a>"
+},
+{
+"i": "2bed431",
+"f": "Barbed procedure turn: what does the chart fix?",
+"b": "The outbound course, the side to turn on (the barb), the distance to stay within, and the minimum altitude.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-9</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "82d117f",
+"f": "Barbed procedure turn: what is your choice?",
+"b": "Where to start it, and the type and rate of turn. The charted headings fit a 45° turn. A racetrack, a teardrop or an 80°/260° turn also works.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-9</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "7e4cd5c",
+"f": "Procedure turn: maximum speed, and the usual distance limit?",
+"b": "200 KIAS, and normally within 10 NM.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-9</a>"
+},
+{
+"i": "a440033",
+"f": "Is the procedure turn altitude a minimum or a target?",
+"b": "A minimum, until you are established inbound.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-9</a>"
+},
+{
+"i": "646fec3",
+"f": "May you choose your own pattern on a depicted teardrop or holding pattern?",
+"b": "No. Fly it as drawn.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-9</a>"
+},
+{
+"i": "2b5326a",
+"f": "The chart shows a hold in lieu of a procedure turn. Do you also fly a procedure turn, and how many circuits do you make?",
+"b": "No. The hold is the course reversal. One entry completes it. Extra circuits are not expected, so tell ATC if you want one.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-9</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 1-20</a>"
+},
+{
+"i": "6c88419",
+"f": "The plan view shows no barb. What does that mean?",
+"b": "No procedure turn is authorized.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-9</a>"
+},
+{
+"i": "a5392cc",
+"f": "You want a procedure turn when none is required. What do you do first?",
+"b": "Get an amended clearance.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-9</a>"
+},
+{
+"i": "1124831",
+"f": "Timed approach from a holding fix: ATC gives you a time to leave the fix. How do you plan your flight path?",
+"b": "Adjust it so you leave the fix as close as possible to that time.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-10</a>"
+},
+{
+"i": "adfcb31",
+"f": "Name the four times you go missed at once.",
+"b": "You reach the MAP or the DA and cannot meet the three conditions.\nYou are below the MDA or DA and lose any one of them.\nYou are circling and lose sight of the airport.\nATC tells you to.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(e)</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 10-21</a>"
+},
+{
+"i": "3e0f286",
+"f": "What are the four steps of a missed approach?",
+"b": "1. Climb: power and pitch.\n2. If you started early, fly to the MAP at or above the MDA or DA before any turn.\n3. Fly the published missed approach, or what ATC assigns.\n4. Tell ATC you are missed and what you want next.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-21</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 10-21</a>"
+},
+{
+"i": "93eac52",
+"f": "You start the missed approach early. When may you turn?",
+"b": "At the missed approach point. Fly to the MAP at or above the MDA or DA first.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-21</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 10-21</a>"
+},
+{
+"i": "424ba27",
+"f": "You lose sight of the airport while circling. What is your first move?",
+"b": "A climbing turn toward the landing runway. Then join the missed approach course.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-21</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 10-21</a>"
+},
+{
+"i": "e7c1757",
+"f": "What climb does a missed approach procedure assume?",
+"b": "At least 200 feet per NM, or 400 feet per NM on a Copter approach.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-21</a>"
+},
+{
+"i": "3ac07e5",
+"f": "Do missed approach procedures usually end in a hold?",
+"b": "Yes. Most end at a holding fix.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-50</a>"
+}
+]
+},
+{
+"t": "Circling, visual and contact approaches",
+"cards": [
+{
+"i": "26c82e7",
+"f": "When do you circle to land?",
+"b": "When the final approach course is not lined up with the runway you will land on, or the chart has circling minimums only.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-20</a>"
+},
+{
+"i": "7a6bef7",
+"f": "Circling: when may you leave the circling MDA?",
+"b": "When you are continuously in a position to descend normally to the runway.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-20</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(c)</a>"
+},
+{
+"i": "f2d0a43",
+"f": "Circling: what must you keep in sight?",
+"b": "An identifiable part of the airport. Lose it for any reason other than a normal bank and you go missed.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(e)</a>"
+},
+{
+"i": "0f68219",
+"f": "Circling: how far from the runway ends does Category A stay?",
+"b": "Within 1.3 NM. The newer criteria widen that to 1.4 NM when the circling MDA is above 7,000 feet MSL.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-20</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP legend</a>"
+},
+{
+"i": "25dd1a9",
+"f": "Circling minimums give how much obstacle clearance inside the circling area?",
+"b": "At least 300 feet.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-20</a>"
+},
+{
+"i": "dffe661",
+"f": "Circling: which way do you turn?",
+"b": "Check the chart for circling restrictions first. Then follow the tower, or at a non-towered airport 14 CFR 91.126(b).",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-20</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/91.126\">14 CFR 91.126(b)</a>"
+},
+{
+"i": "ed7fd29",
+"f": "Visual approach: who may start it?",
+"b": "ATC may offer it, or you may ask.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-23</a>"
+},
+{
+"i": "af81c13",
+"f": "Visual approach: what reported weather is needed?",
+"b": "Ceiling at or above 1,000 feet and visibility 3 miles or more.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-23</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-56</a>"
+},
+{
+"i": "971d537",
+"f": "Visual approach: what must you have in sight?",
+"b": "The airport, or the aircraft you are following.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-23</a>"
+},
+{
+"i": "f20c303",
+"f": "Visual approach: must you stay clear of clouds, and are you still IFR?",
+"b": "Yes to both.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-23</a>"
+},
+{
+"i": "0607e6e",
+"f": "Does a visual approach have a missed approach segment?",
+"b": "No. It is not an instrument approach procedure.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-23</a>"
+},
+{
+"i": "5c9ea07",
+"f": "Contact approach: who may start it?",
+"b": "Only the pilot may ask. ATC cannot offer it.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-25</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_4.pdf\">IPH p. 4-57</a>"
+},
+{
+"i": "9b50860",
+"f": "Contact approach: what weather is needed?",
+"b": "Reported ground visibility of at least 1 SM. You stay clear of clouds with at least 1 mile flight visibility.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-25</a>"
+},
+{
+"i": "cfe7e54",
+"f": "Contact approach: what must the airport have?",
+"b": "A standard or special instrument approach procedure.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-25</a>"
+},
+{
+"i": "8378d3a",
+"f": "Contact approach: who is responsible for obstruction clearance?",
+"b": "The pilot.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-25</a>"
+},
+{
+"i": "02cce8f",
+"f": "Contact approach: are you still on an IFR flight plan?",
+"b": "Yes.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-25</a>"
+},
+{
+"i": "692e3e7",
+"f": "Airport in sight, in VMC, 5 miles out: what are your four choices?",
+"b": "Continue the instrument approach.\nAsk for a visual approach.\nAsk for a contact approach.\nCancel IFR and land VFR.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-23</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-25</a>"
+}
+]
+},
+{
+"t": "Rules: 91.175 and helicopter procedures",
+"cards": [
+{
+"i": "e570f76",
+"f": "What three conditions let you go below the MDA or DA?",
+"b": "1. Position: continuously able to land on the intended runway with a normal descent and normal maneuvers.\n2. Visibility: flight visibility at or above the minimum.\n3. Visual reference: at least one of the ten references in sight.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(c)</a>"
+},
+{
+"i": "7ae5d4b",
+"f": "Does 91.175(c) include a ceiling test?",
+"b": "No. The regulation does not mention ceiling.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(c)</a>"
+},
+{
+"i": "d5613bc",
+"f": "Name the ten visual references.",
+"b": "Approach light system.\nRunway end identifier lights (REIL).\nVisual glideslope indicator.\nThreshold.\nThreshold markings.\nThreshold lights.\nTouchdown zone or its markings.\nTouchdown zone lights.\nRunway or its markings.\nRunway lights.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(c)(3)</a>"
+},
+{
+"i": "e28af05",
+"f": "The ten visual references sort into which four groups?",
+"b": "Lights leading you in (3), threshold (3), touchdown zone (2) and runway (2).",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(c)(3)</a>"
+},
+{
+"i": "d786ad7",
+"f": "With only the approach lights in sight, how low may you go?",
+"b": "To 100 feet above the touchdown zone elevation, and no lower.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(c)(3)(i)</a>"
+},
+{
+"i": "e9e8af7",
+"f": "What must you also see to go below 100 feet above TDZE on the approach lights?",
+"b": "The red terminating bars or the red side row bars.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(c)(3)(i)</a>"
+},
+{
+"i": "5b23bb3",
+"f": "When may you not land from an instrument approach?",
+"b": "When the flight visibility is less than the visibility prescribed for the approach.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(d)</a>"
+},
+{
+"i": "10e4509",
+"f": "You are below the MDA and lose one of the three conditions. What do you do?",
+"b": "Go missed.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175(e)</a>"
+},
+{
+"i": "a210790",
+"f": "Copter approach: what visibility, MDA or DA, and speed?",
+"b": "Visibility and MDA or DA as published. 90 KIAS unless the chart says otherwise.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+},
+{
+"i": "4773e77",
+"f": "RNAV (GPS) Copter approach: what speeds?",
+"b": "90 KIAS, and 70 KIAS on the final and missed approach segments, unless charted otherwise.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+},
+{
+"i": "8df153f",
+"f": "What is a point-in-space approach?",
+"b": "A helicopter approach that ends at a point in space instead of a runway. A chart note tells you what comes next.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-3</a>"
+},
+{
+"i": "732cd03",
+"f": "Point-in-space: what does \"Proceed visually\" mean?",
+"b": "The MAP is lined up with the landing area within 30°. You must see the landing area at or before the MAP, keep the published visibility, and avoid obstacles yourself.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-3</a>"
+},
+{
+"i": "6224239",
+"f": "Point-in-space: what does \"Proceed VFR\" mean?",
+"b": "The MAP is more than 2 SM from the landing area, or obstacles or a turn of more than 30° are in the way. You need VFR weather minimums from the MAP on, but not sight of the landing site. Tell ATC whether you are cancelling IFR or going missed.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-3</a>"
+},
+{
+"i": "a3e84f9",
+"f": "What do paragraphs (a) to (e) of 14 CFR 91.175 cover?",
+"b": "(a) Use a published instrument approach.\n(b) Your MDA or DA is the highest of three.\n(c) The three conditions to go below it.\n(d) No landing below the visibility minimum.\n(e) When a missed approach is mandatory.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175</a>"
+},
+{
+"i": "d45656a",
+"f": "What do paragraphs (f), (h), (i) and (j) of 14 CFR 91.175 cover?",
+"b": "(f) Takeoff minimums for Part 121, 125, 129 and 135 operators.\n(h) RVR to visibility conversions.\n(i) Hold your last assigned altitude until established on a published segment.\n(j) When a procedure turn is not flown.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175</a>"
+},
+{
+"i": "cab75d5",
+"f": "What does 14 CFR 97.3 cover?",
+"b": "Approach categories, segment definitions, Copter procedures and the helicopter visibility rule.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "a095bb4",
+"f": "Which rule sets turn direction at non-towered airports, which the AIM applies to circling?",
+"b": "14 CFR 91.126(b). Helicopters must avoid the flow of fixed-wing traffic.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.126\">14 CFR 91.126(b)</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-20</a>"
+},
+{
+"i": "ac5d32b",
+"f": "Is the AIM a regulation?",
+"b": "No. It is guidance, but it is what ATC and your examiner expect.",
+"s": "AIM, Publication Policy"
+}
+]
+},
+{
+"t": "Prescott VOR RWY 12, Amdt 3",
+"cards": [
+{
+"i": "d9c6032",
+"f": "Prescott VOR RWY 12: which NAVAID, and what frequency?",
+"b": "Drake (DRK) VORTAC, 114.1.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "78afc07",
+"f": "Prescott VOR RWY 12: final approach course?",
+"b": "125°.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "b501cf9",
+"f": "Prescott VOR RWY 12: touchdown zone elevation and airport elevation?",
+"b": "TDZE 5,027 feet. Airport elevation 5,045 feet.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "a377553",
+"f": "Prescott VOR RWY 12: MSA?",
+"b": "9,100 feet within 25 NM of DRK.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "bef4762",
+"f": "Prescott VOR RWY 12: where is the IAF, and which radial do you fly outbound?",
+"b": "At DRK. Outbound on the 305 radial.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "f06f2e5",
+"f": "Prescott VOR RWY 12: procedure turn, how far and how low?",
+"b": "Within 10 NM, at or above 8,500 feet.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "e35493a",
+"f": "Prescott VOR RWY 12: which two arcs lead in, and do they need a procedure turn?",
+"b": "10 DME arcs from BORBN and SCTCH. Both are marked NoPT and meet at DILLY, the intermediate fix.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "6073ee1",
+"f": "Prescott VOR RWY 12: where is the FAF, and at what altitude?",
+"b": "At DRK, at 6,600 feet.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "18463e6",
+"f": "Prescott VOR RWY 12: descent angle?",
+"b": "3.63°.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "aa8fed4",
+"f": "Prescott VOR RWY 12: where is the VDP?",
+"b": "1 NM before the runway.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "0d1bf34",
+"f": "Prescott VOR RWY 12: where is the MAP?",
+"b": "4 NM past DRK, at 4 DME.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "b25b264",
+"f": "Prescott VOR RWY 12: straight-in minimums, Category A?",
+"b": "5460-1: MDA 5,460 feet, visibility 1 SM, HAT 433.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "73759e9",
+"f": "Prescott VOR RWY 12: circling minimums, Category A?",
+"b": "5520-1: MDA 5,520 feet, visibility 1 SM, HAA 475.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "9ac61f7",
+"f": "Prescott VOR RWY 12: what do the two chart notes say?",
+"b": "No circling to runways 3L and 30 at night. Helicopter visibility reduction below ¾ SM is not authorized.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "2c04e69",
+"f": "Prescott VOR RWY 12: helicopter minimums, straight-in?",
+"b": "MDA 5,460 feet and ¾ SM, at 90 KIAS or less at the MAP.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>"
+},
+{
+"i": "47cc986",
+"f": "Prescott VOR RWY 12: missed approach?",
+"b": "Climbing left turn to 9,000 on the DRK 305 radial, then right turn direct DRK and hold.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "53dd349",
+"f": "Prescott VOR RWY 12: FAF to MAP, time at 60 and at 90 knots groundspeed?",
+"b": "4:00 at 60 knots. 2:40 at 90 knots.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "3a109fb",
+"f": "Prescott VOR RWY 12: amendment and date?",
+"b": "Amdt 3, 24MAR22.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+}
+]
+},
+{
+"t": "R44 on the approach",
+"cards": [
+{
+"i": "2e965cc",
+"f": "R44: which approach category do you fly, and how fast?",
+"b": "Category A, at 90 KIAS or less. Slow to 90 KIAS or less before the FAF and hold it to the MAP.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+},
+{
+"i": "c813a74",
+"f": "Descent rate on a 3° path at 60 and at 90 knots groundspeed?",
+"b": "About 320 fpm at 60 knots. About 480 fpm at 90 knots.",
+"s": "Computed from the angle"
+},
+{
+"i": "c505b3f",
+"f": "Rule of thumb for the descent rate on a 3° path?",
+"b": "Groundspeed times 5.3. A 3° path loses about 318 feet per NM.",
+"s": "Computed from the angle"
+},
+{
+"i": "2d0a62b",
+"f": "Descent rate on Prescott's 3.63° path at 60 and at 90 knots groundspeed?",
+"b": "About 385 fpm at 60 knots. About 580 fpm at 90 knots.",
+"s": "Computed from the charted angle"
+},
+{
+"i": "c4cf4a2",
+"f": "R44 II: maximum rate of climb speed (Vy)?",
+"b": "55 KIAS.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_4.pdf\">R44 II POH, Section 4</a>"
+},
+{
+"i": "83570a9",
+"f": "R44 II: takeoff and climb speed, and landing approach speed?",
+"b": "60 KIAS for both.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_4.pdf\">R44 II POH, Section 4</a>"
+},
+{
+"i": "12b6bab",
+"f": "R44 II: speed in significant turbulence?",
+"b": "60 to 70 KIAS.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_4.pdf\">R44 II POH, Section 4</a>"
+},
+{
+"i": "ebb0723",
+"f": "R44 II: maximum recommended cruise speed?",
+"b": "110 KIAS.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_4.pdf\">R44 II POH, Section 4</a>"
+},
+{
+"i": "33407e1",
+"f": "The R44 cruises faster than 90 knots. What do you lose above 90 KIAS on an approach?",
+"b": "You are outside Category A and you lose the helicopter visibility reduction. Slow down early.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/97.3\">14 CFR 97.3</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html\">AIM 10-1-2</a>"
+},
+{
+"i": "fd64de8",
+"f": "A missed approach assumes 200 feet per NM. What is that in fpm at 60 and at 90 knots groundspeed?",
+"b": "200 fpm at 60 knots. 300 fpm at 90 knots.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-21 (computed)</a>"
+},
+{
+"i": "9d80e1b",
+"f": "A Copter approach assumes 400 feet per NM on the missed approach. What is that at 60 knots groundspeed?",
+"b": "400 fpm.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-21 (computed)</a>"
+},
+{
+"i": "170859f",
+"f": "Prescott VOR RWY 12: the missed approach climbs from what altitude to what altitude?",
+"b": "From 5,460 to 9,000 feet. Check your climb performance for the day.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">PRC VOR RWY 12, Amdt 3</a>"
+},
+{
+"i": "36b6a3a",
+"f": "R44: what does the POH warn about the descent from the MDA to the pad?",
+"b": "Have the rate of descent below 300 fpm before you slow below 30 KIAS.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_4.pdf\">R44 II POH, Section 4</a>"
+},
+{
+"i": "3546bf6",
+"f": "Is the R44 approved for flight in IMC?",
+"b": "No. The POH approves VFR day and night operations, and the HeliSAS supplement says the autopilot is not certified for IMC. You fly approaches under the hood in VMC with your CFII, or in the sim.",
+"s": "<a href=\"https://shop.robinsonheli.com/wp-content/uploads/2024/04/r44_poh_jan2024.pdf\">R44 POH</a>; HeliSAS supplement"
+}
+]
+},
+{
+"t": "Checkride standards",
+"cards": [
+{
+"i": "f9e7572",
+"f": "Which ACS area covers instrument approaches, and what are its four tasks?",
+"b": "Area of Operation VI.\nA. Non-precision Approach.\nB. Precision Approach.\nC. Missed Approach.\nD. Landing from an Instrument Approach.",
+"s": "<a href=\"https://www.faa.gov/training_testing/testing/acs/instrument_helicopter_acs_14.pdf\">FAA-S-ACS-14</a>"
+},
+{
+"i": "f8f410f",
+"f": "Checkride, non-precision approach: tolerances before final?",
+"b": "Altitude ±100 feet, heading ±10°, airspeed ±10 knots, CDI within ¾ scale.",
+"s": "<a href=\"https://www.faa.gov/training_testing/testing/acs/instrument_helicopter_acs_14.pdf\">FAA-S-ACS-14, IH.VI.A</a>"
+},
+{
+"i": "14844a1",
+"f": "Checkride, non-precision approach: tolerances on final?",
+"b": "CDI within ¾ scale, airspeed ±10 knots, and the MDA held +100/−0 feet to the VDP or MAP.",
+"s": "<a href=\"https://www.faa.gov/training_testing/testing/acs/instrument_helicopter_acs_14.pdf\">FAA-S-ACS-14, IH.VI.A</a>"
+},
+{
+"i": "a82bade",
+"f": "Checkride, precision approach: tolerances from the FAF to the DA?",
+"b": "Course and glidepath within ¾ scale, airspeed ±10 knots.",
+"s": "<a href=\"https://www.faa.gov/training_testing/testing/acs/instrument_helicopter_acs_14.pdf\">FAA-S-ACS-14, IH.VI.B</a>"
+},
+{
+"i": "2576715",
+"f": "Checkride, precision approach: what do you do at the DA?",
+"b": "An immediate missed approach unless the runway references are in sight.",
+"s": "<a href=\"https://www.faa.gov/training_testing/testing/acs/instrument_helicopter_acs_14.pdf\">FAA-S-ACS-14, IH.VI.B</a>"
+},
+{
+"i": "19463b2",
+"f": "Checkride, missed approach: what are the standards?",
+"b": "A prompt start and a report to ATC. Airspeed ±10 knots, heading ±10°, altitude ±100 feet.",
+"s": "<a href=\"https://www.faa.gov/training_testing/testing/acs/instrument_helicopter_acs_14.pdf\">FAA-S-ACS-14, IH.VI.C</a>"
+},
+{
+"i": "12d4532",
+"f": "Checkride, landing from an instrument approach: what is the standard?",
+"b": "A transition at the DA, MDA or VDP to a normal landing.",
+"s": "<a href=\"https://www.faa.gov/training_testing/testing/acs/instrument_helicopter_acs_14.pdf\">FAA-S-ACS-14, IH.VI.D</a>"
+},
+{
+"i": "57f0e5e",
+"f": "Checkride: besides the flying tolerances, what do both approach tasks test about minimums?",
+"b": "Adjusting the published minimums for your category, NOTAMs and inoperative equipment.",
+"s": "<a href=\"https://www.faa.gov/training_testing/testing/acs/instrument_helicopter_acs_14.pdf\">FAA-S-ACS-14, IH.VI.A and B</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "A conventional (non-Copter) approach shows a Category A visibility minimum of 1 statute mile and carries no helicopter note. What visibility may a helicopter use, and on what condition?",
+"a": [
+"½ statute mile, with the helicopter slowed to 90 KIAS or less at the missed approach point.",
+"¼ statute mile, at any airspeed.",
+"1 statute mile. Helicopters get no reduction."
+],
+"c": 0,
+"why": "On a non-Copter approach a helicopter may use half the published Category A visibility, but never less than ¼ statute mile or 1200 RVR, and it must be at 90 KIAS or less at the missed approach point. The MDA or DA is never reduced. A chart note can limit or remove the reduction: \"Visibility Reduction by Helicopters NA\" means you use the published visibility.",
+"src": [
+{
+"t": "14 CFR 97.3",
+"u": "https://www.law.cornell.edu/cfr/text/14/97.3"
+},
+{
+"t": "AIM 10-1-2",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html"
+}
+]
+},
+{
+"q": "An approach chart depicts a procedure turn. In which case do you leave it out?",
+"a": [
+"When ATC is radar vectoring you to the final approach course.",
+"When the weather is better than basic VFR.",
+"When the frequency is busy and you want to save time."
+],
+"c": 0,
+"why": "A depicted procedure turn is flown unless you are radar vectored to the final approach course, your route is marked NoPT, you are flying a timed approach from a holding fix, or ATC clears you straight-in. Good weather changes nothing while you are on an IFR clearance. If you want a procedure turn in one of those cases, get ATC's clearance for it first.",
+"src": [
+{
+"t": "14 CFR 91.175(j)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.175"
+},
+{
+"t": "AIM 5-4-9",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html"
+}
+]
+},
+{
+"q": "You reach the decision altitude (DA) on an ILS approach and see only cloud. What must you do?",
+"a": [
+"Level off and fly to the middle marker before deciding.",
+"Start the missed approach immediately.",
+"Descend another 100 feet to look for the approach lights."
+],
+"c": 1,
+"why": "The DA is where you decide. Unless you are in a position to land normally, have the required flight visibility and can see at least one of the listed visual references for the runway, you must begin the missed approach at once. Leveling off and flying on to a missed approach point is how an approach with an MDA is flown, not one with a DA.",
+"src": [
+{
+"t": "14 CFR 91.175(c) and (e)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.175"
+}
+]
+},
+{
+"q": "You are circling to land and lose sight of the airport in cloud. What do you do?",
+"a": [
+"Descend to regain sight of the airport.",
+"Turn at once to the missed approach heading, wherever you are.",
+"Make a climbing turn toward the landing runway, then follow the missed approach procedure."
+],
+"c": 2,
+"why": "Losing sight of the airport while circling, for any reason other than a normal bank, means a missed approach. You could be anywhere around the airport, so the first move is a climbing turn toward the landing runway. You continue that turn until you are established on the published missed approach course.",
+"src": [
+{
+"t": "AIM 5-4-21",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html"
+},
+{
+"t": "14 CFR 91.175(e)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.175"
+}
+]
+},
+{
+"q": "Which conditions let you descend below the MDA or DA?",
+"a": [
+"The reported ceiling and visibility are at or above the published minimums.",
+"You are continuously in a position to land with a normal descent and normal maneuvers, the flight visibility is at least the published minimum, and a required visual reference for the runway is distinctly visible.",
+"ATC has cleared you to land and the runway lights are on."
+],
+"c": 1,
+"why": "The regulation sets three conditions and all three must be met: position, flight visibility and a visual reference. A reported ceiling is not one of them, and neither is a landing clearance. Flight visibility is what you see from the cockpit, and judging it is the pilot's job.",
+"src": [
+{
+"t": "14 CFR 91.175(c)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.175"
+}
+]
+},
+{
+"q": "At the DA the only thing you can see is the approach light system. How low may you go?",
+"a": [
+"To touchdown. The approach lights are enough.",
+"No lower than the DA until the runway itself is in sight.",
+"To 100 feet above the touchdown zone elevation, and lower only if the red terminating bars or red side row bars are also in sight."
+],
+"c": 2,
+"why": "The approach light system is one of the listed visual references, but it comes with a limit. With only the approach lights in sight, you may not descend below 100 feet above the touchdown zone elevation unless the red terminating bars or the red side row bars are also distinctly visible. To go lower without them you need another reference, such as the threshold, the runway or its lights.",
+"src": [
+{
+"t": "14 CFR 91.175(c)(3)(i)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.175"
+}
+]
+}
+]
+}

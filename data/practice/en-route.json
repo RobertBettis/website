@@ -1,0 +1,444 @@
+{
+"decks": [
+{
+"t": "Words and routes",
+"cards": [
+{
+"i": "334ff02f",
+"f": "What does IFR stand for?",
+"b": "Instrument flight rules: flying by instruments under an ATC clearance.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-9</a>"
+},
+{
+"i": "5bc3c7d1",
+"f": "What is a Victor airway?",
+"b": "A low altitude route between VORs, used below 18,000 ft MSL. Its name starts with V.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_2.pdf\">IPH pp. 2-1 to 2-21</a>"
+},
+{
+"i": "e12dc2a8",
+"f": "What is a T-route?",
+"b": "A low altitude route flown with GPS. It is blue on the chart.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/\">Chart Users' Guide</a>"
+},
+{
+"i": "f3d18ee9",
+"f": "How wide is a normal airway?",
+"b": "8 NM: 4 NM on each side of the centerline.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_2.pdf\">IPH pp. 2-18 to 2-21</a>"
+},
+{
+"i": "675aa741",
+"f": "How high does the low altitude structure go?",
+"b": "Up to, but not including, 18,000 ft MSL.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_2.pdf\">IPH pp. 2-1 to 2-21</a>"
+},
+{
+"i": "45305f7b",
+"f": "Which routes are used from 18,000 ft MSL to FL 450?",
+"b": "Jet routes (J) and Q-routes.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_2.pdf\">IPH pp. 2-1 to 2-21</a>"
+},
+{
+"i": "011dd4a2",
+"f": "Where on an airway must you fly?",
+"b": "Along the centerline. You may leave it to pass well clear of traffic, or in VFR conditions to clear your path while climbing or descending.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.181\">14 CFR 91.181</a>"
+},
+{
+"i": "2ddbf52a",
+"f": "How often are IFR en route charts replaced?",
+"b": "Every 56 days.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/\">Chart Users' Guide</a>"
+},
+{
+"i": "50d4080b",
+"f": "What does ARTCC stand for?",
+"b": "Air Route Traffic Control Center, or Center. It handles aircraft between airports.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_2.pdf\">IPH p. 2-3</a>"
+}
+]
+},
+{
+"t": "Chart symbols",
+"cards": [
+{
+"i": "6ec3c386",
+"f": "Solid triangle on an en route chart?",
+"b": "Compulsory reporting point. Report it when you are not in radar contact.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-2</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/\">Chart Users' Guide</a>"
+},
+{
+"i": "67cd1c3d",
+"f": "Open triangle on an en route chart?",
+"b": "On-request reporting point. Report it only if ATC asks.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-2</a>; <a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/\">Chart Users' Guide</a>"
+},
+{
+"i": "fc597f52",
+"f": "A number with an asterisk along an airway?",
+"b": "The MOCA.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/\">Chart Users' Guide</a>"
+},
+{
+"i": "9ce1f401",
+"f": "A blue number followed by G?",
+"b": "The GNSS MEA, for aircraft using GPS.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/\">Chart Users' Guide</a>"
+},
+{
+"i": "69eb53bb",
+"f": "A flag with an X?",
+"b": "A minimum crossing altitude at that fix.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/\">Chart Users' Guide</a>"
+},
+{
+"i": "d83c2ec8",
+"f": "A flag with an R?",
+"b": "A minimum reception altitude at that fix.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/\">Chart Users' Guide</a>"
+},
+{
+"i": "938c4722",
+"f": "A small x on an airway?",
+"b": "A mileage break point. The course bends there and there is no fix.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/\">Chart Users' Guide</a>"
+},
+{
+"i": "948709cb",
+"f": "A Z-shaped mark with two numbers?",
+"b": "A changeover point, with the miles to each VOR.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/\">Chart Users' Guide</a>"
+},
+{
+"i": "0547b03c",
+"f": "A mileage number inside a box?",
+"b": "The total miles between stations or compulsory reporting points.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/\">Chart Users' Guide</a>"
+},
+{
+"i": "6ebb58cc",
+"f": "Brown airport on an IFR low chart?",
+"b": "It has no instrument approach. Blue and green airports have one.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/\">Chart Users' Guide</a>"
+}
+]
+},
+{
+"t": "Altitudes",
+"cards": [
+{
+"i": "9023af7e",
+"f": "What does the MEA give you?",
+"b": "Obstacle clearance and navigation signal for the whole segment.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_2.pdf\">IPH pp. 2-35 to 2-42</a>"
+},
+{
+"i": "6ac7c8e6",
+"f": "What does the MOCA give you?",
+"b": "Obstacle clearance for the whole segment, but VOR signal only within 22 NM of the VOR.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_2.pdf\">IPH pp. 2-35 to 2-42</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/91.177\">14 CFR 91.177</a>"
+},
+{
+"i": "d9f112b8",
+"f": "You navigate by VOR, 30 NM from the station. May you descend to the MOCA?",
+"b": "No. By VOR the MOCA works only within 22 NM of the station.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.177\">14 CFR 91.177</a>"
+},
+{
+"i": "7d4addac",
+"f": "What does MCA stand for, and what do you do about it?",
+"b": "Minimum crossing altitude. Climb early enough to cross that fix at or above it.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_2.pdf\">IPH pp. 2-35 to 2-42</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/91.177\">14 CFR 91.177</a>"
+},
+{
+"i": "2c8d94a0",
+"f": "What does MRA stand for?",
+"b": "Minimum reception altitude: the lowest altitude where you can receive the station that identifies the fix.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_2.pdf\">IPH pp. 2-35 to 2-42</a>"
+},
+{
+"i": "ae443eec",
+"f": "What does MAA stand for?",
+"b": "Maximum authorized altitude. Above it, another station on the same frequency can interfere.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_2.pdf\">IPH pp. 2-35 to 2-42</a>"
+},
+{
+"i": "c9cf58d9",
+"f": "What does OROCA stand for, and what doesn't it promise?",
+"b": "Off-route obstruction clearance altitude. It does not promise navigation signal, radar or radio.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_2.pdf\">IPH p. 2-27</a>"
+},
+{
+"i": "cde32ab3",
+"f": "No published altitude, mountainous area: how high must you be?",
+"b": "2,000 ft above the highest obstacle within 4 NM of your course.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.177\">14 CFR 91.177</a>"
+},
+{
+"i": "9a82d260",
+"f": "No published altitude, not a mountainous area: how high must you be?",
+"b": "1,000 ft above the highest obstacle within 4 NM of your course.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.177\">14 CFR 91.177</a>"
+},
+{
+"i": "97622df1",
+"f": "When do you start climbing to a higher MEA?",
+"b": "Right after the point where it begins, unless an MCA makes you climb sooner.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.177\">14 CFR 91.177</a>"
+},
+{
+"i": "a33c4f13",
+"f": "IFR cruising altitudes in uncontrolled airspace below 18,000 ft?",
+"b": "Odd thousands on magnetic courses 000° to 179°. Even thousands on 180° to 359°.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.179\">14 CFR 91.179</a>"
+},
+{
+"i": "afd86e20",
+"f": "Who picks your altitude in controlled airspace?",
+"b": "ATC. You fly the altitude it assigns.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.179\">14 CFR 91.179</a>"
+}
+]
+},
+{
+"t": "Flying and talking",
+"cards": [
+{
+"i": "cdf66742",
+"f": "Where do you normally change from one VOR to the next?",
+"b": "Halfway, unless the chart shows a changeover point or the airway bends.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-6</a>"
+},
+{
+"i": "cdd17f76",
+"f": "When do you start a turn at a fix on an airway?",
+"b": "Before the fix, so you stay inside the airway.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-5</a>"
+},
+{
+"i": "0a7435e9",
+"f": "How fast do you climb or descend in the last 1,000 ft?",
+"b": "Between 500 and 1,500 fpm.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-10</a>"
+},
+{
+"i": "26f868f2",
+"f": "You can't climb at 500 fpm. What do you do?",
+"b": "Tell ATC.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-3</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-10</a>"
+},
+{
+"i": "83e2e6a6",
+"f": "\"Descend at pilot's discretion\": what may you do?",
+"b": "Start when you like and level off if you like. Don't climb back to an altitude you have left.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-10</a>"
+},
+{
+"i": "e1c1f3f0",
+"f": "Checking in with a new controller in radar contact: what do you say?",
+"b": "Your call sign and altitude: \"level niner thousand\", or the altitude you are leaving and the one you are going to.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-1</a>"
+},
+{
+"i": "ea36bfa5",
+"f": "What goes in a position report?",
+"b": "Identification, position, time, altitude, type of flight plan, next point and ETA, the point after that, and remarks.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-2</a>"
+},
+{
+"i": "596e4edd",
+"f": "When may you stop making position reports?",
+"b": "When ATC says \"radar contact\". Start again at \"radar contact lost\" or \"radar service terminated\".",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-2</a>"
+},
+{
+"i": "7e62926a",
+"f": "Not in radar contact: when must you correct an ETA?",
+"b": "When it is off by more than 2 minutes.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-3</a>"
+},
+{
+"i": "62c57675",
+"f": "Your true airspeed changes. When do you tell ATC?",
+"b": "When it changes by 5% or 10 knots from your flight plan, whichever is greater.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-3</a>"
+},
+{
+"i": "fc0368b5",
+"f": "A navigation radio fails under IFR. What four things do you report?",
+"b": "Your identification, the equipment, how it limits your IFR flying, and the help you want.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.187\">14 CFR 91.187</a>"
+},
+{
+"i": "f74dd353",
+"f": "Above 12,500 up to 14,000 ft MSL, when must the crew use oxygen?",
+"b": "For any time beyond 30 minutes at those altitudes.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.211\">14 CFR 91.211</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "You are flying IFR over a designated mountainous area on a route with no published minimum altitude. What is the lowest altitude you may fly?",
+"a": [
+"1,000 feet above the highest obstacle within 4 nautical miles of your course.",
+"2,000 feet above the highest obstacle within 5 statute miles of your course.",
+"2,000 feet above the highest obstacle within 4 nautical miles of your course."
+],
+"c": 2,
+"why": "Where no minimum IFR altitude is prescribed, you need 2,000 feet above the highest obstacle within a horizontal distance of 4 nautical miles of the course in designated mountainous areas, and 1,000 feet above it elsewhere. Takeoff and landing are the exceptions.",
+"src": [
+{
+"t": "14 CFR 91.177(a)(2)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.177"
+}
+]
+},
+{
+"q": "You are cruising IFR in uncontrolled airspace below 18,000 feet MSL on a magnetic course of 240°. Which altitude is correct?",
+"a": [
+"7,000 feet MSL.",
+"8,000 feet MSL.",
+"8,500 feet MSL."
+],
+"c": 1,
+"why": "In uncontrolled airspace below 18,000 feet MSL, IFR cruising altitudes are odd thousands on magnetic courses of 000° through 179° and even thousands on 180° through 359°. A course of 240° takes an even thousand. Altitudes ending in 500 belong to the VFR rule. In controlled airspace you fly the altitude ATC assigns.",
+"src": [
+{
+"t": "14 CFR 91.179",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.179"
+}
+]
+},
+{
+"q": "The MEA on your route keeps you at 13,000 feet MSL for 50 minutes in an unpressurized helicopter. What does the oxygen rule require?",
+"a": [
+"Nothing. Oxygen is required only above 14,000 feet MSL.",
+"Every occupant must use supplemental oxygen for the whole 50 minutes.",
+"The required flight crew must use supplemental oxygen for the time at that altitude beyond 30 minutes."
+],
+"c": 2,
+"why": "Above 12,500 feet up to and including 14,000 feet MSL, the required minimum flight crew must be provided with and use supplemental oxygen for the part of the flight at those altitudes that lasts more than 30 minutes. Above 14,000 feet the crew must use it the whole time, and above 15,000 feet every occupant must be provided with it.",
+"src": [
+{
+"t": "14 CFR 91.211(a)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.211"
+}
+]
+},
+{
+"q": "Which of these must you report to ATC without being asked, whether or not you are in radar contact?",
+"a": [
+"Your average true airspeed at cruising altitude changing from the filed value by 5 percent or 10 knots, whichever is greater.",
+"Each heading change of more than 10° made to stay on course.",
+"Each change of fuel tank or power setting."
+],
+"c": 0,
+"why": "The reports to make at all times include leaving an assigned altitude for a new one, being unable to climb or descend at 500 feet per minute or more, a missed approach, a change in average true airspeed of 5 percent or 10 knots (whichever is greater) from the flight plan, the time and altitude on reaching a holding fix, leaving a holding fix, and losing navigation or communication capability. When not in radar contact you also report leaving the final approach fix inbound, and correct any estimate that is off by more than 2 minutes.",
+"src": [
+{
+"t": "AIM 5-3-3",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html"
+}
+]
+},
+{
+"q": "Your only VOR receiver fails while you are flying under IFR in controlled airspace. What must you do?",
+"a": [
+"Nothing, as long as another navigation source still works.",
+"Report it to ATC as soon as practical, giving your identification, the equipment affected, how far your ability to operate IFR is impaired, and the help you want.",
+"Set the transponder to 7700 and land at the nearest airport."
+],
+"c": 1,
+"why": "The pilot in command must report as soon as practical any malfunction of navigational, approach or communication equipment that occurs in flight under IFR in controlled airspace. The report has four parts: aircraft identification, the equipment affected, the degree to which your ability to operate under IFR in the ATC system is impaired, and the nature and extent of the assistance you want from ATC.",
+"src": [
+{
+"t": "14 CFR 91.187",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.187"
+}
+]
+},
+{
+"q": "You track a Victor airway by VOR, 31 NM from the station. MEA 9,000, MOCA 7,500. What is the lowest altitude you may fly?",
+"a": [
+"9,000 ft",
+"7,500 ft",
+"8,500 ft"
+],
+"c": 0,
+"why": "By VOR, the MOCA may be used only within 22 NM of the station. At 31 NM you need the MEA. With an approved GPS supplying the signal, the MOCA would work.",
+"src": [
+{
+"t": "14 CFR 91.177",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.177"
+}
+]
+},
+{
+"q": "An open triangle marks a fix on your route. When do you report passing it?",
+"a": [
+"Only when ATC asks",
+"Always",
+"Only when in radar contact"
+],
+"c": 0,
+"why": "An open triangle is an on-request reporting point. A solid triangle is compulsory when you are not in radar contact.",
+"src": [
+{
+"t": "AIM 5-3-2",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html"
+}
+]
+},
+{
+"q": "A straight airway segment between two VORs is 80 NM long, with no changeover point shown. Where do you switch stations?",
+"a": [
+"40 NM from either VOR",
+"22 NM from the first VOR",
+"As soon as the second VOR can be received"
+],
+"c": 0,
+"why": "With no changeover point charted on a straight segment, change over at the midpoint.",
+"src": [
+{
+"t": "AIM 5-3-6",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html"
+}
+]
+},
+{
+"q": "You are not in radar contact. Your ETA for the next fix will be 4 minutes late. What do you do?",
+"a": [
+"Give ATC a corrected estimate",
+"Nothing until it is 5 minutes late",
+"Report it when you reach the fix"
+],
+"c": 0,
+"why": "Outside radar contact, correct any estimate that is off by more than 2 minutes. Some older books say 3.",
+"src": [
+{
+"t": "AIM 5-3-3",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html"
+}
+]
+},
+{
+"q": "What does an OROCA not promise?",
+"a": [
+"Navigation signal coverage",
+"Clearance from obstacles",
+"A margin over terrain"
+],
+"c": 0,
+"why": "An OROCA gives obstacle clearance off the airways, but no assurance of navigation signal, radar or radio coverage.",
+"src": [
+{
+"t": "IPH p. 2-27",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_2.pdf"
+}
+]
+}
+]
+}

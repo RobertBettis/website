@@ -1,0 +1,390 @@
+{
+"decks": [
+{
+"t": "TAF",
+"cards": [
+{
+"i": "7b346be1",
+"f": "What does TAF stand for?",
+"b": "Terminal aerodrome forecast.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.4</a>"
+},
+{
+"i": "2f0c6a6f",
+"f": "How far around the airport does a TAF cover?",
+"b": "5 statute miles.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.4</a>"
+},
+{
+"i": "8407a148",
+"f": "How often is a TAF issued?",
+"b": "Four times a day: 0000, 0600, 1200 and 1800Z.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.4</a>"
+},
+{
+"i": "f6590ca7",
+"f": "How long does a TAF last?",
+"b": "24 hours, or 30 at some large airports.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.4</a>"
+},
+{
+"i": "ff02d513",
+"f": "What does 1218/1318 mean?",
+"b": "Valid from the 12th at 1800Z to the 13th at 1800Z.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.4</a>"
+},
+{
+"i": "eea9a5c2",
+"f": "What does FM mean?",
+"b": "From that time, conditions change to this and stay.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.4</a>"
+},
+{
+"i": "70b758de",
+"f": "What does TEMPO mean?",
+"b": "On and off, an hour or less each time, for less than half the period.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.4</a>"
+},
+{
+"i": "a3b717a3",
+"f": "What does PROB30 mean?",
+"b": "About a 30% chance.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.4</a>"
+},
+{
+"i": "f1f28980",
+"f": "What does P6SM mean?",
+"b": "Visibility better than 6 statute miles.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.4</a>"
+},
+{
+"i": "ad186061",
+"f": "What does WS020/24045KT mean?",
+"b": "Wind shear: 240° at 45 knots at 2,000 ft.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-29</a>"
+},
+{
+"i": "11fcf693",
+"f": "TAF wind: true or magnetic?",
+"b": "True.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-29</a>"
+},
+{
+"i": "a878298e",
+"f": "Are TAF cloud heights above ground or sea level?",
+"b": "Above the ground.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.4</a>"
+}
+]
+},
+{
+"t": "Graphical forecast and winds",
+"cards": [
+{
+"i": "cea88d86",
+"f": "What does GFA stand for?",
+"b": "Graphical Forecasts for Aviation.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-4</a>"
+},
+{
+"i": "d4a6e1d1",
+"f": "What did the GFA replace?",
+"b": "The text Area Forecast, except in Alaska.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.6</a>"
+},
+{
+"i": "4e28f8ff",
+"f": "Where do you find winds aloft since November 2026?",
+"b": "In the GFA. The coded FB tables ended on November 3, 2026.",
+"s": "<a href=\"https://www.weather.gov/media/notification/pdf_2026/SCN26-47_Retirement_of_NAM_SREF_HREF_HiresW_NAM_MOS_aad.pdf\">NWS notice SCN 26-47</a>"
+},
+{
+"i": "b1fea7ea",
+"f": "Old wind code 3215-16?",
+"b": "From 320° true at 15 knots, −16°C.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.2</a>"
+},
+{
+"i": "5ecdc4ea",
+"f": "Old wind code 9900+16?",
+"b": "Light and variable, +16°C.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.2</a>"
+},
+{
+"i": "a9d7ab9a",
+"f": "Old wind code 7658+04?",
+"b": "From 260° true at 158 knots, +4°C.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.2</a>"
+},
+{
+"i": "55511f33",
+"f": "Old wind code 769923, above 24,000 ft?",
+"b": "From 260° true at 199 knots or more, −23°C.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.2</a>"
+},
+{
+"i": "30eee8b6",
+"f": "Why might the lowest level have no wind forecast?",
+"b": "It is within 1,500 ft of the ground there.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.2</a>"
+}
+]
+},
+{
+"t": "Warnings",
+"cards": [
+{
+"i": "a2b7f79a",
+"f": "What does a G-AIRMET warn of?",
+"b": "IFR, hidden mountains, moderate ice or turbulence, strong surface wind, wind shear and freezing level.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-6</a>"
+},
+{
+"i": "b295f81c",
+"f": "How often are G-AIRMETs issued?",
+"b": "Every 6 hours.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-6</a>"
+},
+{
+"i": "ae093cc1",
+"f": "AIRMET Sierra?",
+"b": "IFR conditions and mountains hidden by cloud.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-6</a>"
+},
+{
+"i": "d12c70b6",
+"f": "AIRMET Tango?",
+"b": "Turbulence, strong surface wind and wind shear.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-6</a>"
+},
+{
+"i": "7c1cf6f4",
+"f": "AIRMET Zulu?",
+"b": "Moderate ice and freezing level.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-6</a>"
+},
+{
+"i": "29991fd1",
+"f": "What does a SIGMET warn of?",
+"b": "Severe ice, severe turbulence, dust or sandstorms, volcanic ash.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-6</a>"
+},
+{
+"i": "a3f00997",
+"f": "How long is a SIGMET valid?",
+"b": "Up to 4 hours. 6 for ash and tropical storms.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-6</a>"
+},
+{
+"i": "9e9b2560",
+"f": "When are Convective SIGMETs issued?",
+"b": "Hourly, at 55 minutes past.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 26.2</a>"
+},
+{
+"i": "0854fccf",
+"f": "What does every Convective SIGMET imply?",
+"b": "Severe or greater turbulence, severe ice and low-level wind shear.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-6</a>"
+},
+{
+"i": "e9abdb6c",
+"f": "Surface wind that triggers a Convective SIGMET?",
+"b": "50 knots or more.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-6</a>"
+},
+{
+"i": "fc508155",
+"f": "Hail size that triggers a Convective SIGMET?",
+"b": "¾ inch or larger.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-6</a>"
+},
+{
+"i": "531e4e70",
+"f": "What is a Center Weather Advisory for?",
+"b": "Bad weather now or in the next 2 hours.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-6</a>"
+}
+]
+},
+{
+"t": "Outlooks",
+"cards": [
+{
+"i": "0595624f",
+"f": "Convective outlook risk levels, lowest to highest?",
+"b": "Marginal, slight, enhanced, moderate, high.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.17</a>"
+},
+{
+"i": "8321f093",
+"f": "How many days does the convective outlook cover?",
+"b": "Eight.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.17</a>"
+},
+{
+"i": "f41f1ca7",
+"f": "How high does the low-level significant weather chart go?",
+"b": "24,000 ft.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 27.9</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "In this forecast, what does the TEMPO group tell you?",
+"a": [
+"From 2000Z the prevailing conditions become 5 SM in light rain showers with a broken layer at 4,000 feet.",
+"There is a 30 percent chance of light rain showers between 2000Z and 2400Z.",
+"Between 2000Z and 2400Z on the 12th, expect temporary periods of 5 SM in light rain showers with a broken layer at 4,000 feet, each lasting an hour or less."
+],
+"c": 2,
+"why": "TEMPO describes temporary fluctuations that are more likely than not, last one hour or less each time, and together cover less than half of the period shown. The prevailing forecast (20010KT P6SM SCT100) applies the rest of the time. A lasting change is coded with an FM group, and a 30 percent chance is coded PROB30.",
+"src": [
+{
+"t": "Aviation Weather Handbook 27.4.2.10, pp. 27-16 to 27-18",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+],
+"pre": "TAF KPRC 121730Z 1218/1318 20010KT P6SM SCT100 TEMPO 1220/1224 5SM -SHRA BKN040 FM130200 VRB03KT P6SM SKC"
+},
+{
+"q": "A Winds and Temperatures Aloft forecast (FB) shows 780855 for 30,000 feet. What does it mean?",
+"a": [
+"Wind from 280° true at 108 knots, temperature −55°C.",
+"Wind from 078° true at 8 knots, temperature +55°C.",
+"Wind from 280° magnetic at 8 knots, temperature −55°C."
+],
+"c": 0,
+"why": "When the forecast wind is 100 to 199 knots, the code adds 50 to the two direction digits and drops the hundred from the speed. Subtract 50 from 78 to get 28, which is 280°, and add 100 to 08 to get 108 knots. FB wind directions are true. Above 24,000 feet the minus sign is left off because temperatures there are always below zero, so 55 means −55°C. The National Weather Service stopped issuing these coded tables for the U.S. on November 3, 2026, but the FAA test may still use the code. For a real flight, use the graphical forecast.",
+"src": [
+{
+"t": "Aviation Weather Handbook 27.2.1.1, p. 27-4",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "A Convective SIGMET covers part of your route. Whatever else its text says, which hazards does it imply?",
+"a": [
+"Moderate turbulence and moderate icing.",
+"Severe or greater turbulence, severe icing and low-level wind shear.",
+"IFR ceilings and mountain obscuration."
+],
+"c": 1,
+"why": "Any Convective SIGMET implies severe or greater turbulence, severe icing and low-level wind shear, because those come with the thunderstorms it describes. Convective SIGMETs are issued hourly at 55 minutes past the hour. Moderate turbulence, moderate icing, IFR conditions and mountain obscuration are AIRMET hazards.",
+"src": [
+{
+"t": "AIM 7-1-6",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html"
+},
+{
+"t": "Aviation Weather Handbook 26.2.4.2, pp. 26-7 to 26-8",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "Which forecast hazard appears in an AIRMET (G-AIRMET) and not in a SIGMET?",
+"a": [
+"Severe icing.",
+"Volcanic ash.",
+"Moderate icing."
+],
+"c": 2,
+"why": "AIRMETs cover IFR conditions, mountain obscuration, moderate icing, moderate turbulence, low-level wind shear and sustained surface winds over 30 knots. Over the contiguous U.S. they are graphical, shown as snapshots no more than 3 hours apart for up to 12 hours ahead. Severe icing, severe or greater turbulence, widespread dust storms or sandstorms and volcanic ash call for a SIGMET.",
+"src": [
+{
+"t": "Aviation Weather Handbook 26.2.4.1 and 26.3.1.1, pp. 26-5 and 26-15 to 26-16",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+},
+{
+"t": "AIM 7-1-6",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html"
+}
+]
+},
+{
+"q": "You will arrive at 1300Z on the 13th. What do you plan for?",
+"a": [
+"A 30% chance of 1 mile in mist with an 800 ft overcast",
+"Better than 6 miles all morning",
+"Thunderstorms"
+],
+"c": 0,
+"why": "PROB30 1310/1314 covers 1000Z to 1400Z on the 13th. Plan as if it will happen.",
+"src": [
+{
+"t": "Aviation Weather Handbook 27.4",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+],
+"pre": "TAF KPRC 121730Z 1218/1318 20010KT P6SM SCT100 FM130200 VRB03KT P6SM SCT120 FM130900 VRB03KT P6SM SCT015 PROB30 1310/1314 1SM BR OVC008 FM131600 21008KT P6SM SCT090"
+},
+{
+"q": "Which forecast product covers cloud, wind, ice and turbulence maps for the lower 48 states?",
+"a": [
+"The Graphical Forecasts for Aviation",
+"The text Area Forecast",
+"The weather depiction chart"
+],
+"c": 0,
+"why": "The GFA replaced the text Area Forecast there. The weather depiction chart is gone too.",
+"src": [
+{
+"t": "AIM 7-1-4",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html"
+}
+]
+},
+{
+"q": "Severe icing that isn't connected to thunderstorms is forecast. Which warning covers it?",
+"a": [
+"SIGMET",
+"AIRMET",
+"Convective SIGMET"
+],
+"c": 0,
+"why": "Moderate ice goes in an AIRMET, severe ice in a SIGMET, and thunderstorm ice is implied by a Convective SIGMET.",
+"src": [
+{
+"t": "AIM 7-1-6",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html"
+}
+]
+},
+{
+"q": "How large an area does a TAF describe?",
+"a": [
+"5 statute miles around the airport",
+"50 miles around the airport",
+"The whole state"
+],
+"c": 0,
+"why": "Past 5 miles, use the graphical forecast.",
+"src": [
+{
+"t": "Aviation Weather Handbook 27.4",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "Which order runs from lowest to highest storm risk?",
+"a": [
+"Marginal, slight, enhanced, moderate, high",
+"Slight, marginal, moderate, enhanced, high",
+"Moderate, slight, marginal, high, enhanced"
+],
+"c": 0,
+"why": "These are the severe risk categories in the convective outlook.",
+"src": [
+{
+"t": "Aviation Weather Handbook 27.17",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+}
+]
+}

@@ -1,0 +1,443 @@
+{
+"decks": [
+{
+"t": "Air pressure instruments",
+"cards": [
+{
+"i": "a11b7021",
+"f": "Which instrument uses both pitot and static air?",
+"b": "The airspeed indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-2</a>"
+},
+{
+"i": "e908f743",
+"f": "Which instruments use only static air?",
+"b": "The altimeter and the vertical speed indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-2</a>"
+},
+{
+"i": "11ec6800",
+"f": "Pitot opening blocked, drain hole open. What does airspeed show?",
+"b": "It drops to zero.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-2</a>"
+},
+{
+"i": "59eac079",
+"f": "Pitot opening and drain hole both blocked. What does airspeed do?",
+"b": "It acts like an altimeter: up in a climb, down in a descent.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-2</a>"
+},
+{
+"i": "b86712b2",
+"f": "Static port blocked. What does the altimeter do?",
+"b": "It freezes where the blockage happened.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-3</a>"
+},
+{
+"i": "ff84d104",
+"f": "Static port blocked. What does the vertical speed show?",
+"b": "Zero, all the time.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-3</a>"
+},
+{
+"i": "0b294a25",
+"f": "Static port blocked and you climb. What does airspeed show?",
+"b": "Less than your real speed.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-3</a>"
+},
+{
+"i": "ee334c52",
+"f": "Static port blocked and you descend. What does airspeed show?",
+"b": "More than your real speed.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-3</a>"
+},
+{
+"i": "eef00e5f",
+"f": "Alternate static source in use. What does the altimeter show?",
+"b": "Slightly higher than you are.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-3</a>"
+},
+{
+"i": "34f5f340",
+"f": "What does the vertical speed indicator show first: trend or rate?",
+"b": "Trend, at once. The rate takes a few seconds.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-8</a>"
+},
+{
+"i": "aa05ad41",
+"f": "How far off may an altimeter be before flight?",
+"b": "75 ft from the known elevation.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_2.html\">AIM 7-2-3</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-4</a>"
+},
+{
+"i": "99db37d0",
+"f": "Pressure drops 1 inch and you don't reset. How far off are you?",
+"b": "About 1,000 ft lower than indicated.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_2.html\">AIM 7-2-3</a>"
+},
+{
+"i": "4dc7cd16",
+"f": "How close should your altimeter setting station be?",
+"b": "Within 100 NM, along your route.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_2.html\">AIM 7-2-3</a>"
+},
+{
+"i": "379e4b1b",
+"f": "Four things that affect altimeter accuracy?",
+"b": "Instrument error, position error, nonstandard pressure and nonstandard temperature.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_2.html\">AIM 7-2-1</a>"
+},
+{
+"i": "515dcce1",
+"f": "You fly into colder air at the same indicated altitude. Are you higher or lower than indicated?",
+"b": "Lower.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-5</a>"
+}
+]
+},
+{
+"t": "Kinds of altitude and airspeed",
+"cards": [
+{
+"i": "47303558",
+"f": "Pressure altitude?",
+"b": "What the altimeter reads with 29.92 set.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-4</a>"
+},
+{
+"i": "fbdf686a",
+"f": "Density altitude?",
+"b": "Pressure altitude corrected for nonstandard temperature.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 8.4</a>"
+},
+{
+"i": "d94347fd",
+"f": "True altitude?",
+"b": "Your height above sea level.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 5-5 to 5-6</a>"
+},
+{
+"i": "92fa9b4c",
+"f": "Absolute altitude?",
+"b": "Your height above the ground.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-29</a>"
+},
+{
+"i": "f632f730",
+"f": "Calibrated airspeed?",
+"b": "Indicated airspeed corrected for instrument and position errors.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-9</a>"
+},
+{
+"i": "a9fff95d",
+"f": "True airspeed?",
+"b": "Your real speed through the air: calibrated airspeed corrected for pressure and temperature.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-9</a>"
+}
+]
+},
+{
+"t": "Compass",
+"cards": [
+{
+"i": "c6ce1bc8",
+"f": "What is variation?",
+"b": "The angle between true north and magnetic north where you are.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-12</a>"
+},
+{
+"i": "2bfb5e47",
+"f": "What is deviation?",
+"b": "Compass error caused by the aircraft's own magnetic fields.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-12</a>"
+},
+{
+"i": "b1039110",
+"f": "What does UNOS mean?",
+"b": "Undershoot north, overshoot south.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-13</a>"
+},
+{
+"i": "a8b0aa8f",
+"f": "What does ANDS mean?",
+"b": "Accelerate north, decelerate south.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 5-13 to 5-14</a>"
+},
+{
+"i": "62c91389",
+"f": "On which headings does ANDS apply?",
+"b": "East and west.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-13</a>"
+},
+{
+"i": "7b836736",
+"f": "When is the compass accurate?",
+"b": "In straight, level flight at a steady speed.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 5-12 to 5-14</a>"
+}
+]
+},
+{
+"t": "Gyros",
+"cards": [
+{
+"i": "a40a7a93",
+"f": "What is rigidity in space?",
+"b": "A spinning gyro keeps pointing the same way.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-16</a>"
+},
+{
+"i": "878fe581",
+"f": "What is precession?",
+"b": "A push on a gyro shows up 90° later in the direction of spin.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-20</a>"
+},
+{
+"i": "54c43b0b",
+"f": "Which instruments use rigidity?",
+"b": "The attitude indicator and heading indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-16</a>"
+},
+{
+"i": "b16cf7ff",
+"f": "Which instruments use precession?",
+"b": "The turn coordinator and turn-and-slip indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-16</a>"
+},
+{
+"i": "427038df",
+"f": "How often do you check the heading indicator against the compass?",
+"b": "Every 15 minutes.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-20</a>"
+},
+{
+"i": "f14f19cd",
+"f": "How far does a free gyro seem to drift from the Earth's rotation?",
+"b": "Up to 15° an hour.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-20</a>"
+},
+{
+"i": "ffa581ff",
+"f": "What two motions does a turn coordinator sense?",
+"b": "Roll and yaw. Not pitch.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-21</a>"
+},
+{
+"i": "29631692",
+"f": "What is a standard rate turn?",
+"b": "3° per second, or 360° in 2 minutes.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-21</a>"
+},
+{
+"i": "74714008",
+"f": "The ball falls to the inside of the turn. What is it?",
+"b": "A slip.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-21</a>"
+},
+{
+"i": "29b947cd",
+"f": "The ball rolls to the outside of the turn. What is it?",
+"b": "A skid.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-21</a>"
+},
+{
+"i": "a5508932",
+"f": "What does a flux valve do?",
+"b": "Senses magnetic north and keeps the HSI card aligned.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 5-15 to 5-16</a>"
+},
+{
+"i": "d775eb63",
+"f": "How close must your transponder's altitude be to your altimeter?",
+"b": "Within 125 ft.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-7</a>"
+}
+]
+},
+{
+"t": "Required equipment",
+"cards": [
+{
+"i": "362a384f",
+"f": "What does GRABCARD stand for?",
+"b": "Generator, radios, altimeter, ball, clock, attitude indicator, rate of turn, directional gyro.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.205\">14 CFR 91.205</a>"
+},
+{
+"i": "4e4a04c8",
+"f": "Which rule lists required instruments?",
+"b": "14 CFR 91.205.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.205\">14 CFR 91.205</a>"
+},
+{
+"i": "16b0d70c",
+"f": "What must the IFR clock show?",
+"b": "Hours, minutes and seconds.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.205\">14 CFR 91.205</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "Which helicopter flight control system returns the helicopter to a selected attitude after a disturbance?",
+"a": [
+"Stability augmentation system (SAS).",
+"Attitude retention system (ATT).",
+"Flight director (FD)."
+],
+"c": 1,
+"why": "An attitude retention system returns the helicopter to the selected attitude after it is disturbed. A stability augmentation system only supplies short-term rate damping, which makes the helicopter steadier while you fly it hands-on. A flight director moves nothing: it shows visual cues for the pilot to follow.",
+"src": [
+{
+"t": "AIM 10-1-1",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html"
+}
+]
+},
+{
+"q": "Ice blocks both the pitot tube opening and its drain hole while the static port stays clear. How does the airspeed indicator behave?",
+"a": [
+"It drops slowly to zero.",
+"It stays fixed whatever you do.",
+"It acts like an altimeter, reading higher in a climb and lower in a descent."
+],
+"c": 2,
+"why": "With the ram opening and the drain both blocked, the pressure in the pitot line is trapped. Static pressure still changes with altitude, so the indicated airspeed rises as you climb and falls as you descend, like an altimeter. If only the ram opening is blocked and the drain stays open, the trapped pressure bleeds away and the airspeed slowly drops to zero.",
+"src": [
+{
+"t": "Instrument Flying Handbook p. 5-2",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "The static ports ice over in level cruise and there is no alternate static source. Which indications should you expect?",
+"a": [
+"The altimeter freezes at the altitude where the ports blocked, the vertical speed indicator stays at zero, and the airspeed indicator keeps working but reads wrong.",
+"The altimeter and vertical speed indicator read normally and the airspeed indicator drops to zero.",
+"All three instruments drop to zero."
+],
+"c": 0,
+"why": "All three pitot-static instruments use static pressure. Trapped static pressure freezes the altimeter and holds the vertical speed indicator at zero. The airspeed indicator still receives ram pressure, but it reads lower than actual if you climb above the altitude where the ports blocked and higher than actual if you descend below it.",
+"src": [
+{
+"t": "Instrument Flying Handbook p. 5-3",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "In the Northern Hemisphere you increase airspeed while holding an easterly heading. What does the magnetic compass show?",
+"a": [
+"A turn toward the north.",
+"A turn toward the south.",
+"No change, because acceleration error occurs only on north and south headings."
+],
+"c": 0,
+"why": "Acceleration error appears on easterly and westerly headings. Speeding up makes the compass show a turn toward north, and slowing down makes it show a turn toward south. The memory aid is ANDS: Accelerate North, Decelerate South.",
+"src": [
+{
+"t": "Instrument Flying Handbook pp. 5-13 to 5-14",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "You climb with the static port blocked and the pitot tube clear. What does the airspeed indicator show?",
+"a": [
+"Less than your real airspeed",
+"More than your real airspeed",
+"Zero"
+],
+"c": 0,
+"why": "The trapped static pressure is higher than the air around you, which makes airspeed read low above the blockage altitude.",
+"src": [
+{
+"t": "IFH p. 5-3",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "You fly from an area where the setting is 30.12 to one where it is 29.72 and never reset the altimeter. It reads 6,000 ft. What is your approximate altitude?",
+"a": [
+"5,600 ft",
+"6,400 ft",
+"6,000 ft"
+],
+"c": 0,
+"why": "The setting is 0.40 inch too high, which is 400 ft. From high to low, you are lower than indicated.",
+"src": [
+{
+"t": "AIM 7-2-3",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_2.html"
+}
+]
+},
+{
+"q": "You are turning right from east to a heading of south using only the magnetic compass. What should you do?",
+"a": [
+"Turn past south before rolling out",
+"Roll out before the compass reaches south",
+"Roll out exactly on south"
+],
+"c": 0,
+"why": "Turning to south, the compass lags. Overshoot south.",
+"src": [
+{
+"t": "IFH p. 5-13",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "Which instrument tells you nothing about pitch?",
+"a": [
+"Turn coordinator",
+"Vertical speed indicator",
+"Airspeed indicator"
+],
+"c": 0,
+"why": "The turn coordinator senses roll and yaw only.",
+"src": [
+{
+"t": "IFH p. 5-21",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "Which of these is needed for IFR but not for day VFR?",
+"a": [
+"A clock that shows seconds",
+"An altimeter",
+"A magnetic direction indicator"
+],
+"c": 0,
+"why": "The IFR list adds a clock with hours, minutes and seconds, along with gyros, radios, a ball and an alternator.",
+"src": [
+{
+"t": "14 CFR 91.205",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.205"
+}
+]
+},
+{
+"q": "How do a turn-and-slip indicator and a turn coordinator differ?",
+"a": [
+"The turn coordinator also senses roll",
+"Only the turn-and-slip has a ball",
+"Only the turn coordinator uses a gyro"
+],
+"c": 0,
+"why": "Its gyro is tilted about 30°, so it feels roll as you start the turn, then rate of turn.",
+"src": [
+{
+"t": "IFH p. 5-21",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+}
+]
+}

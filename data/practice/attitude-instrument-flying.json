@@ -1,0 +1,363 @@
+{
+"decks": [
+{
+"t": "Skills and scan",
+"cards": [
+{
+"i": "56022ae7",
+"f": "Three fundamental skills of instrument flying?",
+"b": "Cross-check, interpretation and aircraft control.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-2</a>"
+},
+{
+"i": "d1b28643",
+"f": "What is fixation?",
+"b": "Staring at one instrument and ignoring the rest.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-2</a>"
+},
+{
+"i": "70aaff85",
+"f": "What is omission?",
+"b": "Leaving an instrument out of your scan.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-3</a>"
+},
+{
+"i": "72f14889",
+"f": "What is emphasis?",
+"b": "Relying too much on one instrument instead of a combination.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-2</a>"
+},
+{
+"i": "d019a40f",
+"f": "What does the attitude indicator show directly?",
+"b": "Pitch and bank.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 8-3 to 8-5</a>"
+},
+{
+"i": "74cac58b",
+"f": "Two control instruments in the control and performance method?",
+"b": "Attitude indicator and power gauge.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Chapter 6</a>"
+},
+{
+"i": "e8908fda",
+"f": "Four steps of the control and performance method?",
+"b": "Establish, trim, cross-check, adjust.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Chapter 6</a>"
+},
+{
+"i": "5d7e88e7",
+"f": "What does a primary instrument give you?",
+"b": "The most useful information at that moment.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-3</a>"
+},
+{
+"i": "5dff3e87",
+"f": "Four pitch instruments?",
+"b": "Attitude indicator, altimeter, airspeed indicator, vertical speed indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-3</a>"
+},
+{
+"i": "37ab4f69",
+"f": "Three bank instruments?",
+"b": "Attitude indicator, heading indicator, turn indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-3</a>"
+},
+{
+"i": "6939ab67",
+"f": "Two power instruments in an R44?",
+"b": "Manifold pressure gauge and airspeed indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 8-7 to 8-8</a>"
+}
+]
+},
+{
+"t": "Primary instruments",
+"cards": [
+{
+"i": "b3aeafa6",
+"f": "Straight and level: primary for pitch?",
+"b": "Altimeter.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-5</a>"
+},
+{
+"i": "633d5cbe",
+"f": "Straight and level: primary for bank?",
+"b": "Heading indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-6</a>"
+},
+{
+"i": "e1a333bf",
+"f": "Straight and level at steady speed: primary for power?",
+"b": "Airspeed indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-8</a>"
+},
+{
+"i": "07a448aa",
+"f": "While changing airspeed in level flight: primary for power?",
+"b": "Manifold pressure, until you near the new speed.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-8</a>"
+},
+{
+"i": "ee109aa0",
+"f": "Turn entry: primary for bank?",
+"b": "Attitude indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-13</a>"
+},
+{
+"i": "6fa68c46",
+"f": "Established standard rate turn: primary for bank?",
+"b": "Turn indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-13</a>"
+},
+{
+"i": "7eef91c9",
+"f": "Level turn: primary for pitch?",
+"b": "Altimeter.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-13</a>"
+},
+{
+"i": "49b5550b",
+"f": "Steady constant airspeed climb: primary for pitch and power?",
+"b": "Airspeed for pitch, manifold pressure for power.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-10</a>"
+},
+{
+"i": "0c2cb490",
+"f": "Steady constant rate climb: primary for pitch and power?",
+"b": "Vertical speed for pitch, airspeed for power.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-12</a>"
+},
+{
+"i": "13e891e5",
+"f": "Level-off: what becomes primary for pitch?",
+"b": "Altimeter.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-12</a>"
+},
+{
+"i": "454b49cb",
+"f": "Straight-ahead autorotation: primary for pitch and bank?",
+"b": "Airspeed for pitch, heading indicator for bank.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-17</a>"
+}
+]
+},
+{
+"t": "Numbers",
+"cards": [
+{
+"i": "23941545",
+"f": "Bank for a standard rate turn?",
+"b": "15% of airspeed. 60 knots is 9°.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-13</a>"
+},
+{
+"i": "abe396f3",
+"f": "How early do you roll out of a standard rate turn?",
+"b": "Half your bank angle.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-13</a>"
+},
+{
+"i": "544a093b",
+"f": "How early do you level off?",
+"b": "10% of your vertical speed. 500 ft per minute is 50 ft.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-12</a>"
+},
+{
+"i": "090b7de8",
+"f": "Turning only 8°. What is the most bank to use?",
+"b": "8°.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-6</a>"
+},
+{
+"i": "38844985",
+"f": "Largest pitch correction from level flight?",
+"b": "About one and a half bar widths.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-4</a>"
+},
+{
+"i": "fe593766",
+"f": "When do you change power to fix altitude?",
+"b": "When you're off by more than 100 ft, or 10 knots.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-3</a>"
+},
+{
+"i": "b78ec9bb",
+"f": "Low altitude and high airspeed. What do you change?",
+"b": "Pitch alone may fix both.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-8</a>"
+},
+{
+"i": "29dd9ba1",
+"f": "Low altitude and low airspeed. What do you change?",
+"b": "Pitch and power.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-8</a>"
+},
+{
+"i": "a8dda573",
+"f": "You raise the collective. What does the nose do?",
+"b": "Pitches up and yaws right.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-8</a>"
+},
+{
+"i": "9466eb4b",
+"f": "Pitch attitude at the start of an instrument takeoff?",
+"b": "One to two bar widths low.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-17</a>"
+},
+{
+"i": "4d84458a",
+"f": "What do you hold heading with during the first part of an instrument takeoff?",
+"b": "Pedals.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-17</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "In a helicopter in straight-and-level flight at a constant airspeed, which instruments are primary for pitch, bank and power?",
+"a": [
+"Attitude indicator for pitch and bank; manifold pressure gauge for power.",
+"Altimeter for pitch, heading indicator for bank, airspeed indicator for power.",
+"Vertical speed indicator for pitch, turn indicator for bank, airspeed indicator for power."
+],
+"c": 1,
+"why": "The primary instrument is the one that shows most directly whether you are holding the value you want. In level flight you want a constant altitude (altimeter), a constant heading (heading indicator) and a constant airspeed (airspeed indicator). The attitude indicator is primary only while you are changing pitch or bank, and the manifold pressure gauge is primary for power only for a moment during a large airspeed change.",
+"src": [
+{
+"t": "Instrument Flying Handbook pp. 8-3 and 8-8",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "Once a helicopter is established in a level standard-rate turn, which instrument is primary for bank?",
+"a": [
+"Attitude indicator.",
+"Heading indicator.",
+"Turn indicator."
+],
+"c": 2,
+"why": "You roll into the turn on the attitude indicator. When the turn indicator shows a standard rate, it becomes primary for bank and the attitude indicator becomes a supporting instrument. In a level turn the altimeter stays primary for pitch and the airspeed indicator stays primary for power.",
+"src": [
+{
+"t": "Instrument Flying Handbook p. 8-13",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "While leveling off from a climb you watch the attitude indicator, altimeter and vertical speed indicator but leave the heading indicator out of your scan, and your heading drifts 20°. Which cross-check error is this?",
+"a": [
+"Fixation.",
+"Emphasis.",
+"Omission."
+],
+"c": 2,
+"why": "Omission is leaving an instrument out of the cross-check, often because you did not anticipate what would change after an attitude change. Fixation is staring at one instrument to the exclusion of the rest. Emphasis is including the others but giving one instrument too much weight.",
+"src": [
+{
+"t": "Instrument Flying Handbook pp. 8-2 to 8-3",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "You are in a steady climb at a constant 60 knots with climb power set. Which instrument is primary for pitch?",
+"a": [
+"Airspeed indicator",
+"Vertical speed indicator",
+"Attitude indicator"
+],
+"c": 0,
+"why": "In a constant airspeed climb the airspeed should not move, so you hold it with pitch.",
+"src": [
+{
+"t": "IFH p. 8-10",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "You are climbing at 600 ft per minute to 8,000 ft. When should you start to level off?",
+"a": [
+"7,940 ft",
+"7,700 ft",
+"8,000 ft"
+],
+"c": 0,
+"why": "Lead by 10% of the vertical speed: 60 ft.",
+"src": [
+{
+"t": "IFH p. 8-12",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "What bank gives a standard rate turn at 70 knots?",
+"a": [
+"About 10°",
+"About 7°",
+"About 20°"
+],
+"c": 0,
+"why": "15% of 70 is 10.5°. Or 70 ÷ 10 = 7, plus half of 7.",
+"src": [
+{
+"t": "IFH p. 8-13",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "In level flight you are 150 ft low and 15 knots slow. What do you do?",
+"a": [
+"Add power and raise the pitch attitude",
+"Raise the pitch attitude only",
+"Lower the nose to regain speed"
+],
+"c": 0,
+"why": "When both altitude and airspeed are low, you need power as well as pitch.",
+"src": [
+{
+"t": "IFH p. 8-8",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "You are slowing from 90 to 70 knots in level flight. Just after you lower the collective, what is primary for power?",
+"a": [
+"Manifold pressure gauge",
+"Airspeed indicator",
+"Altimeter"
+],
+"c": 0,
+"why": "During the change, manifold pressure leads. As you near 70 knots, the airspeed indicator takes over.",
+"src": [
+{
+"t": "IFH p. 8-8",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "A pilot stares at the turn needle and loses 200 ft. Which error is this?",
+"a": [
+"Fixation",
+"Omission of power",
+"Precession"
+],
+"c": 0,
+"why": "Fixation means looking at one instrument and leaving out the rest.",
+"src": [
+{
+"t": "IFH p. 8-2",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+}
+]
+}

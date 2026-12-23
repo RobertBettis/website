@@ -1,0 +1,466 @@
+{
+"decks": [
+{
+"t": "Signs and markings",
+"cards": [
+{
+"i": "b43aef01",
+"f": "White letters on red?",
+"b": "A mandatory sign, such as a runway hold. Don't enter without clearance.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html\">AIM 2-3-8</a>"
+},
+{
+"i": "4ad1ef4c",
+"f": "Yellow letters on black?",
+"b": "A location sign. You are here.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html\">AIM 2-3-9</a>"
+},
+{
+"i": "bc98aa63",
+"f": "Black letters on yellow?",
+"b": "A direction or destination sign. That way.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html\">AIM 2-3-10</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html\">AIM 2-3-11</a>"
+},
+{
+"i": "0ce1ef9c",
+"f": "White number on black beside the runway?",
+"b": "Runway remaining, in thousands of feet.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html\">AIM 2-3-13</a>"
+},
+{
+"i": "b4eba5c8",
+"f": "What color are runway markings? Taxiway markings?",
+"b": "Runway: white. Taxiway: yellow.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html\">AIM 2-3-2</a>"
+},
+{
+"i": "94899d54",
+"f": "What does a runway holding position marking look like?",
+"b": "Four yellow lines: two solid, two dashed. Stop on the solid side.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html\">AIM 2-3-5</a>"
+},
+{
+"i": "6e823d85",
+"f": "Where is the aiming point?",
+"b": "About 1,000 ft past the threshold: two wide white bars.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html\">AIM 2-3-3</a>"
+},
+{
+"i": "19603b47",
+"f": "Which markings does a precision runway add?",
+"b": "Touchdown zone markings and side stripes.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html\">AIM 2-3-3</a>"
+},
+{
+"i": "98b70f3b",
+"f": "How far apart are touchdown zone markings?",
+"b": "500 ft.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html\">AIM 2-3-3</a>"
+},
+{
+"i": "cfd98d48",
+"f": "What may you do on pavement before a displaced threshold?",
+"b": "Take off, or roll out when landing from the other direction. Don't touch down on it.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html\">AIM 2-3-3</a>"
+},
+{
+"i": "8ed78786",
+"f": "What do yellow chevrons mean?",
+"b": "Don't land, take off or taxi there.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html\">AIM 2-3-3</a>"
+},
+{
+"i": "b849025c",
+"f": "How is a runway number chosen?",
+"b": "It is the magnetic direction of the centerline, rounded to the nearest 10° with the last zero dropped.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html\">AIM 2-3-3</a>"
+},
+{
+"i": "42530c7e",
+"f": "How is a hospital heliport marked?",
+"b": "A red H on a white cross.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html\">AIM 2-3-2</a>"
+}
+]
+},
+{
+"t": "Lights",
+"cards": [
+{
+"i": "04e7c679",
+"f": "Runway edge light color, and when does it change?",
+"b": "White. On instrument runways, yellow for the last 2,000 ft or half the runway, whichever is less.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html\">AIM 2-1-4</a>"
+},
+{
+"i": "6cbcc727",
+"f": "Centerline lights with 3,000 to 1,000 ft remaining?",
+"b": "Alternating red and white.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html\">AIM 2-1-5</a>"
+},
+{
+"i": "7cc71d2c",
+"f": "Centerline lights in the last 1,000 ft?",
+"b": "All red.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html\">AIM 2-1-5</a>"
+},
+{
+"i": "57bed07e",
+"f": "Runway end lights?",
+"b": "Green when you are approaching to land. Red when you are on the runway.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html\">AIM 2-1-4</a>"
+},
+{
+"i": "5562faea",
+"f": "Taxiway edge and centerline lights?",
+"b": "Blue edges, green centerline.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html\">AIM 2-1-10</a>"
+},
+{
+"i": "0c5a98d8",
+"f": "A lit red stop bar?",
+"b": "Never cross it.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html\">AIM 2-1-10</a>"
+},
+{
+"i": "e22b0cfd",
+"f": "Flashing yellow lights at a hold line?",
+"b": "Runway guard lights. A runway is ahead.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html\">AIM 2-1-10</a>"
+},
+{
+"i": "5632b818",
+"f": "What does REIL stand for?",
+"b": "Runway end identifier lights: a pair of flashing lights at the threshold.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html\">AIM 2-1-3</a>"
+},
+{
+"i": "5a2e8964",
+"f": "Pilot-controlled lighting: how many clicks?",
+"b": "7 for high, 5 for medium, 3 for low, within 5 seconds. They stay on 15 minutes.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html\">AIM 2-1-8</a>"
+},
+{
+"i": "8d9bf409",
+"f": "PAPI shows two white and two red?",
+"b": "You are on the glidepath. More white is too high. More red is too low.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html\">AIM 2-1-2</a>"
+},
+{
+"i": "e7c3033c",
+"f": "Heliport beacon colors?",
+"b": "Green, yellow and white.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html\">AIM 2-1-9</a>"
+},
+{
+"i": "a2bb9b8c",
+"f": "Civil land airport beacon colors?",
+"b": "White and green.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html\">AIM 2-1-9</a>"
+},
+{
+"i": "edbc5dd1",
+"f": "How far out do approach lights reach?",
+"b": "2,400 to 3,000 ft for precision runways, 1,400 to 1,500 ft for non-precision ones.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html\">AIM 2-1-1</a>"
+}
+]
+},
+{
+"t": "Currency and the rating",
+"cards": [
+{
+"i": "354ed9ab",
+"f": "What must you log in 6 calendar months to stay instrument current?",
+"b": "Six approaches, holding, and intercepting and tracking courses.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/61.57\">14 CFR 61.57(c)</a>"
+},
+{
+"i": "2bf32b03",
+"f": "Your currency runs out. How long can you regain it with a safety pilot?",
+"b": "Six more calendar months. After that you need an instrument proficiency check.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/61.57\">14 CFR 61.57(d)</a>"
+},
+{
+"i": "e48c3805",
+"f": "What must a safety pilot hold to fly with you in a helicopter?",
+"b": "At least a private certificate with rotorcraft-helicopter ratings.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.109\">14 CFR 91.109</a>"
+},
+{
+"i": "2fadebc1",
+"f": "Instrument time for the instrument-helicopter rating?",
+"b": "40 hours, actual or simulated, with at least 15 from an instructor who holds the instrument-helicopter rating.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/61.65\">14 CFR 61.65</a>"
+},
+{
+"i": "0b0d3916",
+"f": "Cross-country PIC time for the rating?",
+"b": "50 hours, with at least 10 in helicopters.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/61.65\">14 CFR 61.65</a>"
+},
+{
+"i": "b0fe187a",
+"f": "The long IFR cross-country for the helicopter rating?",
+"b": "100 NM, an approach at each airport, and three different kinds of approach.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/61.65\">14 CFR 61.65</a>"
+},
+{
+"i": "40c21120",
+"f": "How recent must your last 3 hours of checkride training be?",
+"b": "Within 2 calendar months before the practical test.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/61.65\">14 CFR 61.65</a>"
+},
+{
+"i": "632ec02f",
+"f": "Two ways to qualify as PIC in an R44?",
+"b": "200 helicopter hours with 50 in the R44 (up to 25 may be R22), or 10 hours of Robinson training with 5 in the R44 and an endorsement.",
+"s": "<a href=\"https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073\">SFAR 73</a>"
+},
+{
+"i": "db322cdc",
+"f": "SFAR 73 ground training topics?",
+"b": "Energy management, mast bumping, low rotor RPM and rotor stall, low G, and rotor RPM decay.",
+"s": "<a href=\"https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073\">SFAR 73</a>"
+}
+]
+},
+{
+"t": "Weather and equipment",
+"cards": [
+{
+"i": "690962a2",
+"f": "VFR minimums in Class E below 10,000 ft MSL?",
+"b": "3 SM; 500 ft below, 1,000 ft above, 2,000 ft to the side.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.155\">14 CFR 91.155</a>"
+},
+{
+"i": "bff72d19",
+"f": "Class G within 1,200 ft of the ground, helicopter, day?",
+"b": "½ SM and clear of clouds.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.155\">14 CFR 91.155</a>"
+},
+{
+"i": "d5a99c8e",
+"f": "Class G within 1,200 ft of the ground, helicopter, night?",
+"b": "1 SM and clear of clouds.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.155\">14 CFR 91.155</a>"
+},
+{
+"i": "11349d38",
+"f": "Special VFR in a helicopter: what do you still need?",
+"b": "An ATC clearance, and to stay clear of clouds.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.157\">14 CFR 91.157</a>"
+},
+{
+"i": "953658e9",
+"f": "Which special VFR limits don't apply to helicopters?",
+"b": "The 1 SM visibility rule and the daytime-only limit.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.157\">14 CFR 91.157</a>"
+},
+{
+"i": "6fc8d0b3",
+"f": "How often must a VOR receiver be checked for IFR?",
+"b": "Every 30 days.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.171\">14 CFR 91.171</a>"
+},
+{
+"i": "0edeb33a",
+"f": "How often is the altimeter and static system tested for IFR?",
+"b": "Every 24 calendar months.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.411\">14 CFR 91.411</a>"
+},
+{
+"i": "88a2c481",
+"f": "How often is the transponder tested?",
+"b": "Every 24 calendar months.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.413\">14 CFR 91.413</a>"
+},
+{
+"i": "45220514",
+"f": "Is the R44 approved for flight in cloud?",
+"b": "No. Its flight manual approves VFR day and night only.",
+"s": "<a href=\"https://shop.robinsonheli.com/wp-content/uploads/2024/04/r44_poh_jan2024.pdf\">R44 POH Section 2</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "To act as pilot in command under IFR, what must you have performed and logged within the 6 calendar months before the month of the flight?",
+"a": [
+"Six instrument approaches, holding procedures and tasks, and intercepting and tracking courses using navigation systems.",
+"Six hours of instrument time, including at least three instrument approaches.",
+"Three instrument approaches, three holding patterns and one IFR cross-country flight."
+],
+"c": 0,
+"why": "The rule lists three things and no hour requirement: six instrument approaches, holding procedures and tasks, and intercepting and tracking courses through the use of navigational electronic systems. They must be flown in actual instrument conditions or under simulated conditions with a view-limiting device, in the kind of aircraft you want to stay current in. For helicopter privileges that means a helicopter, or an approved simulator or training device that represents one.",
+"src": [
+{
+"t": "14 CFR 61.57(c)(1)",
+"u": "https://www.law.cornell.edu/cfr/text/14/61.57"
+}
+]
+},
+{
+"q": "Your instrument currency ran out on June 30. You do no instrument flying after that. On the following January 10, how can you become current again?",
+"a": [
+"Fly six approaches, holding and course tracking under the hood with a safety pilot.",
+"Pass an instrument proficiency check.",
+"Log three hours of instrument training with an instructor."
+],
+"c": 1,
+"why": "For the first six calendar months after currency runs out (July through December here), you can get it back by flying the required approaches, holding and tracking in simulated conditions with a safety pilot or instructor. You just cannot act as pilot in command under IFR until you have. Once you have gone more than six calendar months without meeting the requirements, the only way back is an instrument proficiency check.",
+"src": [
+{
+"t": "14 CFR 61.57(c) and (d)",
+"u": "https://www.law.cornell.edu/cfr/text/14/61.57"
+}
+]
+},
+{
+"q": "You are practicing instrument flight under a view-limiting device in a helicopter in VFR conditions. What must the pilot in the other seat hold, at a minimum, to act as your safety pilot?",
+"a": [
+"A commercial pilot certificate with an instrument-helicopter rating.",
+"A flight instructor certificate with an instrument rating.",
+"A private pilot certificate with rotorcraft category and helicopter class ratings."
+],
+"c": 2,
+"why": "A safety pilot must hold at least a private pilot certificate with category and class ratings appropriate to the aircraft being flown, which for a helicopter is rotorcraft-helicopter. No instrument rating or instructor certificate is required. The safety pilot also needs adequate vision forward and to each side, and the aircraft needs fully functioning dual controls.",
+"src": [
+{
+"t": "14 CFR 91.109(c)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.109"
+}
+]
+},
+{
+"q": "Which statement about special VFR at night is correct?",
+"a": [
+"Any pilot may fly special VFR at night with 1 statute mile visibility, clear of clouds.",
+"An airplane pilot needs an instrument rating and an IFR-equipped aircraft; a helicopter pilot does not.",
+"Airplane and helicopter pilots both need an instrument rating and an IFR-equipped aircraft."
+],
+"c": 1,
+"why": "The night restriction in 91.157(b)(4) begins with the words \"Except for helicopters.\" Between sunset and sunrise, other aircraft need a pilot who meets the instrument requirements of Part 61 and an aircraft equipped for IFR under 91.205(d). Helicopters are also excepted from the 1 statute mile flight visibility requirement. Every special VFR flight still needs an ATC clearance and must stay clear of clouds.",
+"src": [
+{
+"t": "14 CFR 91.157(b)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.157"
+}
+]
+},
+{
+"q": "In the IFR limitations of a Rotorcraft Flight Manual, what is VMINI?",
+"a": [
+"The instrument flight minimum speed.",
+"The minimum speed for flight in icing conditions.",
+"The maximum speed with the autopilot engaged."
+],
+"c": 0,
+"why": "VMINI is the instrument flight minimum speed. The AIM lists it with the other typical IFR limitations in a flight manual: VNEI (never-exceed speed, IFR), the minimum equipment for IFR flight, the maximum approach angle, and weight and center of gravity limits. These apply to helicopters certified for IFR. The R44 is approved for VFR day and night operations only.",
+"src": [
+{
+"t": "AIM 10-1-1",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_1.html"
+}
+]
+},
+{
+"q": "Before a helicopter is flown under IFR in controlled airspace, how recently must its altimeter and static pressure system have been tested and inspected?",
+"a": [
+"Within the preceding 30 days.",
+"Within the preceding 12 calendar months.",
+"Within the preceding 24 calendar months."
+],
+"c": 2,
+"why": "Each static pressure system, each altimeter and each automatic pressure altitude reporting system must have been tested and inspected within the preceding 24 calendar months. The rule covers airplanes and helicopters flown under IFR in controlled airspace. Thirty days is the interval for the VOR equipment check.",
+"src": [
+{
+"t": "14 CFR 91.411(a)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.411"
+}
+]
+},
+{
+"q": "You see a black sign with a yellow C. What does it mean?",
+"a": [
+"You are on taxiway C",
+"Taxiway C is ahead",
+"Hold short of taxiway C"
+],
+"c": 0,
+"why": "Yellow on black is a location sign: it says where you are. Direction signs are black on yellow with an arrow.",
+"src": [
+{
+"t": "AIM 2-3-9",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html"
+}
+]
+},
+{
+"q": "You are taxiing toward a runway. The hold line has its two solid lines on your side. What do you do?",
+"a": [
+"Stop unless you are cleared onto the runway",
+"Keep going until you are clear",
+"Stop only if the lights are on"
+],
+"c": 0,
+"why": "The solid lines are on the holding side. Coming from there at a towered airport, you need clearance to cross.",
+"src": [
+{
+"t": "AIM 2-3-5",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html"
+}
+]
+},
+{
+"q": "On rollout the centerline lights alternate red and white. How much runway is left?",
+"a": [
+"Between 3,000 and 1,000 ft",
+"Less than 1,000 ft",
+"More than 3,000 ft"
+],
+"c": 0,
+"why": "Centerline lights are white, then alternate red and white from 3,000 to 1,000 ft remaining, then turn all red.",
+"src": [
+{
+"t": "AIM 2-1-5",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html"
+}
+]
+},
+{
+"q": "A helicopter flies by day in Class G airspace at 800 ft above the ground. What VFR visibility is required?",
+"a": [
+"½ statute mile",
+"1 statute mile",
+"3 statute miles"
+],
+"c": 0,
+"why": "Within 1,200 ft of the surface in Class G, helicopters need ½ SM by day and 1 SM at night, clear of clouds.",
+"src": [
+{
+"t": "14 CFR 91.155",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.155"
+}
+]
+},
+{
+"q": "How many clicks turn on the brightest pilot-controlled lights?",
+"a": [
+"7 within 5 seconds",
+"5 within 5 seconds",
+"3 within 5 seconds"
+],
+"c": 0,
+"why": "Seven clicks give the highest intensity, five medium and three low. The lights stay on for 15 minutes.",
+"src": [
+{
+"t": "AIM 2-1-8",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html"
+}
+]
+}
+]
+}

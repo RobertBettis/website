@@ -1,0 +1,347 @@
+{
+"decks": [
+{
+"t": "Departures",
+"cards": [
+{
+"i": "b3cce44b",
+"f": "What is a DP?",
+"b": "A departure procedure: a planned way out of an airport that keeps you clear of obstacles.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-9</a>"
+},
+{
+"i": "70b3f8f2",
+"f": "What is an ODP for?",
+"b": "Obstacle clearance only.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-9</a>"
+},
+{
+"i": "1eb8c456",
+"f": "What is a SID for?",
+"b": "Traffic flow and a simpler clearance, with obstacle clearance built in.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-9</a>"
+},
+{
+"i": "d637ffb1",
+"f": "May you fly an ODP without a clearance to do it?",
+"b": "Yes, unless ATC has assigned something else.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-9</a>"
+},
+{
+"i": "a020e167",
+"f": "May you fly a SID without a clearance to do it?",
+"b": "No.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-9</a>"
+},
+{
+"i": "b49deb02",
+"f": "How high must you cross the end of the runway?",
+"b": "At least 35 ft.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-9</a>"
+},
+{
+"i": "e8f91d26",
+"f": "How high before your first turn?",
+"b": "400 ft above the end of the runway, unless the procedure says otherwise.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-9</a>"
+},
+{
+"i": "fc846b17",
+"f": "Standard climb gradient?",
+"b": "200 ft per nautical mile.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-9</a>"
+},
+{
+"i": "95668f0a",
+"f": "How steep is the obstacle surface for a normal departure?",
+"b": "152 ft per nautical mile, or 40 to 1.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-9</a>"
+},
+{
+"i": "badff808",
+"f": "How much margin is built into 200 ft per mile?",
+"b": "48 ft per mile.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_1.pdf\">IPH p. 1-17</a>"
+},
+{
+"i": "36df0522",
+"f": "Formula for feet per minute from a gradient?",
+"b": "Groundspeed divided by 60, times feet per mile.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_1.pdf\">IPH p. 1-17</a>"
+},
+{
+"i": "b98d5329",
+"f": "300 ft per mile at 80 knots groundspeed?",
+"b": "400 ft per minute.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_1.pdf\">IPH p. 1-17</a>"
+},
+{
+"i": "bb390380",
+"f": "What does a tailwind do to the climb rate you need?",
+"b": "Raises it.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_1.pdf\">IPH p. 1-17</a>"
+},
+{
+"i": "57ff90ea",
+"f": "Who checks that your aircraft can make the climb?",
+"b": "You do.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-9</a>"
+},
+{
+"i": "bc0c6726",
+"f": "What does a T in a black triangle mean?",
+"b": "Look up takeoff minimums or a departure procedure for that airport.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-9</a>"
+},
+{
+"i": "0a0069de",
+"f": "What is a visual climb over the airport?",
+"b": "You circle up over the airport by eye to a published altitude, then go on course.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-9</a>"
+},
+{
+"i": "0592213e",
+"f": "VFR departure: who keeps you clear of terrain?",
+"b": "You do, until you're on your IFR clearance at a minimum IFR altitude.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html\">AIM 5-1-9</a>"
+},
+{
+"i": "e34312eb",
+"f": "How do you say you don't want a departure procedure?",
+"b": "Write NO DP in the flight plan remarks.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 10-5 to 10-6</a>"
+}
+]
+},
+{
+"t": "Takeoff minimums",
+"cards": [
+{
+"i": "af69ca57",
+"f": "Standard takeoff visibility for a helicopter?",
+"b": "½ statute mile.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175</a>"
+},
+{
+"i": "3f63b6e4",
+"f": "Standard takeoff visibility for a single-engine airplane?",
+"b": "1 statute mile.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175</a>"
+},
+{
+"i": "8fe3bf4a",
+"f": "Who must obey takeoff minimums?",
+"b": "Operators under Parts 121, 125, 129 and 135.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.175\">14 CFR 91.175</a>"
+},
+{
+"i": "9f448831",
+"f": "Legal takeoff minimum under Part 91?",
+"b": "None. Set your own.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_1.pdf\">IPH p. 1-8</a>"
+},
+{
+"i": "e8b33a76",
+"f": "What is prevailing visibility?",
+"b": "The greatest distance seen over at least half the horizon.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_1.pdf\">IPH p. 1-10</a>"
+},
+{
+"i": "f9cb910d",
+"f": "What is RVR?",
+"b": "Runway visual range: the distance you can see down the runway, measured by sensors, in feet.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_1.pdf\">IPH p. 1-11</a>"
+},
+{
+"i": "c9b8489b",
+"f": "What is a runway hot spot?",
+"b": "A place on the airport with a history or risk of runway mistakes.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_1.pdf\">IPH p. 1-6</a>"
+}
+]
+},
+{
+"t": "Arrivals",
+"cards": [
+{
+"i": "c0ef647e",
+"f": "What is a STAR?",
+"b": "A published route from the airway to a point where an approach can begin.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-1</a>"
+},
+{
+"i": "e98b66ec",
+"f": "\"Cleared the arrival.\" May you descend?",
+"b": "No. Keep your last assigned altitude.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-1</a>"
+},
+{
+"i": "81e1af40",
+"f": "\"Descend via the arrival.\" What may you do?",
+"b": "Descend to meet each published altitude and speed.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-1</a>"
+},
+{
+"i": "638141ac",
+"f": "\"Climb via the departure.\" What may you do?",
+"b": "Climb and meet each published altitude and speed on the SID.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-9</a>"
+},
+{
+"i": "941b18fb",
+"f": "Are \"expect\" altitudes a clearance?",
+"b": "No. They are for planning.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-1</a>"
+},
+{
+"i": "f4ecd018",
+"f": "How do you avoid being given a STAR?",
+"b": "Write NO STAR in the flight plan remarks.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-1</a>"
+},
+{
+"i": "1df611cc",
+"f": "What must you carry to accept a STAR?",
+"b": "At least the approved chart.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-1</a>"
+},
+{
+"i": "0ae6192b",
+"f": "ATC vectors you off a STAR. Do its altitudes still apply?",
+"b": "No. Fly the altitude ATC gives you.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-1</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "Unless a higher gradient is published, what climb does an instrument departure procedure assume?",
+"a": [
+"Cross the departure end of the runway at least 35 feet above it, climb to 400 feet above it before turning, and climb at least 200 feet per nautical mile.",
+"Cross the departure end of the runway at 50 feet and climb at least 500 feet per minute.",
+"Climb at best rate to 1,000 feet above the airport before any turn."
+],
+"c": 0,
+"why": "Departure procedures assume you cross the departure end of the runway at least 35 feet above its elevation, climb to 400 feet above it before the first turn, and keep climbing at 200 feet per nautical mile or more. A gradient is feet per mile, so the rate you need depends on groundspeed: 200 feet per nautical mile is 200 feet per minute at 60 knots and 300 feet per minute at 90 knots.",
+"src": [
+{
+"t": "AIM 5-2-9",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html"
+}
+]
+},
+{
+"q": "Which statement about obstacle departure procedures (ODPs) and standard instrument departures (SIDs) is correct?",
+"a": [
+"Both need an ATC clearance before you may fly them.",
+"A SID may be flown at the pilot's discretion; an ODP needs an ATC clearance.",
+"An ODP may be flown without an ATC clearance unless ATC has assigned a different departure; a SID needs an ATC clearance."
+],
+"c": 2,
+"why": "An ODP exists to clear obstacles, and you may fly it on your own unless ATC has assigned another departure procedure. A SID is an ATC procedure, and you must receive a clearance before you fly it. If you depart IFR under Part 91 without an ODP, an assigned SID or ATC headings in a diverse vector area, obstacle clearance is your responsibility.",
+"src": [
+{
+"t": "AIM 5-2-9",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html"
+}
+]
+},
+{
+"q": "A departure needs 350 ft per nautical mile. Your groundspeed will be 72 knots. What climb rate is that?",
+"a": [
+"420 ft per minute",
+"350 ft per minute",
+"252 ft per minute"
+],
+"c": 0,
+"why": "72 ÷ 60 is 1.2 miles a minute. 1.2 × 350 = 420.",
+"src": [
+{
+"t": "IPH p. 1-17",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_1.pdf"
+}
+]
+},
+{
+"q": "ATC says, \"Cleared the KARLO THREE arrival.\" You are at your assigned 12,000 ft. What do you do about altitude?",
+"a": [
+"Stay at 12,000 ft until cleared lower",
+"Descend to each published altitude",
+"Descend to the \"expect\" altitude"
+],
+"c": 0,
+"why": "This clearance covers the route only. You need \"descend via\" or an assigned altitude to go down.",
+"src": [
+{
+"t": "AIM 5-4-1",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html"
+}
+]
+},
+{
+"q": "What takeoff visibility must a private pilot flying a helicopter under Part 91 have for an IFR departure?",
+"a": [
+"No minimum is set by regulation",
+"½ statute mile",
+"1 statute mile"
+],
+"c": 0,
+"why": "The standard minimums bind only certain commercial operators. Under Part 91 the choice is yours.",
+"src": [
+{
+"t": "14 CFR 91.175",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.175"
+}
+]
+},
+{
+"q": "You climb at exactly 200 ft per nautical mile. How much higher are you than the obstacle surface after 5 NM, not counting the 35 ft start?",
+"a": [
+"240 ft",
+"1,000 ft",
+"48 ft"
+],
+"c": 0,
+"why": "The surface rises 152 ft per mile, so you gain 48 ft of margin each mile. 48 × 5 = 240.",
+"src": [
+{
+"t": "IPH p. 1-17",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/instrument_procedures_handbook/FAA-H-8083-16B_Chapter_1.pdf"
+}
+]
+},
+{
+"q": "On a normal departure procedure, when may you make your first turn?",
+"a": [
+"At 400 ft above the departure end of the runway",
+"As soon as you cross the runway end",
+"At 1,000 ft above the airport"
+],
+"c": 0,
+"why": "Unless the procedure says otherwise, the designer assumed no turn below 400 ft.",
+"src": [
+{
+"t": "AIM 5-2-9",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html"
+}
+]
+},
+{
+"q": "You depart VFR to pick up your IFR clearance in the air. Who keeps you clear of terrain?",
+"a": [
+"You do",
+"The controller",
+"Flight Service"
+],
+"c": 0,
+"why": "Until you have a clearance and reach a minimum IFR altitude, terrain and obstacle clearance is yours.",
+"src": [
+{
+"t": "AIM 5-1-9",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html"
+}
+]
+}
+]
+}

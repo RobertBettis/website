@@ -1,0 +1,369 @@
+{
+"decks": [
+{
+"t": "Inspections",
+"cards": [
+{
+"i": "fb37de69",
+"f": "How long is a VOR check good for?",
+"b": "30 days.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.171\">14 CFR 91.171</a>"
+},
+{
+"i": "bd587429",
+"f": "How long is the altimeter and static system test good for?",
+"b": "24 calendar months.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.411\">14 CFR 91.411</a>"
+},
+{
+"i": "f2456ee2",
+"f": "How long is the transponder test good for?",
+"b": "24 calendar months.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.413\">14 CFR 91.413</a>"
+},
+{
+"i": "5afa8b14",
+"f": "How often is the emergency locator transmitter inspected?",
+"b": "Every 12 calendar months.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.207\">14 CFR 91.207</a>"
+},
+{
+"i": "92994bb6",
+"f": "When must the locator transmitter battery be replaced?",
+"b": "After 1 hour of total use, or when half its useful life is gone.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.207\">14 CFR 91.207</a>"
+},
+{
+"i": "7d8dd0b9",
+"f": "You used the alternate static valve. Do you need a new static test?",
+"b": "No.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.411\">14 CFR 91.411</a>"
+},
+{
+"i": "85cc0fa4",
+"f": "How often does a new GPS database come out?",
+"b": "Every 28 days.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-27</a>"
+},
+{
+"i": "2e666fff",
+"f": "VOR error allowed with a test signal or on the airport surface?",
+"b": "±4°.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.171\">14 CFR 91.171</a>"
+},
+{
+"i": "219bcd97",
+"f": "VOR error allowed at a checkpoint in the air?",
+"b": "±6°.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.171\">14 CFR 91.171</a>"
+},
+{
+"i": "ad28a28d",
+"f": "Two VOR receivers compared: most difference allowed?",
+"b": "4°.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.171\">14 CFR 91.171</a>"
+},
+{
+"i": "000e78ec",
+"f": "What do you log after a VOR check?",
+"b": "Date, place, bearing error and signature.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.171\">14 CFR 91.171</a>"
+}
+]
+},
+{
+"t": "Panel checks",
+"cards": [
+{
+"i": "297fa1b5",
+"f": "Altimeter tolerance on the ground?",
+"b": "75 ft from field elevation.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-37</a>"
+},
+{
+"i": "f614f6bd",
+"f": "How long should gyros have to spin up?",
+"b": "Up to 5 minutes.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-37</a>"
+},
+{
+"i": "57971cb5",
+"f": "How close should the heading indicator be to a known runway heading?",
+"b": "Within 5°.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-38</a>"
+},
+{
+"i": "fb7271c5",
+"f": "How far may the attitude indicator tip during ground turns?",
+"b": "5°. More than that and it isn't reliable.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-38</a>"
+},
+{
+"i": "db778c67",
+"f": "Vertical speed shows 100 down on the ground. What do you do?",
+"b": "Treat that reading as zero in flight.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-5</a>"
+},
+{
+"i": "557b98fe",
+"f": "What should the attitude indicator show in a level pedal turn?",
+"b": "Level. No bank.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-38</a>"
+}
+]
+},
+{
+"t": "Partial panel",
+"cards": [
+{
+"i": "b079e4be",
+"f": "Attitude indicator failed: what gives you pitch?",
+"b": "Altimeter, airspeed and vertical speed.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-3</a>"
+},
+{
+"i": "4cca5638",
+"f": "Attitude indicator failed: what gives you bank?",
+"b": "Heading indicator and turn indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-3</a>"
+},
+{
+"i": "73e9b04a",
+"f": "Heading indicator failed: what gives you heading?",
+"b": "The magnetic compass, and GPS track.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-15</a>"
+},
+{
+"i": "a03e257f",
+"f": "Vertical speed indicator failed: what gives you climb rate?",
+"b": "The altimeter and a clock.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 8-4 to 8-5</a>"
+},
+{
+"i": "32a28823",
+"f": "Turn indicator failed at 80 knots: what bank for standard rate?",
+"b": "About 12°.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-13</a>"
+},
+{
+"i": "23d63f45",
+"f": "First step to find a failed instrument?",
+"b": "Compare it with instruments that use a different source.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 11-7</a>"
+},
+{
+"i": "1cb934fd",
+"f": "Why cover a failed instrument?",
+"b": "So it can't mislead you.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 11-7</a>"
+}
+]
+},
+{
+"t": "Turns",
+"cards": [
+{
+"i": "159ae8c9",
+"f": "Seconds to turn 45° at standard rate?",
+"b": "15.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-13</a>"
+},
+{
+"i": "092b2662",
+"f": "Seconds to turn 90° at standard rate?",
+"b": "30.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-13</a>"
+},
+{
+"i": "76e8e681",
+"f": "Compass turn to north: roll out early or late?",
+"b": "Early, by your latitude plus your normal lead.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-15</a>"
+},
+{
+"i": "0a8db21e",
+"f": "Compass turn to south: roll out early or late?",
+"b": "Late, by your latitude minus your normal lead.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-15</a>"
+},
+{
+"i": "82e6cbda",
+"f": "Compass turn to east or west?",
+"b": "Use only your normal lead.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-15</a>"
+}
+]
+},
+{
+"t": "Unusual attitudes",
+"cards": [
+{
+"i": "32afc519",
+"f": "What is an unusual attitude?",
+"b": "Any maneuver not needed for normal instrument flight.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-16</a>"
+},
+{
+"i": "45f517c3",
+"f": "How do you recover a helicopter from one?",
+"b": "Correct bank and pitch, and adjust power, almost together.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-16</a>"
+},
+{
+"i": "b60e363d",
+"f": "Which instruments help you level the bank?",
+"b": "Turn indicator and attitude indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-16</a>"
+},
+{
+"i": "0011b540",
+"f": "Which instruments help you fix the pitch?",
+"b": "Altimeter, airspeed, vertical speed and attitude indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-16</a>"
+},
+{
+"i": "0560cb9f",
+"f": "How much bank counts as an unusual attitude in a helicopter on instruments?",
+"b": "30°.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-15</a>"
+},
+{
+"i": "74aecfb9",
+"f": "Why not push the nose down hard in an R44?",
+"b": "Low G can lead to mast bumping.",
+"s": "<a href=\"https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073\">SFAR 73</a>; <a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "During a taxi turn to the left on the instrument flight deck check, what should the turn instrument and the ball show?",
+"a": [
+"A turn to the left, with the ball moving to the right.",
+"A turn to the left, with the ball moving to the left.",
+"No turn, with the ball centered."
+],
+"c": 0,
+"why": "On the ground check the turn instrument should show the direction of the turn, and the ball should move freely to the opposite side. The heading indicator should agree with a known heading within 5°, and an attitude indicator whose horizon bar tips more than 5° during taxi turns is unreliable.",
+"src": [
+{
+"t": "Instrument Flying Handbook pp. 5-37 to 5-38",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "How does the Instrument Flying Handbook say to recover a helicopter from an unusual attitude?",
+"a": [
+"Correct bank and pitch attitude and adjust power as necessary, all almost simultaneously.",
+"Lower the collective fully, then level the rotor, then correct pitch.",
+"Hold the controls still until the attitude indicator settles."
+],
+"c": 0,
+"why": "Correct the bank and pitch attitude and adjust power as needed, changing all of them almost at the same time with little lead of one over another. Because a helicopter is unstable, recover to straight-and-level flight as soon as you detect the unusual attitude, with as little loss of altitude as you can, and make careful adjustments as you near level flight so you do not overcontrol.",
+"src": [
+{
+"t": "Instrument Flying Handbook p. 8-16",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "Your heading indicator has failed, so you make a timed turn at standard rate. How long do you hold the turn to change heading by 90°?",
+"a": [
+"15 seconds.",
+"30 seconds.",
+"60 seconds."
+],
+"c": 1,
+"why": "A standard-rate turn is 3° per second, so a helicopter turns 45° in 15 seconds and 90° in 30 seconds. A timed turn uses the clock and the turn indicator to change heading by a set number of degrees, and it works when the heading indicator is inoperative.",
+"src": [
+{
+"t": "Instrument Flying Handbook p. 8-13",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "Your last VOR check was 31 days ago. You plan an IFR flight using VOR. What do you need?",
+"a": [
+"A new VOR check, logged and signed",
+"Nothing, because checks last a calendar month",
+"A repair station inspection"
+],
+"c": 0,
+"why": "The check must be within the last 30 days. You may do it yourself.",
+"src": [
+{
+"t": "14 CFR 91.171",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.171"
+}
+]
+},
+{
+"q": "The attitude indicator shows a gradual right bank. The turn indicator is centered, and heading is steady. What is most likely?",
+"a": [
+"The attitude indicator is failing",
+"You are in a coordinated right turn",
+"The heading indicator has failed"
+],
+"c": 0,
+"why": "Two instruments agree that you aren't turning, so the odd one out is the attitude indicator.",
+"src": [
+{
+"t": "IFH p. 11-7",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "You need to turn from 120° to 180° by clock at standard rate. How long do you hold the turn?",
+"a": [
+"20 seconds",
+"60 seconds",
+"30 seconds"
+],
+"c": 0,
+"why": "60° ÷ 3° per second is 20 seconds.",
+"src": [
+{
+"t": "IFH p. 8-13",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "At latitude 30° you make a 15° bank turn from west to north by magnetic compass. At what reading do you begin rolling out?",
+"a": [
+"About 323°",
+"About 360°",
+"About 037°"
+],
+"c": 0,
+"why": "Lead by your latitude plus half the bank: 30 + 7 = 37° before north. Turning right from west, that is 323°.",
+"src": [
+{
+"t": "IFH p. 8-15",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "On instruments you find the helicopter in a steep descending right turn with airspeed increasing. What is the handbook's recovery?",
+"a": [
+"Correct bank and pitch and adjust power almost together",
+"Pull full collective, then level the bank",
+"Push forward to regain rotor load, then roll level"
+],
+"c": 0,
+"why": "All parts of the correction go in at nearly the same time, smoothly.",
+"src": [
+{
+"t": "IFH p. 8-16",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+}
+]
+}

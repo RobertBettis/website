@@ -1,0 +1,373 @@
+{
+"decks": [
+{
+"t": "Decisions",
+"cards": [
+{
+"i": "d5f4f39d",
+"f": "What does ADM stand for?",
+"b": "Aeronautical decision-making.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>"
+},
+{
+"i": "f990094a",
+"f": "What does CRM stand for?",
+"b": "Crew resource management.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>"
+},
+{
+"i": "4a7db0a2",
+"f": "CRM for a pilot flying alone is called what?",
+"b": "Single-pilot resource management, or SRM.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>"
+},
+{
+"i": "e2bc30cb",
+"f": "What does PAVE stand for?",
+"b": "Pilot, aircraft, environment, external pressures.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>"
+},
+{
+"i": "15a812f6",
+"f": "What does IMSAFE stand for?",
+"b": "Illness, medication, stress, alcohol, fatigue, emotion.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html\">AIM 8-1-1</a>"
+},
+{
+"i": "ea921622",
+"f": "What are the 3 Ps?",
+"b": "Perceive, process, perform.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>"
+},
+{
+"i": "282d0c82",
+"f": "What does DECIDE stand for?",
+"b": "Detect, estimate, choose, identify, do, evaluate.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>"
+},
+{
+"i": "95fd3ca5",
+"f": "What are the 5 Ps?",
+"b": "Plan, plane, pilot, passengers, programming.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>"
+},
+{
+"i": "be2fb0cb",
+"f": "About how many accidents involve human factors?",
+"b": "About 80%.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>"
+},
+{
+"i": "87cd9706",
+"f": "What is get-there-itis?",
+"b": "Fixing on the destination and ignoring better choices.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>"
+},
+{
+"i": "7363d031",
+"f": "Cure for anti-authority?",
+"b": "Follow the rules. They are usually right.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>"
+},
+{
+"i": "76f55fab",
+"f": "Cure for impulsivity?",
+"b": "Not so fast. Think first.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>"
+},
+{
+"i": "b3eba705",
+"f": "Cure for invulnerability?",
+"b": "It could happen to me.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>"
+},
+{
+"i": "094ebf96",
+"f": "Cure for macho?",
+"b": "Taking chances is foolish.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>"
+},
+{
+"i": "ca6c7af6",
+"f": "Cure for resignation?",
+"b": "I'm not helpless. I can make a difference.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf\">PHAK Ch. 2</a>"
+}
+]
+},
+{
+"t": "Senses and illusions",
+"cards": [
+{
+"i": "43096854",
+"f": "What is spatial disorientation?",
+"b": "Not knowing your position in space, such as which way is up.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-2</a>"
+},
+{
+"i": "a5e8b368",
+"f": "Three systems that keep you oriented?",
+"b": "Eyes, inner ear, and nerves in the skin, muscles and joints.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-2</a>"
+},
+{
+"i": "5dbc9f61",
+"f": "Which sense do you rely on in cloud?",
+"b": "Your eyes, on the instruments.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-3</a>"
+},
+{
+"i": "3c2c9a60",
+"f": "What do the semicircular canals sense?",
+"b": "Turning, in pitch, roll and yaw.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-4</a>"
+},
+{
+"i": "5fa5f226",
+"f": "What do the otolith organs sense?",
+"b": "Gravity and speeding up or slowing down.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-4</a>"
+},
+{
+"i": "c2ab1d05",
+"f": "How long before a steady turn stops feeling like a turn?",
+"b": "About 15 to 20 seconds.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-4</a>"
+},
+{
+"i": "57214697",
+"f": "What causes the leans?",
+"b": "A bank too slow to feel, then a quick correction.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-5</a>"
+},
+{
+"i": "e2ae1935",
+"f": "What causes the Coriolis illusion?",
+"b": "Moving your head during a long turn.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-6</a>"
+},
+{
+"i": "5aa877ef",
+"f": "What causes the somatogravic illusion?",
+"b": "Rapid acceleration. It feels like the nose is rising.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-6</a>"
+},
+{
+"i": "d3aa809f",
+"f": "What causes the inversion illusion?",
+"b": "An abrupt change from climb to level flight.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-6</a>"
+},
+{
+"i": "c83150d8",
+"f": "What causes the elevator illusion?",
+"b": "A sudden upward push, as in an updraft.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-6</a>"
+},
+{
+"i": "83485b4a",
+"f": "What is autokinesis?",
+"b": "A still light seems to move when you stare at it in the dark.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-7</a>"
+},
+{
+"i": "91cca3ff",
+"f": "Most important defense against disorientation?",
+"b": "Trust the instruments, and stay proficient on them.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-9</a>"
+},
+{
+"i": "7860132a",
+"f": "Narrow runway: high or low feeling, and what is the risk?",
+"b": "You feel high, so you may fly too low.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-9</a>"
+},
+{
+"i": "d3031981",
+"f": "What does flying into fog feel like?",
+"b": "Pitching up. Pilots often steepen the approach.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-9</a>"
+},
+{
+"i": "67966fc4",
+"f": "Bright runway lights with dark surroundings make you feel what?",
+"b": "Closer than you are, so you may approach too high.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 3-9</a>"
+}
+]
+},
+{
+"t": "Body rules",
+"cards": [
+{
+"i": "fe29214f",
+"f": "Hours between alcohol and flying?",
+"b": "8 by rule. The FAA advises 12 to 24.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.17\">14 CFR 91.17</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html\">AIM 8-1-1</a>"
+},
+{
+"i": "73dfca6d",
+"f": "Alcohol limit for a pilot?",
+"b": "You must be below 0.04%.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.17\">14 CFR 91.17</a>"
+},
+{
+"i": "ccf8732f",
+"f": "What is hypoxia?",
+"b": "Too little oxygen for the body to work well.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html\">AIM 8-1-2</a>"
+},
+{
+"i": "7a1d08b8",
+"f": "First thing hypoxia takes away?",
+"b": "Judgment and thinking, often while you feel fine.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html\">AIM 8-1-2</a>"
+},
+{
+"i": "01d82161",
+"f": "Cure for hyperventilation?",
+"b": "Slow your breathing. Talking or a paper bag helps.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html\">AIM 8-1-3</a>"
+},
+{
+"i": "c14ee4fb",
+"f": "You smell exhaust with the heater on. What do you do?",
+"b": "Heater off, vents open, and land if you feel unwell.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html\">AIM 8-1-4</a>"
+},
+{
+"i": "4ee82668",
+"f": "Wait after a dive with decompression stops, to fly below 8,000 ft?",
+"b": "24 hours.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html\">AIM 8-1-2</a>"
+},
+{
+"i": "69e80cd2",
+"f": "Wait after a dive without decompression stops, to fly below 8,000 ft?",
+"b": "12 hours.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html\">AIM 8-1-2</a>"
+},
+{
+"i": "5bc92ee5",
+"f": "How long for full night vision?",
+"b": "About 30 minutes in the dark.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html\">AIM 8-1-6</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "You have been in a steady turn in cloud for some time when you look down and to the side for a dropped chart. You suddenly feel the helicopter turning on a different axis. What is this illusion?",
+"a": [
+"The leans.",
+"Autokinesis.",
+"Coriolis illusion."
+],
+"c": 2,
+"why": "In a long turn the fluid in the inner ear catches up with the canal, so you stop sensing the turn. Moving your head in a different plane then sets the fluid moving and creates a false sense of turning or accelerating on another axis. Use a scan that needs little head movement. The leans is a false sense of bank after a slow, unnoticed roll is corrected abruptly. Autokinesis is a stationary light that appears to move when you stare at it in the dark.",
+"src": [
+{
+"t": "Instrument Flying Handbook pp. 3-5 to 3-7",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "You level off after two minutes in a steady left turn, and it feels as if you are turning right. What should you do?",
+"a": [
+"Trust the instruments and stay level",
+"Bank left until it feels level",
+"Close your eyes until the feeling stops"
+],
+"c": 0,
+"why": "The fluid in your inner ear is still moving after you stop. Rolling back into the turn is how a graveyard spiral begins.",
+"src": [
+{
+"t": "IFH pp. 3-5 to 3-6",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "\"I've flown in worse than this, watch me.\" Which hazardous attitude is this, and what is the cure?",
+"a": [
+"Macho: taking chances is foolish",
+"Resignation: I can make a difference",
+"Impulsivity: not so fast, think first"
+],
+"c": 0,
+"why": "Macho pilots try to prove themselves.",
+"src": [
+{
+"t": "PHAK Ch. 2",
+"u": "https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf"
+}
+]
+},
+{
+"q": "You accelerate quickly after takeoff into cloud. Which illusion should you expect?",
+"a": [
+"The nose seems to be rising",
+"The helicopter seems to be banking",
+"The helicopter seems to be descending"
+],
+"c": 0,
+"why": "This is the somatogravic illusion. The danger is pushing the nose down near the ground.",
+"src": [
+{
+"t": "IFH p. 3-6",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "You approach a runway narrower than you are used to. What is the danger?",
+"a": [
+"Flying too low an approach",
+"Flying too high an approach",
+"Landing too long"
+],
+"c": 0,
+"why": "A narrow runway makes you feel high, so you come down too low.",
+"src": [
+{
+"t": "IFH p. 3-9",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "You made a dive with decompression stops. How long should you wait before flying at 6,000 ft?",
+"a": [
+"24 hours",
+"12 hours",
+"8 hours"
+],
+"c": 0,
+"why": "After a dive needing decompression stops, the FAA recommends 24 hours at any flight altitude.",
+"src": [
+{
+"t": "AIM 8-1-2",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html"
+}
+]
+},
+{
+"q": "In the PAVE checklist, what does the E stand for?",
+"a": [
+"External pressures",
+"Engine",
+"Emergency plan"
+],
+"c": 0,
+"why": "Pilot, aircraft, environment and external pressures.",
+"src": [
+{
+"t": "PHAK Ch. 2",
+"u": "https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf"
+}
+]
+}
+]
+}

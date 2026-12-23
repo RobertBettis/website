@@ -1,0 +1,366 @@
+{
+"decks": [
+{
+"t": "The pattern",
+"cards": [
+{
+"i": "249ac3e9",
+"f": "What is a hold?",
+"b": "A racetrack that keeps you in protected airspace while you wait.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>; <a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH Glossary p. G-8</a>"
+},
+{
+"i": "5fedbb61",
+"f": "Which way do you turn in a standard hold?",
+"b": "Right. Left turns make it nonstandard.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "ae16cc89",
+"f": "How long is the inbound leg at or below 14,000 ft MSL?",
+"b": "1 minute. Above 14,000 ft it is 1½ minutes.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "5ad9badc",
+"f": "Which leg has course guidance?",
+"b": "The inbound leg only.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "54a8ec0e",
+"f": "When do you start timing the outbound leg?",
+"b": "Over or abeam the fix, whichever is later. If you can't tell, when the turn outbound is complete.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "e522c328",
+"f": "What is the holding side?",
+"b": "The side of the inbound course where the racetrack sits.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "c8d3d46d",
+"f": "How fast do you turn in a hold?",
+"b": "Standard rate, 3° per second, or 30° of bank, or 25° with a flight director. Use whichever needs the least bank.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "40a66b58",
+"f": "Maximum holding speed up to 6,000 ft MSL?",
+"b": "200 KIAS.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "982c0324",
+"f": "Maximum holding speed from 6,001 to 14,000 ft MSL?",
+"b": "230 KIAS, or 210 where the chart shows it.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "4f6d6caf",
+"f": "What speed are holds on COPTER procedures based on?",
+"b": "A minimum of 90 KIAS, unless the chart says otherwise.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "3f89afae",
+"f": "Holding at a VOR: when do you start the outbound turn?",
+"b": "At the first complete reversal of the TO/FROM flag.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "ac220c35",
+"f": "Fix at 10 DME, 5 NM legs, inbound toward the station. Where do you turn inbound?",
+"b": "At 15 DME.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+}
+]
+},
+{
+"t": "Clearances",
+"cards": [
+{
+"i": "3c5118a6",
+"f": "\"Hold east on the 090 radial.\" What is the inbound course to the VOR?",
+"b": "270°. It is the opposite of the radial.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "2d898e6e",
+"f": "What does EFC stand for?",
+"b": "Expect further clearance: the time to plan fuel around, and when to leave the hold if your radios fail.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/91.185\">14 CFR 91.185</a>"
+},
+{
+"i": "7562922b",
+"f": "What does \"hold as published\" mean?",
+"b": "Fly the hold printed on the chart. ATC must give full instructions if you ask.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "9d55aff9",
+"f": "Do you get a holding clearance before the fix?",
+"b": "You should, at least 5 minutes before you reach it.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "69f3d509",
+"f": "You reach the clearance limit with no instructions and no charted hold. What do you do?",
+"b": "Hold standard, right turns, on the course you arrived on, and ask for further clearance.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "533054f7",
+"f": "When do you start slowing for the hold?",
+"b": "3 minutes or less before the fix. Cross it at or below the maximum speed.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+}
+]
+},
+{
+"t": "Entries",
+"cards": [
+{
+"i": "ce863b28",
+"f": "What picks your hold entry?",
+"b": "Your heading as you cross the fix.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "56db25d7",
+"f": "Teardrop sector?",
+"b": "Within 70° of the outbound course, on the holding side.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "67c2ef67",
+"f": "Parallel sector?",
+"b": "Within 110° of the outbound course, on the non-holding side.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "ac4d5797",
+"f": "Direct sector?",
+"b": "The other 180°.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "86f96bea",
+"f": "You are within 5° of a sector boundary. Which entry?",
+"b": "Either one. Take the simpler one.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "9d3a065a",
+"f": "How do you fly a teardrop entry?",
+"b": "Turn 30° off the outbound course toward the holding side, fly 1 minute, then turn in the holding direction to the inbound course.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "eec07f77",
+"f": "How do you fly a parallel entry?",
+"b": "Fly the outbound heading on the non-holding side for 1 minute, then turn toward the holding side through more than 180°.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "5040601e",
+"f": "How do you fly a direct entry?",
+"b": "Cross the fix, turn in the holding direction and fly the pattern.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "46d4c3bb",
+"f": "Memory aid LARS?",
+"b": "Teardrop heading: Left turns Add 30° to the outbound course, Right turns Subtract 30°.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">Computed from AIM 5-3-8</a>"
+},
+{
+"i": "89e5c444",
+"f": "Memory aid POTS?",
+"b": "The turn back inbound: Parallel Opposite, Teardrop Same as the holding direction.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">Computed from AIM 5-3-8</a>"
+},
+{
+"i": "51542d09",
+"f": "Inbound 360°, right turns, heading 140° at the fix?",
+"b": "Teardrop. Turn to 150°.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "e291d197",
+"f": "Inbound 360°, right turns, heading 260° at the fix?",
+"b": "Parallel. Turn left to 180°.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "99b811ac",
+"f": "Inbound 360°, right turns, heading 050° at the fix?",
+"b": "Direct. Turn right to 180°.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+}
+]
+},
+{
+"t": "Wind and reports",
+"cards": [
+{
+"i": "0edaef2f",
+"f": "You hold 5° left on the inbound leg. What do you fly outbound?",
+"b": "15° right: three times as much, on the other side.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "0562b7b4",
+"f": "Your inbound leg took 45 seconds. How long is the next outbound leg?",
+"b": "About 1:15. Then time the inbound leg again.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "67ad888c",
+"f": "Your inbound leg took 1:15. How long is the next outbound leg?",
+"b": "About 0:45.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "e88fb91f",
+"f": "Which two reports does every hold need?",
+"b": "Time and altitude when you reach the fix, and a call when you leave it.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-3</a>"
+},
+{
+"i": "842e75e0",
+"f": "The 5 Ts at each turn?",
+"b": "Turn, Time, Twist, Throttle, Talk. This is a memory aid, not a rule.",
+"s": "Memory aid"
+},
+{
+"i": "2d011a15",
+"f": "Radios fail in a hold at a fix that isn't an approach fix. EFC is 0215. When do you leave?",
+"b": "At 0215.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.185\">14 CFR 91.185</a>"
+},
+{
+"i": "f3610826",
+"f": "Checkride limits in a hold?",
+"b": "Altitude ±100 ft, airspeed ±10 knots, heading ±10°, and CDI within ¾ scale.",
+"s": "<a href=\"https://www.faa.gov/training_testing/testing/acs/instrument_helicopter_acs_14.pdf\">ACS</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "You are cleared to hold west of the DRK VORTAC on the 270° radial, standard pattern. You arrive over the VORTAC on a heading of 230°. Which entry does the AIM recommend?",
+"a": [
+"Direct.",
+"Parallel.",
+"Teardrop."
+],
+"c": 2,
+"why": "The inbound course is 090° and the outbound course is 270°, with right turns, so the pattern lies south of the radial. Compare your heading at the fix with the outbound course. Within 70° of it on the holding side (200° to 270° here) is a teardrop entry, within 110° on the other side (270° through 020°) is a parallel entry, and the remaining 180° is a direct entry. Heading 230° falls in the teardrop sector: cross the fix, fly 240° for one minute, then turn right to intercept the 090° inbound course.",
+"src": [
+{
+"t": "AIM 5-3-8",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html"
+}
+]
+},
+{
+"q": "In a standard holding pattern at a VOR, when do you start timing the outbound leg?",
+"a": [
+"When you roll wings level outbound, in every case.",
+"Over or abeam the fix, whichever occurs later.",
+"When the TO/FROM indicator first flickers."
+],
+"c": 1,
+"why": "Outbound timing begins over or abeam the fix, whichever occurs later. If you cannot tell when you are abeam, start timing when the turn to outbound is complete. You then adjust the outbound leg so that the inbound leg takes 1 minute at or below 14,000 feet MSL, or 1½ minutes above that.",
+"src": [
+{
+"t": "AIM 5-3-8",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html"
+}
+]
+},
+{
+"q": "A hold is charted on a COPTER instrument procedure with no speed note. What airspeed is that holding pattern based on?",
+"a": [
+"A maximum of 70 KIAS.",
+"A minimum of 90 KIAS.",
+"A maximum of 200 KIAS, as for any hold at or below 6,000 feet."
+],
+"c": 1,
+"why": "Holding on a COPTER procedure is predicated on a minimum airspeed of 90 KIAS unless the chart says otherwise. For other holds the figures are maximums: 200 KIAS up to 6,000 feet MSL, 230 KIAS from 6,001 to 14,000 feet, and 265 KIAS above that.",
+"src": [
+{
+"t": "AIM 5-3-8",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html"
+}
+]
+},
+{
+"q": "\"Hold west of the VOR on the 270 radial.\" What is the inbound course?",
+"a": [
+"090°",
+"270°",
+"180°"
+],
+"c": 0,
+"why": "Holding toward a VOR, the inbound course is the opposite of the radial.",
+"src": [
+{
+"t": "AIM 5-3-8",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html"
+}
+]
+},
+{
+"q": "Inbound course 180°, left turns. You cross the fix heading 300°. Which entry?",
+"a": [
+"Parallel",
+"Teardrop",
+"Direct"
+],
+"c": 0,
+"why": "The outbound course is 360°. With left turns the holding side is east of it. A heading of 300° is 60° to the west, the non-holding side, so it is inside the 110° parallel sector.",
+"src": [
+{
+"t": "AIM 5-3-8",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html"
+}
+]
+},
+{
+"q": "You need 6° of left correction on the inbound leg. What do you use outbound?",
+"a": [
+"About 18° right",
+"6° right",
+"18° left"
+],
+"c": 0,
+"why": "Triple the inbound correction and put it on the other side, because you have turned around.",
+"src": [
+{
+"t": "AIM 5-3-8",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html"
+}
+]
+},
+{
+"q": "When you reach a holding fix, what do you report?",
+"a": [
+"The time and altitude",
+"Your fuel remaining",
+"Your entry type"
+],
+"c": 0,
+"why": "Report time and altitude on reaching the holding fix, and report again when you leave it.",
+"src": [
+{
+"t": "AIM 5-3-3",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html"
+}
+]
+}
+]
+}

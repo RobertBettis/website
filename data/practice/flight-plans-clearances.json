@@ -1,0 +1,449 @@
+{
+"decks": [
+{
+"t": "Flight plans",
+"cards": [
+{
+"i": "b57e0b03",
+"f": "When do you need an IFR flight plan and a clearance?",
+"b": "Before flying IFR in controlled airspace. You need both.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.173\">14 CFR 91.173</a>"
+},
+{
+"i": "5cda91d4",
+"f": "In which airspace is all flight IFR?",
+"b": "Class A.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.135\">14 CFR 91.135</a>"
+},
+{
+"i": "4c70ade0",
+"f": "How early do you file an IFR flight plan?",
+"b": "At least 30 minutes before departure.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html\">AIM 5-1-6</a>"
+},
+{
+"i": "e6e81c20",
+"f": "Where can you file?",
+"b": "With Flight Service (1-800-WX-BRIEF or 1800wxbrief.com) or an app.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html\">AIM 5-1-6</a>"
+},
+{
+"i": "3103bf4c",
+"f": "How long does ATC keep a flight plan you haven't used?",
+"b": "At least 2 hours after your proposed departure time.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html\">AIM 5-1-13</a>"
+},
+{
+"i": "c007b869",
+"f": "Two conditions for canceling IFR in the air?",
+"b": "You are in VFR conditions, and outside Class A airspace.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html\">AIM 5-1-15</a>"
+},
+{
+"i": "1fbaeb88",
+"f": "Who closes your IFR flight plan at a towered airport?",
+"b": "It closes automatically when you land.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html\">AIM 5-1-15</a>"
+},
+{
+"i": "81c8c642",
+"f": "Who closes it at a non-towered airport?",
+"b": "You do, by radio or phone.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html\">AIM 5-1-15</a>"
+},
+{
+"i": "298d225d",
+"f": "You want part of a trip VFR and part IFR. How do you file?",
+"b": "Two separate flight plans. FAA computers no longer process composite plans.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html\">AIM 5-1-9</a>"
+},
+{
+"i": "9c9249f3",
+"f": "Name the four classes of NOTAM.",
+"b": "NOTAM (D), FDC, International and Military.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html\">AIM 5-1-3</a>"
+}
+]
+},
+{
+"t": "CRAFT",
+"cards": [
+{
+"i": "747db4af",
+"f": "What does CRAFT stand for?",
+"b": "Clearance limit, Route, Altitude, Frequency, Transponder.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-3</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-8</a>"
+},
+{
+"i": "b21550db",
+"f": "What is a clearance limit?",
+"b": "How far you may go without another clearance.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-3</a>"
+},
+{
+"i": "d2ef3528",
+"f": "\"Cleared as filed\": what does it cover?",
+"b": "Only the route. ATC gives the altitude separately.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-6</a>"
+},
+{
+"i": "480b14ce",
+"f": "When does a clearance include an EFC time?",
+"b": "When the limit is short of your destination, so you may have to hold.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_3.html\">AIM 5-3-8</a>"
+},
+{
+"i": "629517e2",
+"f": "What does the AIM ask you to read back?",
+"b": "Altitudes, vectors and runway assignments, with your call sign.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-7</a>"
+},
+{
+"i": "116113d5",
+"f": "ATC gives you a clearance you can't fly. What do you say?",
+"b": "\"Unable.\" Then ask for an amended clearance.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-1</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-7</a>"
+},
+{
+"i": "084e21f9",
+"f": "When may you deviate from a clearance?",
+"b": "With an amended clearance, in an emergency, or for a collision-avoidance system alert.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.123\">14 CFR 91.123</a>"
+},
+{
+"i": "7f123050",
+"f": "Who gives the clearance at a towered airport?",
+"b": "Clearance Delivery, or Ground if there's no separate frequency.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-1</a>"
+},
+{
+"i": "f0609e48",
+"f": "Where do you find who to call at a non-towered airport?",
+"b": "In the Chart Supplement: a clearance delivery frequency or phone number.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-3</a>"
+},
+{
+"i": "a4869409",
+"f": "What traffic does an IFR clearance separate you from?",
+"b": "Other IFR aircraft. In visual conditions you still look out for VFR traffic.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-1</a>"
+}
+]
+},
+{
+"t": "Release and void times",
+"cards": [
+{
+"i": "3c12724b",
+"f": "What is a release time?",
+"b": "The earliest you may take off.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-7</a>"
+},
+{
+"i": "de3df253",
+"f": "What does \"hold for release\" mean?",
+"b": "Don't depart IFR until ATC gives a release time or more instructions.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-7</a>"
+},
+{
+"i": "624f0677",
+"f": "What is a clearance void time?",
+"b": "If you aren't off the ground by then, the clearance is no good.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-7</a>"
+},
+{
+"i": "f0052755",
+"f": "You missed the void time. How soon must you call?",
+"b": "As soon as possible, and within 30 minutes.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-7</a>"
+},
+{
+"i": "cd9db6ea",
+"f": "What happens after 30 minutes with no word from you?",
+"b": "You are treated as overdue and a search can begin.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html\">AIM 5-2-7</a>"
+}
+]
+},
+{
+"t": "Cruise, VFR-on-top and altitude",
+"cards": [
+{
+"i": "56458bd5",
+"f": "\"Cruise six thousand\": what altitudes may you use?",
+"b": "Any from the minimum IFR altitude up to 6,000 ft.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-3</a>"
+},
+{
+"i": "90bc0c5b",
+"f": "On a cruise clearance you report leaving 6,000. May you climb back?",
+"b": "Not without a new clearance.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-3</a>"
+},
+{
+"i": "e664eeaf",
+"f": "Who can start a VFR-on-top request?",
+"b": "Only the pilot.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-8</a>"
+},
+{
+"i": "ee8423d0",
+"f": "On VFR-on-top, are you still IFR?",
+"b": "Yes. You keep your route and tell ATC before you change altitude.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-8</a>"
+},
+{
+"i": "49750471",
+"f": "Where is VFR-on-top never allowed?",
+"b": "Class A airspace.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-8</a>"
+},
+{
+"i": "f1efb95b",
+"f": "You accept an altitude below the minimum IFR altitude. Who keeps you off the terrain?",
+"b": "You do, until you reach the minimum altitude.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html\">AIM 4-4-9</a>"
+},
+{
+"i": "65f9b0e7",
+"f": "When do you turn on transponder altitude reporting?",
+"b": "Before you taxi onto the movement area, and leave it on.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html\">AIM 4-1-20</a>"
+}
+]
+},
+{
+"t": "Helicopter fuel and alternates",
+"cards": [
+{
+"i": "53175b4d",
+"f": "IFR fuel reserve for a helicopter?",
+"b": "30 minutes at normal cruise, after the destination and any required alternate.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.167\">14 CFR 91.167</a>"
+},
+{
+"i": "bafd97c1",
+"f": "When can a helicopter skip the alternate?",
+"b": "The destination has an instrument approach and, from ETA to 1 hour after, the ceiling is at least 1,000 ft above the airport or 400 ft above the lowest minimum, whichever is higher, with 2 SM.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.169\">14 CFR 91.169</a>"
+},
+{
+"i": "d06f495f",
+"f": "Lowest approach minimum is 700 ft above the airport. What ceiling lets you skip the alternate?",
+"b": "1,100 ft: 700 + 400 is higher than 1,000.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.169\">14 CFR 91.169</a>"
+},
+{
+"i": "0e2ec1d2",
+"f": "Weather needed to list an airport as a helicopter alternate?",
+"b": "Ceiling 200 ft above the approach minimum, and at least 1 SM but never less than that approach's visibility.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.169\">14 CFR 91.169</a>"
+},
+{
+"i": "0521d726",
+"f": "The alternate has no instrument approach. What weather do you need?",
+"b": "Enough to descend from the MEA, approach and land under basic VFR.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.169\">14 CFR 91.169</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "How much fuel must a helicopter carry to fly in IFR conditions?",
+"a": [
+"Enough to reach the first airport of intended landing, then the alternate if one is required, then to fly 30 minutes at normal cruising speed.",
+"Enough to reach the first airport of intended landing, then the alternate if one is required, then to fly 45 minutes at normal cruising speed.",
+"Enough to reach the destination and then fly 20 minutes at normal cruising speed."
+],
+"c": 0,
+"why": "The IFR fuel rule is the same for every aircraft except for the final reserve: 45 minutes at normal cruising speed for most aircraft and 30 minutes for helicopters. Count the fuel to the destination, then to the alternate when one is required, then the reserve.",
+"src": [
+{
+"t": "14 CFR 91.167(a)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.167"
+}
+]
+},
+{
+"q": "Your destination has an instrument approach whose lowest minimum is 250 feet above the airport. From your ETA until one hour later, the forecast is a 900-foot broken ceiling and 3 statute miles visibility. Must a helicopter pilot file an alternate?",
+"a": [
+"No. The ceiling is more than 400 feet above the approach minimum.",
+"No. Helicopters need only 2 statute miles visibility.",
+"Yes. The forecast ceiling is below 1,000 feet above the airport."
+],
+"c": 2,
+"why": "A helicopter may leave out the alternate only if, at the ETA and for one hour after, the ceiling will be at least 1,000 feet above the airport elevation or 400 feet above the lowest applicable approach minimum, whichever is higher, and the visibility at least 2 statute miles. Here 400 feet above the minimum is only 650 feet, so the 1,000-foot figure governs, and 900 feet does not meet it. The destination must also have an instrument approach for the exception to apply at all.",
+"src": [
+{
+"t": "14 CFR 91.169(b)(2)(ii)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.169"
+}
+]
+},
+{
+"q": "The approach you would fly at your alternate has minimums of 460 feet above the airport and ¾ statute mile. What are the lowest forecast ceiling and visibility at your ETA that let a helicopter pilot list that airport as an alternate?",
+"a": [
+"Ceiling 800 feet and visibility 2 statute miles.",
+"Ceiling 660 feet and visibility 1 statute mile.",
+"Ceiling 660 feet and visibility ¾ statute mile."
+],
+"c": 1,
+"why": "For helicopters, the alternate minimums are a ceiling 200 feet above the minimum for the approach to be flown, and visibility of at least 1 statute mile but never less than that approach's minimum visibility. 460 plus 200 is 660 feet. The approach's ¾ mile is below the 1-mile floor, so 1 mile applies. The 800-foot and 2-mile figures are the standard nonprecision alternate minimums for other aircraft.",
+"src": [
+{
+"t": "14 CFR 91.169(c)(1)(ii)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.169"
+}
+]
+},
+{
+"q": "How long before your estimated departure time does the AIM say to file an IFR flight plan, and why?",
+"a": [
+"At least 30 minutes, to avoid a delay in receiving your departure clearance.",
+"At least 2 hours, because a flight plan takes that long to reach the tower.",
+"At least 5 minutes, because flight plans are processed instantly."
+],
+"c": 0,
+"why": "The AIM asks pilots to file at least 30 minutes before the estimated time of departure so that ATC has the flight plan in hand when you call for your clearance. Filing later risks a delay.",
+"src": [
+{
+"t": "AIM 5-1-6",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html"
+}
+]
+},
+{
+"q": "You land IFR at an airport that has no operating control tower. How is your IFR flight plan closed?",
+"a": [
+"It closes automatically when you land.",
+"The airport manager closes it for you.",
+"You must cancel it yourself with ATC or Flight Service."
+],
+"c": 2,
+"why": "At an airport with an operating control tower, the flight plan is closed automatically on landing. Without an operating tower, the pilot must initiate the cancellation: after landing if Flight Service or ATC can be reached from the ground, or while still airborne if the weather permits and you can still talk to ATC. You may also cancel any time you are in VFR conditions outside Class A airspace.",
+"src": [
+{
+"t": "AIM 5-1-15",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html"
+},
+{
+"t": "14 CFR 91.169(d)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.169"
+}
+]
+},
+{
+"q": "Your IFR clearance from an airport without a tower ends with \"clearance void if not off by 1530.\" At 1530 you are still on the ground. What must you do?",
+"a": [
+"Take off within the next 5 minutes; the clearance is still good.",
+"Advise ATC of your intentions as soon as possible, and no later than 30 minutes after the void time.",
+"Nothing. The flight plan cancels itself."
+],
+"c": 1,
+"why": "If you have not departed by the void time, the clearance is no longer valid. You must tell ATC what you intend to do as soon as possible, within 30 minutes at most. Other IFR traffic for that airport is suspended while ATC waits, and if 30 minutes pass with no word the aircraft is considered overdue.",
+"src": [
+{
+"t": "AIM 5-2-7",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html"
+}
+]
+},
+{
+"q": "Which parts of an ATC clearance does the AIM ask you to read back?",
+"a": [
+"Altitude assignments, vectors and runway assignments.",
+"The transponder code only.",
+"Nothing, unless the controller says \"read back.\""
+],
+"c": 0,
+"why": "Pilots should read back the parts of a clearance that contain altitude assignments, vectors or runway assignments, so both sides can confirm they heard the same thing. Read altitudes, altitude restrictions and vectors back in the same order they were given.",
+"src": [
+{
+"t": "AIM 4-4-7",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+}
+]
+},
+{
+"q": "ATC clears you to \"cruise six thousand.\" What may you do?",
+"a": [
+"Fly at any altitude from the minimum IFR altitude up to 6,000 feet, climbing and descending within that block as you choose.",
+"Hold exactly 6,000 feet until you are cleared for the approach.",
+"Climb above 6,000 feet if you need to stay clear of cloud."
+],
+"c": 0,
+"why": "\"Cruise\" assigns a block of airspace from the minimum IFR altitude up to the altitude named. You may level off anywhere in the block and climb or descend at your discretion. Once you start down and report leaving an altitude, you may not return to it without a new clearance.",
+"src": [
+{
+"t": "AIM 4-4-3",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html"
+}
+]
+},
+{
+"q": "ATC gives you priority during an emergency. What report does the regulation require afterward?",
+"a": [
+"A written report to the FAA within 10 days in every case.",
+"No report is ever required.",
+"A detailed report to the manager of that ATC facility within 48 hours, if ATC requests it."
+],
+"c": 2,
+"why": "A pilot who is given priority by ATC in an emergency must submit a detailed report within 48 hours to the manager of that ATC facility, but only if ATC asks for it. Separately, a pilot who deviates from a clearance in an emergency must notify ATC of the deviation as soon as possible.",
+"src": [
+{
+"t": "14 CFR 91.123(c) and (d)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.123"
+}
+]
+},
+{
+"q": "\"Cleared to Flagstaff airport as filed, climb and maintain 9,000.\" What does \"as filed\" cover?",
+"a": [
+"Only your filed route",
+"Your route and filed altitude",
+"Your route, altitude and time"
+],
+"c": 0,
+"why": "\"Cleared as filed\" covers the route only. ATC states the altitude separately.",
+"src": [
+{
+"t": "AIM 5-2-6",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html"
+}
+]
+},
+{
+"q": "You want to fly the first half of a trip VFR and the second half IFR. How do you file?",
+"a": [
+"Two flight plans, one VFR and one IFR",
+"One composite flight plan",
+"One IFR plan, noting the VFR part in remarks"
+],
+"c": 0,
+"why": "FAA automation can no longer process composite flight plans. File each part separately.",
+"src": [
+{
+"t": "AIM 5-1-9",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html"
+}
+]
+},
+{
+"q": "ATC says \"hold for release.\" What may you do?",
+"a": [
+"Wait on the ground for a release time or more instructions",
+"Take off IFR when the runway is clear",
+"Take off IFR within 10 minutes"
+],
+"c": 0,
+"why": "Hold for release means your clearance is not yet valid for departure.",
+"src": [
+{
+"t": "AIM 5-2-7",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_2.html"
+}
+]
+}
+]
+}

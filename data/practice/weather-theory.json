@@ -1,0 +1,392 @@
+{
+"decks": [
+{
+"t": "Atmosphere and heat",
+"cards": [
+{
+"i": "eb5a6b37",
+"f": "What is dry air made of?",
+"b": "About 78% nitrogen, 21% oxygen and 1% other gases.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 4</a>"
+},
+{
+"i": "1ab3966a",
+"f": "Most water vapor the air can hold?",
+"b": "About 4%.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 4</a>"
+},
+{
+"i": "1d82da49",
+"f": "In which layer does almost all weather happen?",
+"b": "The troposphere.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 4</a>"
+},
+{
+"i": "8a057cb3",
+"f": "What is the tropopause?",
+"b": "The boundary at the top of the troposphere, about 36,000 ft on average.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 4</a>"
+},
+{
+"i": "efde86ab",
+"f": "Standard temperature and pressure at sea level?",
+"b": "15°C (59°F) and 29.92 inches.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 4</a>"
+},
+{
+"i": "a58d97d4",
+"f": "Standard lapse rate?",
+"b": "About 2°C (3.6°F) per 1,000 ft.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 4</a>"
+},
+{
+"i": "8ca421d5",
+"f": "How fast does pressure drop near sea level?",
+"b": "About 1 inch per 1,000 ft.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 8</a>"
+},
+{
+"i": "2873a35d",
+"f": "When is the coldest time of day?",
+"b": "Shortly after sunrise.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 7</a>"
+},
+{
+"i": "869fe12d",
+"f": "What is an inversion?",
+"b": "A layer where temperature rises with height.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 5</a>"
+},
+{
+"i": "6490cc83",
+"f": "Is an inversion stable or unstable?",
+"b": "Stable.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 13</a>"
+},
+{
+"i": "1154daa5",
+"f": "Best conditions for a ground-based inversion?",
+"b": "A clear night with light wind over land.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 5</a>"
+},
+{
+"i": "6ee355f0",
+"f": "Which is denser, dry or moist air?",
+"b": "Dry air.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 8</a>"
+}
+]
+},
+{
+"t": "Wind",
+"cards": [
+{
+"i": "504d30ef",
+"f": "Three forces that act on wind?",
+"b": "Pressure gradient, Coriolis and friction.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 10</a>"
+},
+{
+"i": "3d7ba5c1",
+"f": "Isobars close together mean what?",
+"b": "Strong wind.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 10</a>"
+},
+{
+"i": "d9b729e2",
+"f": "Which way does Coriolis bend the wind in the Northern Hemisphere?",
+"b": "To the right.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 10</a>"
+},
+{
+"i": "71287d3b",
+"f": "Air flow around a low?",
+"b": "In, up and counterclockwise.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 10</a>"
+},
+{
+"i": "a0281dfd",
+"f": "Air flow around a high?",
+"b": "Out, down and clockwise.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 10</a>"
+},
+{
+"i": "5815d661",
+"f": "Why does surface wind cross the isobars?",
+"b": "Friction slows it, which weakens Coriolis.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 10</a>"
+},
+{
+"i": "6b915cd6",
+"f": "Sea breeze: when and which way?",
+"b": "Daytime, from water to land.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 10</a>"
+},
+{
+"i": "9e0cdf95",
+"f": "Mountain breeze: when and which way?",
+"b": "Night, down the slopes.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 10</a>"
+}
+]
+},
+{
+"t": "Moisture and stability",
+"cards": [
+{
+"i": "5b4a23f0",
+"f": "What is dewpoint?",
+"b": "The temperature at which air becomes saturated.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 6</a>"
+},
+{
+"i": "fb12adff",
+"f": "What does a small temperature-dewpoint spread warn of?",
+"b": "Fog or low cloud.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 6</a>"
+},
+{
+"i": "d07b43eb",
+"f": "Relative humidity when the spread is zero?",
+"b": "100%.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 6</a>"
+},
+{
+"i": "5f22d748",
+"f": "What is supercooled water?",
+"b": "Liquid water colder than 0°C.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 20</a>"
+},
+{
+"i": "032a9d33",
+"f": "What happens to heat when water vapor condenses?",
+"b": "It is released into the air.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 6</a>"
+},
+{
+"i": "a697b1de",
+"f": "Dry adiabatic lapse rate?",
+"b": "About 3°C per 1,000 ft.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 12</a>"
+},
+{
+"i": "557121c9",
+"f": "Moist adiabatic lapse rate?",
+"b": "About 1.2 to 3°C per 1,000 ft.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 12</a>"
+},
+{
+"i": "f9291196",
+"f": "Why does rising moist air cool more slowly?",
+"b": "Condensing water gives back heat.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 12</a>"
+},
+{
+"i": "31aa949f",
+"f": "Lifted air is warmer than the air around it. Stable or unstable?",
+"b": "Unstable. It keeps rising.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 13</a>"
+},
+{
+"i": "30138a8a",
+"f": "Signs of stable air?",
+"b": "Layered clouds, steady rain, smooth air, poor visibility.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 13</a>"
+},
+{
+"i": "5c47bfd0",
+"f": "Signs of unstable air?",
+"b": "Heaped clouds, showers, bumps, good visibility.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 13</a>"
+},
+{
+"i": "bc798895",
+"f": "Quick cloud base for heaped clouds?",
+"b": "Spread in °C divided by 2.5, times 1,000 ft above the ground.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 12</a>"
+}
+]
+},
+{
+"t": "Clouds and fog",
+"cards": [
+{
+"i": "d8b98630",
+"f": "What are high clouds made of?",
+"b": "Ice crystals.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 12</a>"
+},
+{
+"i": "3e68cd6e",
+"f": "What does nimbus mean?",
+"b": "Rain-bearing.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 12</a>"
+},
+{
+"i": "c8bed537",
+"f": "Radiation fog needs what?",
+"b": "A clear, calm night, moist air and land.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 18</a>"
+},
+{
+"i": "6b00426e",
+"f": "Advection fog forms how?",
+"b": "Moist air moves over a colder surface.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 18</a>"
+},
+{
+"i": "701d02d3",
+"f": "Upslope fog forms how?",
+"b": "Moist, stable air cools as wind pushes it uphill.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 18</a>"
+},
+{
+"i": "2b7b5881",
+"f": "Fog from rain is most common near which front?",
+"b": "A warm front.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 18</a>"
+},
+{
+"i": "97dadcd4",
+"f": "Steam fog forms how?",
+"b": "Very cold air moves over warmer water.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook Ch. 18</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "Which set of conditions points to stable air?",
+"a": [
+"Towering cumulus, showery precipitation and gusty surface winds.",
+"Thunderstorms building quickly along a cold front.",
+"Stratiform clouds, drizzle or fog, and haze."
+],
+"c": 2,
+"why": "Stable air suppresses vertical motion, so cloud spreads out in layers and what falls from it is light and steady, such as drizzle. Fog and haze also form in stable air. Unstable air enhances vertical motion: a lifted parcel stays warmer than its surroundings and keeps rising, which builds cumuliform cloud, showers and thunderstorms.",
+"src": [
+{
+"t": "Aviation Weather Handbook 13.3 and 13.7, pp. 13-2 and 13-11",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+},
+{
+"t": "Aviation Weather Handbook 18.1.3 and 18.1.5, p. 18-9",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "Which conditions favor radiation fog?",
+"a": [
+"Moist air flowing over a colder surface with winds near 15 knots.",
+"Very cold air moving over much warmer water.",
+"A clear night with light wind and a shallow layer of moist air near the ground, over land."
+],
+"c": 2,
+"why": "Radiation fog forms over land at night, when the ground cools under clear skies and chills a shallow layer of moist air to its dew point. Light wind up to about 5 knots deepens it, and it usually clears after sunrise or before noon. Moist air moving over a colder surface makes advection fog, which deepens as wind increases to about 15 knots. Very cold air over warmer water makes steam fog.",
+"src": [
+{
+"t": "Aviation Weather Handbook 18.1.1.1, pp. 18-2 to 18-7",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "The temperature is 25°C and the dewpoint is 15°C at the surface. About how high are the bases of heaped clouds?",
+"a": [
+"4,000 ft above the ground",
+"10,000 ft above the ground",
+"2,500 ft above the ground"
+],
+"c": 0,
+"why": "The two close by about 2.5°C per 1,000 ft. 10 ÷ 2.5 = 4.",
+"src": [
+{
+"t": "Aviation Weather Handbook Ch. 12",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "Why does wind at the surface blow at a different angle from wind at 3,000 ft?",
+"a": [
+"Friction slows it, which weakens the Coriolis force",
+"The pressure gradient is reversed near the ground",
+"Warm ground repels the wind"
+],
+"c": 0,
+"why": "With less Coriolis force, surface wind crosses the isobars toward lower pressure.",
+"src": [
+{
+"t": "Aviation Weather Handbook Ch. 10",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "The temperature drops 4°C for each 1,000 ft of climb. What does that tell you?",
+"a": [
+"The air is unstable",
+"The air is stable",
+"There is an inversion"
+],
+"c": 0,
+"why": "A drop faster than the dry rate of 3°C per 1,000 ft is absolutely unstable. Expect bumps and building clouds.",
+"src": [
+{
+"t": "Aviation Weather Handbook Ch. 13",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "You stand with your back to the wind in the Northern Hemisphere. Where is the area of low pressure?",
+"a": [
+"To your left",
+"To your right",
+"Behind you"
+],
+"c": 0,
+"why": "Air flows counterclockwise around a low, so with the wind at your back, low pressure is on your left.",
+"src": [
+{
+"t": "Aviation Weather Handbook Ch. 10",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "How does humidity affect helicopter performance?",
+"a": [
+"Humid air is less dense, so performance drops",
+"Humid air is denser, so performance improves",
+"It has no effect"
+],
+"c": 0,
+"why": "Water vapor weighs less than the dry air it replaces.",
+"src": [
+{
+"t": "Aviation Weather Handbook Ch. 8",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+},
+{
+"q": "What usually happens to radiation fog after sunrise?",
+"a": [
+"It thins and clears as the ground warms",
+"It gets thicker all day",
+"It turns into advection fog"
+],
+"c": 0,
+"why": "Radiation fog forms from a cold ground at night, so warming ends it.",
+"src": [
+{
+"t": "Aviation Weather Handbook Ch. 18",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+}
+]
+}

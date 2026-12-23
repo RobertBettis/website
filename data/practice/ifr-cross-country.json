@@ -1,0 +1,284 @@
+{
+"decks": [
+{
+"t": "Planning",
+"cards": [
+{
+"i": "d3fbb4d0",
+"f": "What do you look at first when planning an IFR trip?",
+"b": "The weather, big picture.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 10-2 to 10-3</a>"
+},
+{
+"i": "1294d8f4",
+"f": "What must an IFR pilot know before flight?",
+"b": "All available information: weather, fuel, alternates, runway lengths, performance and known delays.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.103\">14 CFR 91.103</a>"
+},
+{
+"i": "c7f381d2",
+"f": "Why file a preferred route?",
+"b": "You'll get fewer changes and delays.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html\">AIM 5-1-6</a>"
+},
+{
+"i": "8e792c31",
+"f": "Where are preferred routes listed?",
+"b": "In the Chart Supplement.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html\">AIM 5-1-6</a>"
+},
+{
+"i": "ab121c6d",
+"f": "What does TEC stand for?",
+"b": "Tower en route control.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html\">AIM 4-1-19</a>"
+},
+{
+"i": "2ccf8b5f",
+"f": "Normal top altitude for TEC?",
+"b": "10,000 ft.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html\">AIM 4-1-19</a>"
+},
+{
+"i": "b1823729",
+"f": "How do you ask for TEC?",
+"b": "Write TEC in the flight plan remarks.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html\">AIM 4-1-19</a>"
+},
+{
+"i": "b61478e4",
+"f": "Are courses on low altitude charts magnetic or true?",
+"b": "Magnetic.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/\">Chart Users' Guide</a>"
+},
+{
+"i": "47b890e6",
+"f": "Which altitude goes on the flight plan?",
+"b": "Your first requested altitude only.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html\">AIM 5-1-6</a>"
+},
+{
+"i": "32a6a8fb",
+"f": "How early should you file IFR?",
+"b": "At least 30 minutes before departure.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html\">AIM 5-1-6</a>"
+}
+]
+},
+{
+"t": "Fuel and oxygen",
+"cards": [
+{
+"i": "73107209",
+"f": "IFR fuel for a helicopter?",
+"b": "To the destination, then the alternate if needed, then 30 minutes at normal cruise.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.167\">14 CFR 91.167</a>"
+},
+{
+"i": "e4647740",
+"f": "IFR fuel reserve for an airplane?",
+"b": "45 minutes.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.167\">14 CFR 91.167</a>"
+},
+{
+"i": "d15fb15c",
+"f": "In a hold, do you plan fuel by time or distance?",
+"b": "Time.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 10-2 to 10-3</a>"
+},
+{
+"i": "a37b887c",
+"f": "Oxygen from above 12,500 to 14,000 ft?",
+"b": "Crew must use it after 30 minutes there.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.211\">14 CFR 91.211</a>"
+},
+{
+"i": "505c5f4d",
+"f": "Oxygen above 14,000 ft?",
+"b": "Crew must use it the whole time.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.211\">14 CFR 91.211</a>"
+},
+{
+"i": "db87ae5c",
+"f": "Oxygen above 15,000 ft?",
+"b": "Everyone on board must be provided with it.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.211\">14 CFR 91.211</a>"
+},
+{
+"i": "f5b1da2f",
+"f": "Altitudes where the FAA suggests oxygen?",
+"b": "Above 10,000 ft by day and 5,000 ft at night.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html\">AIM 8-1-2</a>"
+}
+]
+},
+{
+"t": "Alternates",
+"cards": [
+{
+"i": "eba7e100",
+"f": "When may a helicopter skip filing an alternate?",
+"b": "The destination has an approach, and from ETA to 1 hour after, the ceiling is at least 1,000 ft (or 400 above minimums, if higher) with 2 miles.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.169\">14 CFR 91.169</a>"
+},
+{
+"i": "1a248e63",
+"f": "Forecast needed to list an airport as a helicopter alternate?",
+"b": "200 ft above the approach minimum and at least 1 mile, never less than the approach visibility.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.169\">14 CFR 91.169</a>"
+},
+{
+"i": "f78e46b6",
+"f": "Alternate has no instrument approach. What must the forecast allow?",
+"b": "Descent from the MEA, approach and landing under basic VFR.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.169\">14 CFR 91.169</a>"
+},
+{
+"i": "96d453f4",
+"f": "Trouble with an alternate very close by?",
+"b": "It often has the same bad weather.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 10-2 to 10-3</a>"
+},
+{
+"i": "002b8c8e",
+"f": "What does A NA mean on a chart?",
+"b": "You can't use that approach to plan an alternate.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dtpp/\">TPP</a>"
+}
+]
+},
+{
+"t": "Briefings",
+"cards": [
+{
+"i": "86c6437d",
+"f": "When do you get an outlook briefing?",
+"b": "6 or more hours before departure.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-5</a>"
+},
+{
+"i": "5ee48baf",
+"f": "When do you get an abbreviated briefing?",
+"b": "To update earlier information or ask about one or two things.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-5</a>"
+},
+{
+"i": "49c628f5",
+"f": "When do you get a standard briefing?",
+"b": "When you want the full picture before a flight.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-5</a>"
+},
+{
+"i": "623e64db",
+"f": "Phone number for Flight Service?",
+"b": "1-800-WX-BRIEF.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-2</a>"
+},
+{
+"i": "f0c066a0",
+"f": "May you fly an R44 in cloud on an IFR flight plan?",
+"b": "No. It is approved for VFR only.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "You plan IFR in a helicopter. It is 1:20 to the destination, then 0:25 to the alternate. How much flying time must your fuel cover?",
+"a": [
+"2 hours 15 minutes",
+"2 hours 30 minutes",
+"1 hour 45 minutes"
+],
+"c": 0,
+"why": "1:20 + 0:25 + 0:30 for a helicopter. An airplane would need 45 minutes at the end.",
+"src": [
+{
+"t": "14 CFR 91.167",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.167"
+}
+]
+},
+{
+"q": "You will leave in 8 hours and want a first look at the weather. Which briefing do you ask for?",
+"a": [
+"Outlook",
+"Standard",
+"Abbreviated"
+],
+"c": 0,
+"why": "An outlook briefing is for departures 6 or more hours away. Follow it with a standard briefing.",
+"src": [
+{
+"t": "AIM 7-1-5",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html"
+}
+]
+},
+{
+"q": "You will fly at 13,500 ft for 20 minutes, unpressurized. Who must use oxygen?",
+"a": [
+"No one",
+"The pilot",
+"Everyone on board"
+],
+"c": 0,
+"why": "Above 12,500 up to 14,000 ft, the crew needs it only for time beyond 30 minutes.",
+"src": [
+{
+"t": "14 CFR 91.211",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.211"
+}
+]
+},
+{
+"q": "How do you request tower en route control?",
+"a": [
+"Write TEC in the flight plan remarks",
+"Squawk 1200",
+"Call Flight Service after takeoff"
+],
+"c": 0,
+"why": "The AIM asks for TEC in the remarks section of the flight plan.",
+"src": [
+{
+"t": "AIM 4-1-19",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html"
+}
+]
+},
+{
+"q": "Your alternate has no instrument approach. What must its forecast allow?",
+"a": [
+"Descent from the MEA, approach and landing under basic VFR",
+"A ceiling of 600 ft and 2 miles",
+"A ceiling of 200 ft above the airport"
+],
+"c": 0,
+"why": "With no approach to fly, you must be able to finish visually from the MEA down.",
+"src": [
+{
+"t": "14 CFR 91.169",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.169"
+}
+]
+},
+{
+"q": "You want 7,000 ft at first, then 9,000 ft later. What do you put in the altitude box?",
+"a": [
+"7,000",
+"9,000",
+"Both"
+],
+"c": 0,
+"why": "File only the first requested altitude. Ask the controller for the change in flight.",
+"src": [
+{
+"t": "AIM 5-1-6",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html"
+}
+]
+}
+]
+}

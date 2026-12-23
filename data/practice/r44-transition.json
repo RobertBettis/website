@@ -1,0 +1,410 @@
+{
+"decks": [
+{
+"t": "SFAR 73",
+"cards": [
+{
+"i": "bad28dda",
+"f": "What is SFAR 73?",
+"b": "A special federal rule for flying Robinson R22 and R44 helicopters.",
+"s": "<a href=\"https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073\">SFAR 73</a>"
+},
+{
+"i": "75f20e90",
+"f": "Five subjects of SFAR 73 ground training?",
+"b": "Energy management, mast bumping, low rotor RPM and rotor stall, low G, and rotor RPM decay.",
+"s": "<a href=\"https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073\">SFAR 73</a>"
+},
+{
+"i": "2b2da330",
+"f": "When must you have the ground training?",
+"b": "Before you manipulate the controls for flight.",
+"s": "<a href=\"https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073\">SFAR 73</a>"
+},
+{
+"i": "36c206e3",
+"f": "Hours needed to be PIC of an R44 without the endorsement?",
+"b": "200 in helicopters, with 50 in the R44. Up to 25 of the 50 may be in the R22.",
+"s": "<a href=\"https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073\">SFAR 73</a>"
+},
+{
+"i": "6f25984a",
+"f": "Fewer hours than that. What training makes you PIC?",
+"b": "10 hours of dual in Robinsons, at least 5 in the R44, plus an endorsement.",
+"s": "<a href=\"https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073\">SFAR 73</a>"
+},
+{
+"i": "31f3f504",
+"f": "How often do you need an R44 flight review if you don't have the 200 and 50 hours?",
+"b": "Every 12 calendar months.",
+"s": "<a href=\"https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073\">SFAR 73</a>"
+},
+{
+"i": "845f2e45",
+"f": "Dual needed before a student solos an R44?",
+"b": "20 hours in the R44.",
+"s": "<a href=\"https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073\">SFAR 73</a>"
+},
+{
+"i": "fcf0e0ab",
+"f": "Does an R22 flight review count for the R44?",
+"b": "No.",
+"s": "<a href=\"https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073\">SFAR 73</a>"
+},
+{
+"i": "2f74d17e",
+"f": "Three takeoffs and landings to carry passengers in an R44: in what?",
+"b": "An R44, within the last 90 days.",
+"s": "<a href=\"https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073\">SFAR 73</a>; <a href=\"https://www.law.cornell.edu/cfr/text/14/61.57\">14 CFR 61.57</a>"
+},
+{
+"i": "6ffbbdcc",
+"f": "When does SFAR 73 expire?",
+"b": "August 22, 2029, unless it is changed.",
+"s": "<a href=\"https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073\">SFAR 73</a>"
+}
+]
+},
+{
+"t": "Limits (R44 II)",
+"cards": [
+{
+"i": "4721590d",
+"f": "Vne at 2,200 lb or less?",
+"b": "130 KIAS.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "fc04e7bd",
+"f": "Vne above 2,200 lb?",
+"b": "120 KIAS.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "f8fe1f0f",
+"f": "Vne in autorotation?",
+"b": "100 KIAS.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "bffb0410",
+"f": "Top speed with a door off?",
+"b": "100 KIAS.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "7e037cc4",
+"f": "Top speed above maximum continuous power?",
+"b": "100 KIAS.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "897a67d7",
+"f": "Rotor RPM limits, power on?",
+"b": "101% to 102%.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "f08c2abc",
+"f": "Rotor RPM limits, power off?",
+"b": "90% to 108%.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "3d403f2d",
+"f": "Maximum gross weight?",
+"b": "2,500 lb.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "64ff2744",
+"f": "Minimum gross weight?",
+"b": "1,600 lb.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "1bd2016b",
+"f": "Most weight in one seat, with its baggage?",
+"b": "300 lb.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "fb0895b3",
+"f": "Cylinder head temperature limit?",
+"b": "500°F.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "9432cef3",
+"f": "Oil temperature limit?",
+"b": "245°F.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "7d50c0be",
+"f": "Oil pressure in flight?",
+"b": "55 to 95 psi.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "735bf0ff",
+"f": "Least oil for takeoff?",
+"b": "7 quarts.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "06ad4524",
+"f": "Highest density altitude?",
+"b": "14,000 ft.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "6e89ad7a",
+"f": "Why is it limited to 9,000 ft above the ground?",
+"b": "So you can land within 5 minutes if there is a fire.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "4e458e16",
+"f": "What kinds of flight is the R44 approved for?",
+"b": "VFR, day and night.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "1dccc368",
+"f": "Five items that must work before flight?",
+"b": "Alternator, governor, low RPM warning, outside air temperature gauge and hydraulics.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+}
+]
+},
+{
+"t": "Speeds to fly",
+"cards": [
+{
+"i": "2d770b9a",
+"f": "Best rate of climb (Vy)?",
+"b": "55 KIAS.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_4.pdf\">R44 II POH Section 4</a>"
+},
+{
+"i": "4a0f73ce",
+"f": "Takeoff, climb and approach speed?",
+"b": "60 KIAS.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_4.pdf\">R44 II POH Section 4</a>"
+},
+{
+"i": "8c41a956",
+"f": "Best range speed?",
+"b": "100 KIAS.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_4.pdf\">R44 II POH Section 4</a>"
+},
+{
+"i": "6a1b5d62",
+"f": "Autorotation speed?",
+"b": "60 to 70 KIAS.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_4.pdf\">R44 II POH Section 4</a>"
+},
+{
+"i": "cfab1b22",
+"f": "Farthest glide?",
+"b": "90 KIAS and 90% RPM.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_3.pdf\">R44 II POH Section 3</a>"
+},
+{
+"i": "357d714b",
+"f": "Slowest descent?",
+"b": "55 KIAS and 90% RPM.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_3.pdf\">R44 II POH Section 3</a>"
+}
+]
+},
+{
+"t": "Systems",
+"cards": [
+{
+"i": "95c7ac46",
+"f": "What does IO-540 mean?",
+"b": "Injected, opposed cylinders, about 540 cubic inches.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_1.pdf\">R44 II POH Section 1</a>"
+},
+{
+"i": "e1004446",
+"f": "R44 II power: continuous and five-minute?",
+"b": "205 and 245 horsepower.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_1.pdf\">R44 II POH Section 1</a>"
+},
+{
+"i": "e7fe8929",
+"f": "Main rotor diameter?",
+"b": "33 ft.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_1.pdf\">R44 II POH Section 1</a>"
+},
+{
+"i": "f1dd71ec",
+"f": "How many fuel pumps are there?",
+"b": "Two: engine-driven and electric.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_7.pdf\">R44 II POH Section 7</a>"
+},
+{
+"i": "f9c5abb7",
+"f": "Will the engine run on one fuel pump?",
+"b": "Yes, normally.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_7.pdf\">R44 II POH Section 7</a>"
+},
+{
+"i": "8073238c",
+"f": "May you lean the mixture in flight?",
+"b": "No. Keep it full rich.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_4.pdf\">R44 II POH Section 4</a>"
+},
+{
+"i": "f5e67fd5",
+"f": "What drives the hydraulic pump?",
+"b": "The main gearbox.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_7.pdf\">R44 II POH Section 7</a>"
+},
+{
+"i": "b434f939",
+"f": "Are the pedals hydraulically boosted?",
+"b": "No. Only the cyclic and collective.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_7.pdf\">R44 II POH Section 7</a>"
+},
+{
+"i": "ae2bde62",
+"f": "The electrics fail. Do you lose hydraulics?",
+"b": "No. Power is needed to turn them off, not to keep them on.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_7.pdf\">R44 II POH Section 7</a>"
+},
+{
+"i": "c534a730",
+"f": "Electrical system voltage?",
+"b": "28 volts DC.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_7.pdf\">R44 II POH Section 7</a>"
+},
+{
+"i": "ad076565",
+"f": "Which position should the ELT switch be in for flight?",
+"b": "AUTO/ARMED.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_7.pdf\">R44 II POH Section 7</a>"
+},
+{
+"i": "6d8747ae",
+"f": "When does the LOW RPM horn sound?",
+"b": "Below 97% rotor RPM.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_7.pdf\">R44 II POH Section 7</a>"
+},
+{
+"i": "a3dce581",
+"f": "CLUTCH light flickers or stays on for more than 10 seconds in flight. What do you do?",
+"b": "Pull the clutch breaker and land as soon as practical.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_3.pdf\">R44 II POH Section 3</a>"
+},
+{
+"i": "22df46e4",
+"f": "LOW FUEL light: about how long is left?",
+"b": "About 3 gallons, or 10 minutes at cruise.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_3.pdf\">R44 II POH Section 3</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "A pilot has 150 helicopter hours, with 30 in the R44 and 100 in the R22. Under SFAR 73, what lets this pilot act as PIC of an R44?",
+"a": [
+"At least 10 hours of Robinson dual with 5 in the R44, and an instructor's endorsement",
+"Nothing more, because the Robinson time is over 50 hours",
+"A flight review in the R22"
+],
+"c": 0,
+"why": "The pilot has fewer than 200 helicopter hours, so the experience path is closed. The training and endorsement path is open.",
+"src": [
+{
+"t": "SFAR 73",
+"u": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073"
+}
+]
+},
+{
+"q": "The electrical system fails completely in an R44 II. What happens to the hydraulic controls?",
+"a": [
+"They keep working",
+"They stop at once",
+"They work until the battery is flat"
+],
+"c": 0,
+"why": "The pump is driven by the main gearbox, and electricity is needed only to switch the system off.",
+"src": [
+{
+"t": "R44 II POH Section 7",
+"u": "https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_7.pdf"
+}
+]
+},
+{
+"q": "At what rotor speed does the R44 II low RPM horn sound?",
+"a": [
+"Below 97%",
+"Below 101%",
+"Below 90%"
+],
+"c": 0,
+"why": "Power-on operation is 101% to 102%, and the horn and light come on below 97%. 90% is the power-off minimum.",
+"src": [
+{
+"t": "R44 II POH Section 7",
+"u": "https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_7.pdf"
+}
+]
+},
+{
+"q": "You are gliding at 90 knots and 90% rotor RPM to stretch an autorotation. What must you do by 500 ft above the ground?",
+"a": [
+"Bring rotor RPM back to at least 97%",
+"Slow to 55 knots",
+"Raise the collective to 90% RPM"
+],
+"c": 0,
+"why": "The low-RPM glide gives distance, but you need the energy of normal RPM for the landing.",
+"src": [
+{
+"t": "R44 II POH Section 3",
+"u": "https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_3.pdf"
+}
+]
+},
+{
+"q": "An R44 is equipped with every instrument that 14 CFR 91.205 lists for IFR. May you fly it in cloud?",
+"a": [
+"No, its manual approves VFR only",
+"Yes, with an instrument rating",
+"Yes, with an instructor"
+],
+"c": 0,
+"why": "The equipment list is not enough. The kinds of operation in the flight manual limit the R44 to VFR day and night.",
+"src": [
+{
+"t": "R44 II POH Section 2",
+"u": "https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf"
+}
+]
+},
+{
+"q": "You feel light in your seat and the R44 starts to roll right in forward flight. What comes first?",
+"a": [
+"Gentle aft cyclic to load the rotor",
+"Left cyclic to stop the roll",
+"Full collective"
+],
+"c": 0,
+"why": "Reload the rotor first. Sideways cyclic with an unloaded rotor can lead to mast bumping.",
+"src": [
+{
+"t": "SFAR 73",
+"u": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/appendix-Special%20Federal%20Aviation%20Regulation%20No.%2073"
+}
+]
+}
+]
+}

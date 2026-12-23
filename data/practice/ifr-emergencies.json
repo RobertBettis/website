@@ -1,0 +1,402 @@
+{
+"decks": [
+{
+"t": "Calls and codes",
+"cards": [
+{
+"i": "e62cb626",
+"f": "Order of priorities in any emergency?",
+"b": "Aviate, navigate, communicate.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 8-16 to 8-17</a>"
+},
+{
+"i": "d0327895",
+"f": "What is distress?",
+"b": "Serious or immediate danger that needs help now. Say MAYDAY.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_1.html\">AIM 6-1-2</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html\">AIM 6-3-1</a>"
+},
+{
+"i": "12bbb3b7",
+"f": "What is urgency?",
+"b": "Concern about safety that needs help soon, but not this instant. Say PAN-PAN.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_1.html\">AIM 6-1-2</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html\">AIM 6-3-1</a>"
+},
+{
+"i": "6ffc7051",
+"f": "How many times do you say MAYDAY or PAN-PAN?",
+"b": "Three.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html\">AIM 6-3-1</a>"
+},
+{
+"i": "0c932b2b",
+"f": "Civil emergency frequency?",
+"b": "121.5 MHz.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html\">AIM 6-3-1</a>"
+},
+{
+"i": "8cd69d4f",
+"f": "Which frequency do you try first?",
+"b": "The one you are already using.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html\">AIM 6-3-1</a>"
+},
+{
+"i": "c3ce00ea",
+"f": "Code for an emergency?",
+"b": "7700.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html\">AIM 6-3-1</a>"
+},
+{
+"i": "7cf7b745",
+"f": "Code for a radio failure?",
+"b": "7600.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_4.html\">AIM 6-4-2</a>"
+},
+{
+"i": "e30a91e5",
+"f": "Code for a hijack?",
+"b": "7500.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html\">AIM 6-3-4</a>"
+},
+{
+"i": "6afd54e4",
+"f": "May you break a rule in an emergency?",
+"b": "Yes, as far as needed to meet it.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.3\">14 CFR 91.3</a>"
+},
+{
+"i": "df43f087",
+"f": "When must you send the FAA a written report after breaking a rule?",
+"b": "If they ask for it.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.3\">14 CFR 91.3</a>"
+}
+]
+},
+{
+"t": "Lost communications",
+"cards": [
+{
+"i": "e01a5c5d",
+"f": "Radios fail and you are in VFR conditions. What do you do?",
+"b": "Stay VFR and land as soon as practicable.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.185\">14 CFR 91.185</a>"
+},
+{
+"i": "ca0c1904",
+"f": "Lost comms in cloud: route order?",
+"b": "Assigned, vectored, expected, filed.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.185\">14 CFR 91.185</a>"
+},
+{
+"i": "aaf96e81",
+"f": "Lost comms while being vectored: where do you go?",
+"b": "Straight to the fix, route or airway named in the vector clearance.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.185\">14 CFR 91.185</a>"
+},
+{
+"i": "f5d7fbbe",
+"f": "Lost comms in cloud: which altitude?",
+"b": "The highest of the minimum IFR altitude, the expected altitude and the last assigned altitude.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.185\">14 CFR 91.185</a>"
+},
+{
+"i": "ec204178",
+"f": "Do you use the lost-comms altitude rule once, or for each section?",
+"b": "For each section of the route.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.185\">14 CFR 91.185</a>"
+},
+{
+"i": "213c4deb",
+"f": "You were told to expect 9,000 ten minutes after departure. Radios fail at six minutes. When do you climb?",
+"b": "At ten minutes.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_4.html\">AIM 6-4-1</a>"
+},
+{
+"i": "1c57df92",
+"f": "Your limit is an approach fix and you have an EFC. When do you start down?",
+"b": "As close as possible to the EFC time.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.185\">14 CFR 91.185</a>"
+},
+{
+"i": "6610d0ae",
+"f": "Your limit is an approach fix with no EFC. When do you start down?",
+"b": "As close as possible to your ETA from the flight plan.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.185\">14 CFR 91.185</a>"
+},
+{
+"i": "019a272c",
+"f": "Your limit is not an approach fix and you have no EFC. What do you do there?",
+"b": "Leave it on arrival and go to a fix where an approach begins.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.185\">14 CFR 91.185</a>"
+},
+{
+"i": "05388a79",
+"f": "Which equipment failures must you report under IFR?",
+"b": "Navigation, approach and communication equipment.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.187\">14 CFR 91.187</a>"
+},
+{
+"i": "5765761c",
+"f": "Four things in a malfunction report?",
+"b": "Who you are, what failed, how much it affects you, and what help you want.",
+"s": "<a href=\"https://www.law.cornell.edu/cfr/text/14/91.187\">14 CFR 91.187</a>"
+}
+]
+},
+{
+"t": "Failures in the R44",
+"cards": [
+{
+"i": "30df92ae",
+"f": "R44 II ALT light: what first?",
+"b": "Turn off electrical equipment you don't need.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_3.pdf\">R44 II POH Section 3</a>"
+},
+{
+"i": "fe3a23de",
+"f": "R44 II ALT light: how do you reset the alternator?",
+"b": "ALT switch off, then on after one second.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_3.pdf\">R44 II POH Section 3</a>"
+},
+{
+"i": "1e940bce",
+"f": "ALT light stays on after the reset. What then?",
+"b": "Land as soon as practical.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_3.pdf\">R44 II POH Section 3</a>"
+},
+{
+"i": "55eff6da",
+"f": "Name three flight instruments that need no electricity.",
+"b": "Airspeed indicator, altimeter and vertical speed indicator. The magnetic compass works too.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 5-2 to 5-3</a>"
+},
+{
+"i": "4f90d7ac",
+"f": "All electrical power is lost. What happens to R44 hydraulics?",
+"b": "They stay on. You need power to switch them off.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_7.pdf\">R44 II POH Section 7</a>"
+},
+{
+"i": "083ee6d8",
+"f": "How long might the battery last after an alternator failure?",
+"b": "About 30 to 40 minutes at best.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 11-5</a>"
+},
+{
+"i": "76878b6e",
+"f": "First action after an engine failure?",
+"b": "Lower the collective.",
+"s": "<a href=\"https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_3.pdf\">R44 II POH Section 3</a>"
+},
+{
+"i": "3c819a94",
+"f": "Main pitch instrument in an autorotation on instruments?",
+"b": "The airspeed indicator.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-17</a>"
+},
+{
+"i": "eabdba65",
+"f": "Steepest turn in an autorotation on instruments?",
+"b": "Standard rate.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 8-17</a>"
+}
+]
+},
+{
+"t": "Weather and radar help",
+"cards": [
+{
+"i": "03bb3f83",
+"f": "What two things does ice need?",
+"b": "Visible moisture and a temperature near or below freezing.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 11-2</a>"
+},
+{
+"i": "3093dd5f",
+"f": "Two ways out of ice?",
+"b": "Leave the moisture or find air above freezing.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 11-2</a>"
+},
+{
+"i": "bf12e531",
+"f": "May an R44 fly in known icing?",
+"b": "No. It is prohibited.",
+"s": "<a href=\"https://robinsonstrapistorprod.blob.core.windows.net/uploads/assets/r44ii_poh_2_4c17ab4577.pdf\">R44 II POH Section 2</a>"
+},
+{
+"i": "f2fc0d48",
+"f": "You are inside a thunderstorm. Turn back?",
+"b": "No. Go straight through.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 11-2</a>; <a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-27</a>"
+},
+{
+"i": "5d740131",
+"f": "No-gyro approach: turn rate before final?",
+"b": "Standard rate.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-11</a>"
+},
+{
+"i": "cdad48a6",
+"f": "No-gyro approach: turn rate on final?",
+"b": "Half standard rate.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-11</a>"
+},
+{
+"i": "a7ba7716",
+"f": "What does a PAR give that an ASR does not?",
+"b": "Glidepath guidance.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html\">AIM 5-4-11</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "You lose two-way radio communications in IFR conditions. Your last assigned altitude was 7,000 feet. ATC had told you to expect 9,000 feet ten minutes after departure, and that time has passed. The MEA for the segment you are on is 8,000 feet. What altitude do you fly on this segment?",
+"a": [
+"7,000 feet.",
+"8,000 feet.",
+"9,000 feet."
+],
+"c": 2,
+"why": "For each route segment, fly the highest of three altitudes: the one in your last clearance, the minimum IFR altitude for the segment, and the one ATC told you to expect in a further clearance. Here those are 7,000, 8,000 and 9,000 feet, so you fly 9,000.",
+"src": [
+{
+"t": "14 CFR 91.185(c)(2)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.185"
+}
+]
+},
+{
+"q": "Your radios fail on an IFR flight, and a few minutes later you break out into VFR conditions. What does the regulation require?",
+"a": [
+"Continue to the destination on the filed route and fly the full approach.",
+"Continue the flight under VFR and land as soon as practicable.",
+"Climb back into cloud so that ATC can predict your route."
+],
+"c": 1,
+"why": "If the failure occurs in VFR conditions, or you reach VFR conditions afterward, you continue under VFR and land as soon as practicable. The AIM adds that \"practicable\" does not mean \"as soon as possible\": you keep your judgment and need not land at an airport unsuitable for your aircraft, or minutes short of your destination. Set the transponder to 7600.",
+"src": [
+{
+"t": "14 CFR 91.185(b)",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.185"
+},
+{
+"t": "AIM 6-4-1 and 6-4-2",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_4.html"
+}
+]
+},
+{
+"q": "You are in cloud at an assigned 7,000 ft. ATC had told you to expect 8,000. The MEA ahead is 10,000 ft. Your radios fail. What altitude do you fly on that section?",
+"a": [
+"10,000 ft",
+"8,000 ft",
+"7,000 ft"
+],
+"c": 0,
+"why": "Fly the highest of the minimum, expected and assigned altitudes for each section.",
+"src": [
+{
+"t": "14 CFR 91.185",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.185"
+}
+]
+},
+{
+"q": "You are being vectored to an airway when your radios fail in cloud. Which way do you go?",
+"a": [
+"Directly to the airway named in the vector clearance",
+"Back to your last fix",
+"Straight ahead on your last heading until landing"
+],
+"c": 0,
+"why": "When vectored, go directly to the fix, route or airway in the vector clearance.",
+"src": [
+{
+"t": "14 CFR 91.185",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.185"
+}
+]
+},
+{
+"q": "Radios fail in cloud. Your clearance limit is a fix where no approach begins, and you have an EFC of 1510. You reach it at 1500. What do you do?",
+"a": [
+"Hold until 1510, then go to a fix where an approach begins",
+"Leave at once for the airport",
+"Hold until your flight plan ETA, then land"
+],
+"c": 0,
+"why": "Leave a limit like this at the EFC time. Then start your descent from the approach fix as close as you can to your ETA.",
+"src": [
+{
+"t": "14 CFR 91.185",
+"u": "https://www.law.cornell.edu/cfr/text/14/91.185"
+}
+]
+},
+{
+"q": "During a no-gyro approach you have been turned onto final. What turn rate do you use?",
+"a": [
+"Half standard rate",
+"Standard rate",
+"Twice standard rate"
+],
+"c": 0,
+"why": "Turns are at standard rate until final, then at half standard rate.",
+"src": [
+{
+"t": "AIM 5-4-11",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_4.html"
+}
+]
+},
+{
+"q": "The ALT light comes on in an R44 II and stays on after you reset the alternator. What does the manual say?",
+"a": [
+"Land as soon as practical",
+"Continue to the destination on the battery",
+"Shut down the engine and autorotate"
+],
+"c": 0,
+"why": "Turn off what you don't need, reset the alternator once, and if the light stays on, land as soon as practical.",
+"src": [
+{
+"t": "R44 II POH Section 3",
+"u": "https://robinsonheli.com/wp-content/uploads/2022/01/r44ii_poh_3.pdf"
+}
+]
+},
+{
+"q": "You are talking to Center when your engine starts to run rough. What code do you set?",
+"a": [
+"Keep your assigned code unless ATC tells you to change it",
+"7700 at once",
+"7600"
+],
+"c": 0,
+"why": "7700 is for getting attention when you aren't in contact. If ATC is already helping you, stay on the code they gave you.",
+"src": [
+{
+"t": "AIM 6-3-1",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html"
+}
+]
+},
+{
+"q": "You fly into freezing rain in a helicopter. What does it tell you?",
+"a": [
+"There is air above freezing higher up",
+"There is no warm air at any altitude",
+"The temperature at the ground is above freezing"
+],
+"c": 0,
+"why": "Freezing rain falls from a warm layer and freezes near the cold surface.",
+"src": [
+{
+"t": "Aviation Weather Handbook 14.4",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+}
+]
+}

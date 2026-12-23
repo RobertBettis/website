@@ -1,0 +1,377 @@
+{
+"decks": [
+{
+"t": "METAR",
+"cards": [
+{
+"i": "d6fab777",
+"f": "What is a METAR?",
+"b": "The routine hourly weather report from an airport.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
+},
+{
+"i": "c24d6713",
+"f": "What is a SPECI?",
+"b": "An unscheduled report sent when the weather changes in an important way.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
+},
+{
+"i": "90a37c54",
+"f": "METAR wind: true or magnetic?",
+"b": "True.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
+},
+{
+"i": "a630ef85",
+"f": "Tower or ATIS wind: true or magnetic?",
+"b": "Magnetic.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html\">AIM 4-1-13</a>"
+},
+{
+"i": "3bd1b4c6",
+"f": "What does 22012G20KT mean?",
+"b": "From 220° true at 12 knots, gusting to 20.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
+},
+{
+"i": "eeeed8a5",
+"f": "What does VRB03KT mean?",
+"b": "Variable direction at 3 knots.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
+},
+{
+"i": "09bc3e28",
+"f": "What does 00000KT mean?",
+"b": "Calm.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
+},
+{
+"i": "6df360b8",
+"f": "What does 10SM mean?",
+"b": "Visibility of 10 statute miles or more.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
+},
+{
+"i": "a246415a",
+"f": "Which sky codes are ceilings?",
+"b": "Broken (BKN) and overcast (OVC).",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-29</a>"
+},
+{
+"i": "c561bf1a",
+"f": "How much sky does BKN cover?",
+"b": "5 to 7 eighths.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
+},
+{
+"i": "1d945a9d",
+"f": "How much sky does SCT cover?",
+"b": "3 to 4 eighths.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
+},
+{
+"i": "c2ed81b1",
+"f": "What does BKN025 mean?",
+"b": "Broken cloud at 2,500 ft above the ground.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
+},
+{
+"i": "5f18fd4c",
+"f": "What does 08/M06 mean?",
+"b": "Temperature 8°C, dewpoint −6°C.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
+},
+{
+"i": "d0f86541",
+"f": "What does A3012 mean?",
+"b": "Altimeter setting 30.12 inches.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
+},
+{
+"i": "25d7bbd3",
+"f": "What does -SHRA mean?",
+"b": "Light rain showers.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-29</a>"
+},
+{
+"i": "31455f9d",
+"f": "What does BR mean?",
+"b": "Mist.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-29</a>"
+},
+{
+"i": "20fc0e5f",
+"f": "What does FZFG mean?",
+"b": "Freezing fog.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-29</a>"
+},
+{
+"i": "a2b32852",
+"f": "What does AO2 mean?",
+"b": "An automated station that can tell rain from snow.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
+},
+{
+"i": "b7317fae",
+"f": "PK WND 08030/2052?",
+"b": "Peak wind from 080° at 30 knots, at 2052Z.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
+}
+]
+},
+{
+"t": "Flight categories",
+"cards": [
+{
+"i": "d9f3d320",
+"f": "VFR category?",
+"b": "Ceiling above 3,000 ft and visibility above 5 miles.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-7</a>"
+},
+{
+"i": "4f6e4a1f",
+"f": "MVFR category?",
+"b": "Ceiling 1,000 to 3,000 ft, or visibility 3 to 5 miles.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-7</a>"
+},
+{
+"i": "0815273c",
+"f": "IFR category?",
+"b": "Ceiling 500 to below 1,000 ft, or visibility 1 to below 3 miles.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-7</a>"
+},
+{
+"i": "9c52ffd3",
+"f": "LIFR category?",
+"b": "Ceiling below 500 ft, or visibility below 1 mile.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-7</a>"
+}
+]
+},
+{
+"t": "Pilot reports",
+"cards": [
+{
+"i": "6b193a46",
+"f": "UA and UUA?",
+"b": "Routine and urgent pilot reports.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-18</a>"
+},
+{
+"i": "ae1291a2",
+"f": "What must every PIREP include?",
+"b": "Location, time, altitude, aircraft type and at least one weather item.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.5</a>"
+},
+{
+"i": "3afa0b52",
+"f": "How do you report wind shear?",
+"b": "The airspeed gained or lost, and the altitude.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-22</a>"
+},
+{
+"i": "da9cee1e",
+"f": "What two words do you avoid in a wind shear report?",
+"b": "Positive and negative.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-22</a>"
+}
+]
+},
+{
+"t": "Radar, satellite, charts",
+"cards": [
+{
+"i": "61f90df8",
+"f": "What can't weather radar see?",
+"b": "Cloud, fog and turbulence.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-12</a>"
+},
+{
+"i": "ff14d9fd",
+"f": "What dBZ range is light?",
+"b": "Below 26.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-12</a>"
+},
+{
+"i": "6931b84b",
+"f": "What dBZ is extreme?",
+"b": "Above 50.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-12</a>"
+},
+{
+"i": "8f5e0548",
+"f": "Composite reflectivity shows what?",
+"b": "The strongest echo at any height.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.6</a>"
+},
+{
+"i": "a86752b9",
+"f": "Base reflectivity shows what?",
+"b": "The lowest radar slice.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.6</a>"
+},
+{
+"i": "a67dfbe8",
+"f": "How old can cockpit NEXRAD be?",
+"b": "15 to 20 minutes.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html\">AIM 7-1-27</a>"
+},
+{
+"i": "b2d584c0",
+"f": "Which satellite picture works only by day?",
+"b": "Visible.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.7</a>"
+},
+{
+"i": "dd24a5cf",
+"f": "Bright white on infrared means what?",
+"b": "Cold, high cloud tops.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.7</a>"
+},
+{
+"i": "33b6402f",
+"f": "How often is the surface analysis chart issued?",
+"b": "Every 3 hours.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 25.2</a>"
+},
+{
+"i": "6c22b21f",
+"f": "The 500 mb chart is about how high?",
+"b": "18,000 ft.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 25.3</a>"
+},
+{
+"i": "4c69a178",
+"f": "What does the freezing level graphic show?",
+"b": "The lowest altitude where the air reaches 0°C.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 25.4</a>"
+},
+{
+"i": "cf0c1b24",
+"f": "Is HIWAS still broadcast?",
+"b": "No. It ended in January 2020.",
+"s": "<a href=\"https://www.faa.gov/documentLibrary/media/Notice/N_JO_7110.769_Hazardous_Inflight_Weather_Advisory_Service_-_HIWAS.pdf\">HIWAS notice</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "Decode the wind, temperature and dew point in this report.",
+"a": [
+"Wind from 220° magnetic at 12 knots gusting to 20; temperature 8°F, dew point −6°F.",
+"Wind from 220° true at 12 knots gusting to 20; temperature 8°C, dew point −6°C.",
+"Wind from 220° true at 12 knots gusting to 20; temperature 8°C, dew point 6°C."
+],
+"c": 1,
+"why": "In a METAR the wind direction is given in three digits relative to true north, followed by the speed, and G marks a gust. Temperature and dew point are in whole degrees Celsius. An M in front of a value means below zero, so M06 is −6°C.",
+"src": [
+{
+"t": "Aviation Weather Handbook 24.4, pp. 24-11 to 24-19",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+},
+{
+"t": "AIM 7-1-28",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html"
+}
+],
+"pre": "METAR KPRC 121853Z 22012G20KT 10SM FEW080 SCT120 08/M06 A3012"
+},
+{
+"q": "A METAR says \"SCT015 BKN030 OVC050\". What is the ceiling?",
+"a": [
+"3,000 ft above the ground",
+"1,500 ft above the ground",
+"5,000 ft above sea level"
+],
+"c": 0,
+"why": "The ceiling is the lowest broken or overcast layer. Scattered isn't a ceiling.",
+"src": [
+{
+"t": "AIM 7-1-29",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html"
+}
+]
+},
+{
+"q": "The ceiling is 2,500 ft and visibility is 2 miles. Which flight category is it?",
+"a": [
+"IFR",
+"MVFR",
+"LIFR"
+],
+"c": 0,
+"why": "Use the worse of the two. 2 miles is in the IFR range of 1 to below 3.",
+"src": [
+{
+"t": "AIM 7-1-7",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html"
+}
+]
+},
+{
+"q": "Your cockpit weather screen shows a clear gap between two storms. Why shouldn't you fly through it?",
+"a": [
+"The picture may be 15 to 20 minutes old",
+"The screen shows only light rain",
+"Radar can't see rain"
+],
+"c": 0,
+"why": "Storms move and grow quickly. Data-linked radar is for planning a wide route around them.",
+"src": [
+{
+"t": "AIM 7-1-27",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html"
+}
+]
+},
+{
+"q": "Which report gives you direct word of icing at your altitude?",
+"a": [
+"A pilot report",
+"A METAR",
+"A satellite picture"
+],
+"c": 0,
+"why": "Only a pilot who is there can report ice in flight.",
+"src": [
+{
+"t": "AIM 7-1-18",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html"
+}
+]
+},
+{
+"q": "You lost 15 knots at 400 ft on final. How should you report it?",
+"a": [
+"\"Loss of 15 knots at 400 feet\"",
+"\"Negative wind shear on final\"",
+"\"Severe turbulence on final\""
+],
+"c": 0,
+"why": "Give the airspeed change and altitude, and avoid \"positive\" and \"negative\".",
+"src": [
+{
+"t": "AIM 7-1-22",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html"
+}
+]
+},
+{
+"q": "On an infrared satellite picture, the whitest areas are what?",
+"a": [
+"The coldest, highest cloud tops",
+"The lowest clouds",
+"Areas with no cloud"
+],
+"c": 0,
+"why": "Infrared shows temperature. Cold tops are high tops.",
+"src": [
+{
+"t": "Aviation Weather Handbook 24.7",
+"u": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+}
+]
+}
+]
+}

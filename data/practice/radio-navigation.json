@@ -1,0 +1,376 @@
+{
+"decks": [
+{
+"t": "VOR",
+"cards": [
+{
+"i": "59c5536f",
+"f": "What does VOR stand for?",
+"b": "Very high frequency omnidirectional range.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-3</a>"
+},
+{
+"i": "71dda3ee",
+"f": "VOR frequency range?",
+"b": "108.0 to 117.95 MHz.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-3</a>"
+},
+{
+"i": "cc5e9e67",
+"f": "What is a VOR lined up with?",
+"b": "Magnetic north.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-8</a>"
+},
+{
+"i": "80ee210f",
+"f": "How do you know a VOR is reliable?",
+"b": "You hear its correct Morse code and see no warning flag.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-3</a>"
+},
+{
+"i": "ca21a743",
+"f": "No Morse code from a VOR. What does it mean?",
+"b": "It may be out for maintenance. Don't use it.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-11</a>"
+},
+{
+"i": "7c24aa6a",
+"f": "How many degrees is one dot on a VOR?",
+"b": "2°.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-11</a>"
+},
+{
+"i": "4df75760",
+"f": "What is the cone of confusion?",
+"b": "The space above a VOR where the needle and flag wander.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-11</a>"
+},
+{
+"i": "933befa0",
+"f": "When have you passed the station?",
+"b": "When the flag makes its first complete change from TO to FROM.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH pp. 9-14 to 9-16</a>"
+},
+{
+"i": "f422392e",
+"f": "Does the TO/FROM flag show which way you're heading?",
+"b": "No. Only where the selected course would take you.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-11</a>"
+},
+{
+"i": "c3b7416b",
+"f": "How far does a low (L) VOR reach?",
+"b": "40 NM, from 1,000 to 18,000 ft above it.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-8</a>"
+},
+{
+"i": "f64b33ee",
+"f": "How far does a terminal (T) VOR reach?",
+"b": "25 NM, from 1,000 to 12,000 ft above it.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-8</a>"
+},
+{
+"i": "c9b862bb",
+"f": "How far does a high (H) VOR reach at 20,000 ft above it?",
+"b": "130 NM.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-8</a>"
+},
+{
+"i": "8237f7ec",
+"f": "How far does a VL VOR reach at 8,000 ft above it?",
+"b": "70 NM.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-8</a>"
+},
+{
+"i": "9285df81",
+"f": "Where do you look up a VOR's class?",
+"b": "The Chart Supplement.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-8</a>"
+}
+]
+},
+{
+"t": "DME and NDB",
+"cards": [
+{
+"i": "caf57a64",
+"f": "What does DME measure?",
+"b": "The time a radio pulse takes to go out and come back, turned into miles.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-7</a>"
+},
+{
+"i": "d940ac29",
+"f": "Is DME distance measured along the ground?",
+"b": "No. It's the slant range, straight from you to the station.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-7</a>"
+},
+{
+"i": "63675beb",
+"f": "Where is slant range error greatest?",
+"b": "High and close to the station.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-19</a>"
+},
+{
+"i": "3b50c473",
+"f": "Which two VOR types include distance?",
+"b": "VOR/DME and VORTAC.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-8</a>"
+},
+{
+"i": "3e68b2c0",
+"f": "What makes up a VORTAC?",
+"b": "A VOR and a TACAN.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-8</a>"
+},
+{
+"i": "287e95d2",
+"f": "DME accuracy?",
+"b": "Better than ½ mile or 3% of the distance, whichever is greater.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-7</a>"
+},
+{
+"i": "25bd09b6",
+"f": "Magnetic bearing to an NDB?",
+"b": "Magnetic heading plus relative bearing.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-3</a>"
+},
+{
+"i": "6a45fc8d",
+"f": "Heading 330, relative bearing 090. Bearing to the station?",
+"b": "060°. 330 + 90 = 420, minus 360.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-3</a>"
+},
+{
+"i": "d035e5c8",
+"f": "Why listen to an NDB's identifier the whole time?",
+"b": "ADF has no flag to warn you that the signal has failed.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-2</a>"
+}
+]
+},
+{
+"t": "GPS",
+"cards": [
+{
+"i": "805aee19",
+"f": "Three parts of GPS?",
+"b": "Space, control and user.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-25</a>"
+},
+{
+"i": "d6b72419",
+"f": "Satellites needed for position and altitude?",
+"b": "Four.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-26</a>"
+},
+{
+"i": "c473c9dc",
+"f": "Satellites needed for RAIM?",
+"b": "Five, or four plus a barometric altimeter.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-26</a>"
+},
+{
+"i": "de7cb132",
+"f": "Satellites needed to drop a bad one?",
+"b": "Six, or five plus a barometric altimeter.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-26</a>"
+},
+{
+"i": "a5fbe5c3",
+"f": "What does RAIM stand for?",
+"b": "Receiver autonomous integrity monitoring.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 9-26</a>"
+},
+{
+"i": "1cf7fadb",
+"f": "What does WAAS stand for?",
+"b": "Wide Area Augmentation System.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-18</a>"
+},
+{
+"i": "3b65c195",
+"f": "What does WAAS do?",
+"b": "Corrects GPS errors and warns you when the signal is bad.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-18</a>"
+},
+{
+"i": "d6f0e226",
+"f": "Full scale on final without WAAS?",
+"b": "0.3 NM.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-17</a>"
+},
+{
+"i": "52cda34a",
+"f": "Fly-by or fly-over: which waypoint do you cross before turning?",
+"b": "Fly-over.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-17</a>"
+},
+{
+"i": "a0a02994",
+"f": "May you type in your own waypoints for an IFR approach?",
+"b": "No. The procedure must come from the database by name.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html\">AIM 1-1-17</a>"
+}
+]
+},
+{
+"t": "Transponder",
+"cards": [
+{
+"i": "03aec6d1",
+"f": "What does Mode C add?",
+"b": "Your altitude.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html\">AIM 4-1-20</a>"
+},
+{
+"i": "080eae5b",
+"f": "What pressure setting does Mode C use?",
+"b": "29.92, whatever you've set on the altimeter.",
+"s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf\">IFH p. 5-7</a>"
+},
+{
+"i": "0b4709cd",
+"f": "VFR code?",
+"b": "1200.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html\">AIM 4-1-20</a>"
+},
+{
+"i": "ce717f61",
+"f": "When do you press IDENT?",
+"b": "Only when ATC asks.",
+"s": "<a href=\"https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html\">AIM 4-1-20</a>"
+}
+]
+}
+],
+"quiz": [
+{
+"q": "When is DME slant-range error greatest?",
+"a": [
+"At long range and low altitude.",
+"Close to the station at high altitude.",
+"While flying an arc around the station."
+],
+"c": 1,
+"why": "DME measures the straight-line distance from the aircraft to the ground station, not the distance along the ground. The difference is largest close to the facility at high altitude. Directly overhead, the DME shows your height above the station in nautical miles. The error is negligible when you are at least 1 mile from the station for each 1,000 feet you are above it.",
+"src": [
+{
+"t": "Instrument Flying Handbook p. 9-19",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "Without baro-aiding, how many satellites must a GPS receiver have in view for RAIM to detect a corrupt signal?",
+"a": [
+"Four.",
+"Five.",
+"Six."
+],
+"c": 1,
+"why": "A position fix takes four satellites. RAIM, receiver autonomous integrity monitoring, needs one more to check the others: five in view, or four plus barometric altimeter aiding, to detect a problem. To isolate the bad satellite and drop it from the solution, the receiver needs six, or five with baro-aiding. Without RAIM you have no assurance that the GPS position is accurate.",
+"src": [
+{
+"t": "Instrument Flying Handbook p. 9-26",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "In a helicopter, what can make the VOR course needle fluctuate by as much as ±6° even though the station and the receiver are working normally?",
+"a": [
+"Certain rotor speeds.",
+"Flying below the MEA within 22 nautical miles of the station.",
+"Slant-range error close to the station."
+],
+"c": 0,
+"why": "The Instrument Flying Handbook notes that certain propeller RPM settings or helicopter rotor speeds can cause the course needle to fluctuate as much as plus or minus 6°. Pilots are urged to check for this before reporting a VOR station or their own equipment as unsatisfactory.",
+"src": [
+{
+"t": "Instrument Flying Handbook, Chapter 9, VOR Accuracy",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "You are 8,000 ft above an L-class VOR and 45 NM away. May you rely on it?",
+"a": [
+"No, its service volume ends at 40 NM",
+"Yes, up to 70 NM",
+"Yes, up to 130 NM"
+],
+"c": 0,
+"why": "An L-class VOR is good to 40 NM from 1,000 to 18,000 ft above it. A VL would reach 70 NM here.",
+"src": [
+{
+"t": "AIM 1-1-8",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+}
+]
+},
+{
+"q": "You tune a VOR and the needle centers, but there is no Morse code. What should you do?",
+"a": [
+"Not use it for navigation",
+"Use it, since the needle is steady",
+"Use it only below 10,000 ft"
+],
+"c": 0,
+"why": "The identifier is removed when a station is being worked on. The signal may still move the needle.",
+"src": [
+{
+"t": "AIM 1-1-11",
+"u": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
+}
+]
+},
+{
+"q": "You pass over a VOR/DME at 12,150 ft above it. What does the DME read?",
+"a": [
+"2.0 NM",
+"0.0 NM",
+"12.1 NM"
+],
+"c": 0,
+"why": "Right over the station the DME shows your height in nautical miles. 12,150 ÷ 6,076 is 2.0.",
+"src": [
+{
+"t": "IFH p. 9-19",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "Your heading is 270° and the ADF needle shows a relative bearing of 120°. What is the bearing to the station?",
+"a": [
+"030°",
+"150°",
+"390°"
+],
+"c": 0,
+"why": "270 + 120 = 390. Subtract 360 to get 030°.",
+"src": [
+{
+"t": "IFH p. 9-3",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+},
+{
+"q": "You set the wrong altimeter setting in flight. What altitude does ATC's radar show?",
+"a": [
+"Your correct altitude, because Mode C ignores your setting",
+"The same wrong altitude you see",
+"No altitude"
+],
+"c": 0,
+"why": "Mode C sends pressure altitude based on 29.92, and ATC equipment corrects it. The mismatch is often how ATC spots your mistake.",
+"src": [
+{
+"t": "IFH p. 5-7",
+"u": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+}
+]
+}
+]
+}
