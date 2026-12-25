@@ -190,7 +190,7 @@
             '<defs><marker id="' + uid + '-arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" class="ht-arrow"/></marker></defs>' +
             '<g class="ht-g"></g>' +
           '</svg>' +
-          '<figcaption class="ht-cap">North up. Shaded wedges are the entry sectors. The dashed magenta line is the entry you fly.</figcaption>' +
+          '<figcaption class="ht-cap">North up. Shaded wedges are the entry sectors. The dashed orange line is the entry you fly.</figcaption>' +
         '</figure>' +
         '<div class="ht-panel">' +
           '<div class="ht-explore">' +

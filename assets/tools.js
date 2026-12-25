@@ -131,7 +131,7 @@
   W['altitude-floor'] = function (el) {
     const id = 'af' + (++uidN), st = { nav: 'vor', dist: 35, mea: 12000, moca: 10000 };
     const w = shell(el, 'How low can I fly?', two(
-      '<svg viewBox="0 0 360 230" role="img" aria-label="Side view of an airway segment with the MEA, the MOCA and your lowest altitude"><g class="af-g"></g></svg><figcaption class="ht-cap">A made-up 50 NM segment. The magenta line is your lowest legal altitude.</figcaption>',
+      '<svg viewBox="0 0 360 230" role="img" aria-label="Side view of an airway segment with the MEA, the MOCA and your lowest altitude"><g class="af-g"></g></svg><figcaption class="ht-cap">A made-up 50 NM segment. The orange line is your lowest legal altitude.</figcaption>',
       seg('nav', 'You navigate by', [['vor', 'VOR'], ['gps', 'IFR GPS']], 'vor') + range(id, 'dist', 'Distance from the VOR', 0, 50, 1, 35) + range(id, 'mea', 'MEA', 8000, 14000, 500, 12000) + range(id, 'moca', 'MOCA', 6000, 14000, 500, 10000) + res));
     function render() {
       if (st.moca > st.mea) { st.moca = st.mea; w.q('#' + id + 'moca').value = st.moca; }
@@ -364,7 +364,7 @@
   /* ---------- VOR simulator ---------- */
   W['vor-sim'] = function (el) {
     const id = 'vs' + (++uidN), st = { brg: 60, obs: 90, hide: false };
-    const w = shell(el, 'VOR simulator', two('<svg viewBox="-160 -160 320 320" role="img" aria-label="Map with the VOR and your helicopter"><g class="vs-map"></g></svg><figcaption class="ht-cap">North up. The magenta line is the course you selected.</figcaption>',
+    const w = shell(el, 'VOR simulator', two('<svg viewBox="-160 -160 320 320" role="img" aria-label="Map with the VOR and your helicopter"><g class="vs-map"></g></svg><figcaption class="ht-cap">North up. The orange line is the course you selected.</figcaption>',
       '<svg viewBox="-100 -100 200 200" class="vs-ind" role="img" aria-label="VOR indicator"><g class="vs-g"></g></svg>' + range(id, 'obs', 'OBS (selected course)', 0, 355, 5, 90) + '<div class="vs-pos">' + range(id, 'brg', 'Move the helicopter around the station', 0, 355, 5, 60) + '</div><div class="tl-btns"><button type="button" class="btn" data-a="lost">Hide the map: where am I?</button></div>' + res));
     function render() {
       const r = logic.vor(st.brg, st.obs), n = Math.max(-10, Math.min(10, r.needle));

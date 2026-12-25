@@ -201,7 +201,7 @@
   };
   W['dme-slant'] = function (el) {
     const id = 'ds' + uid(), st = { nm: 1, h: 6000 };
-    const w = shell(el, 'DME slant range', two('<svg viewBox="0 0 320 170" role="img" aria-label="Side view of helicopter, station and slant line"><g class="ds-g"></g></svg><figcaption class="ht-cap">From the side. The magenta line is what DME measures.</figcaption>', range(id, 'nm', 'Distance along the ground', 0, 10, 0.5, 1) + range(id, 'h', 'Height above the station', 1000, 12000, 500, 6000) + res));
+    const w = shell(el, 'DME slant range', two('<svg viewBox="0 0 320 170" role="img" aria-label="Side view of helicopter, station and slant line"><g class="ds-g"></g></svg><figcaption class="ht-cap">From the side. The orange line is what DME measures.</figcaption>', range(id, 'nm', 'Distance along the ground', 0, 10, 0.5, 1) + range(id, 'h', 'Height above the station', 1000, 12000, 500, 6000) + res));
     function render() {
       out(w, 'nm', st.nm.toFixed(1) + ' NM'); out(w, 'h', comma(st.h) + ' ft'); const s = L.slant(st.nm, st.h), x = 34 + st.nm * 26, y = 146 - st.h / 12000 * 118;
       w.q('.ds-g').innerHTML = '<rect x="0" y="148" width="320" height="22" class="tl-land"/><path d="M24,148 l10,-16 l10,16 Z" class="tl-fix"/><text x="34" y="164" class="tl-t tl-m">VOR/DME</text><line x1="34" y1="134" x2="' + x + '" y2="' + y + '" class="tl-act"/><line x1="' + x + '" x2="' + x + '" y1="' + y + '" y2="148" class="tl-dash"/><circle cx="' + x + '" cy="' + y + '" r="8" class="tl-me"/>';
