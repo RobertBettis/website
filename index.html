@@ -10,18 +10,18 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=B612+Mono:wght@400;700&amp;display=swap">
 <style>
 :root{
-  /* Plan: IFR chart paper and navy ink. Magenta is the GPS "active leg": used only for what's current or tracked.
+  /* Plan: warm paper, juniper-green ink, red-rock rust. Rust marks the "active leg": used only for what's current or tracked.
      Type: Archivo stretched wide like tail lettering for display, narrow for chart labels; Atkinson Hyperlegible to read; B612 Mono (an Airbus cockpit face) for numbers.
      Layout: one reading column (~70ch); lessons add a contents rail at 1000px and up. */
-  --paper:#F3F5F4;
-  --panel:#FFFFFF;
-  --ink:#132235;
-  --muted:#506072;
-  --line:#D3DAE1;
-  --accent:#B0137A;
-  --direct:#2C6A99;
-  --teardrop:#A86F05;
-  --parallel:#23806A;
+  --paper:#F6F1EA;
+  --panel:#FFFDF9;
+  --ink:#1D3A33;
+  --muted:#566860;
+  --line:#DCD3C5;
+  --accent:#B23C1B;
+  --direct:#2A6387;
+  --teardrop:#8A6200;
+  --parallel:#2B7748;
   --font-display:"Archivo","Arial Narrow","Helvetica Neue",Arial,sans-serif;
   --font-body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --font-mono:"B612 Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
@@ -32,14 +32,14 @@
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --paper:#0D1520; --panel:#142031; --ink:#E3EAF2; --muted:#9CADBF; --line:#273A4F; --accent:#EE5DB6;
-    --direct:#71A9D7; --teardrop:#DDAA45; --parallel:#4CBF9F;
+    --paper:#12201C; --panel:#1A2C27; --ink:#EFE9DD; --muted:#A9B5AB; --line:#33483F; --accent:#F28C61;
+    --direct:#7DB2D6; --teardrop:#DDB04F; --parallel:#6CC79A;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --paper:#0D1520; --panel:#142031; --ink:#E3EAF2; --muted:#9CADBF; --line:#273A4F; --accent:#EE5DB6;
-  --direct:#71A9D7; --teardrop:#DDAA45; --parallel:#4CBF9F;
+  --paper:#12201C; --panel:#1A2C27; --ink:#EFE9DD; --muted:#A9B5AB; --line:#33483F; --accent:#F28C61;
+  --direct:#7DB2D6; --teardrop:#DDB04F; --parallel:#6CC79A;
   color-scheme:dark;
 }
 
