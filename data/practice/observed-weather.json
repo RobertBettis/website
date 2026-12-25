@@ -6,13 +6,13 @@
 {
 "i": "d6fab777",
 "f": "What is a METAR?",
-"b": "The routine hourly weather report from an airport.",
+"b": "Aviation routine weather report. The routine hourly weather report from an airport.",
 "s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
 },
 {
 "i": "c24d6713",
 "f": "What is a SPECI?",
-"b": "An unscheduled report sent when the weather changes in an important way.",
+"b": "Special weather report. An unscheduled report sent when the weather changes in an important way.",
 "s": "<a href=\"https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf\">Aviation Weather Handbook 24.4</a>"
 },
 {
