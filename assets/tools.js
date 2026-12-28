@@ -418,7 +418,7 @@
   /* ---------- Prescott TAA ---------- */
   W['taa-explorer'] = function (el) {
     const id = 'te' + (++uidN), st = { crs: 250, dist: 18 };
-    const w = shell(el, 'Arrive at Prescott', two('<svg viewBox="-170 -170 340 340" role="img" aria-label="Terminal arrival area around PEVYU"><g class="te-g"></g></svg><figcaption class="ht-cap">RNAV (GPS) RWY 21L, Amdt 2D. Not to scale. Training only: fly the current chart.</figcaption>', range(id, 'crs', 'Your course to PEVYU', 0, 355, 5, 250) + range(id, 'dist', 'Distance to PEVYU', 1, 30, 1, 18) + res));
+    const w = shell(el, 'Arrive at Prescott', two('<svg viewBox="-170 -170 340 340" role="img" aria-label="Terminal arrival area around PEVYU. The northeast half is marked NoPT: go straight in. The southwest half is not: fly the hold first."><g class="te-g"></g></svg><figcaption class="ht-cap">RNAV (GPS) RWY 21L, Amdt 2D. NoPT means no procedure turn. Not to scale. Training only: fly the current chart.</figcaption>', range(id, 'crs', 'Your course to PEVYU', 0, 355, 5, 250) + range(id, 'dist', 'Distance to PEVYU', 1, 30, 1, 18) + res));
     const P = (b, r) => [r * Math.sin(rad(b)), -r * Math.cos(rad(b))].map(v => v.toFixed(1)).join(',');
     const R = d => 34 + d * 3.9;
     function render() {
@@ -429,7 +429,10 @@
       let g = half(R(30), 298, 118, 'ht-sec ht-sec-parallel' + (r.area === 'ne' ? ' is-on' : '')) + half(R(30), 118, 298, 'ht-sec ht-sec-teardrop' + (r.area === 'sw' ? ' is-on' : '')) +
         '<path d="M' + P(298, R(10)) + ' A' + R(10) + ',' + R(10) + ' 0 0 1 ' + P(118, R(10)) + '" class="ht-bound"/><path d="M' + P(118, R(4)) + ' A' + R(4) + ',' + R(4) + ' 0 0 1 ' + P(298, R(4)) + '" class="ht-bound"/><path d="M' + P(298, R(30)) + ' L' + P(118, R(30)) + '" class="tl-dash"/>' +
         '<path d="M0,0 L' + P(208, 120) + '" class="ht-in"/><text x="-72" y="118" class="tl-t tl-e">208°</text><text x="74" y="-108" class="tl-t tl-m tl-halo">11,600</text><text x="24" y="-44" class="tl-t tl-m tl-halo">9,100</text><text x="-96" y="66" class="tl-t tl-m tl-halo">10,200</text><text x="-28" y="24" class="tl-t tl-m tl-halo">9,100</text>' +
-        '<line x1="0" y1="0" x2="' + P(pos, R(st.dist)).split(',')[0] + '" y2="' + P(pos, R(st.dist)).split(',')[1] + '" class="ht-track"/><path d="M0,-10 L3,-3 L10,0 L3,3 L0,10 L-3,3 L-10,0 L-3,-3 Z" class="ht-fixdot"/><text x="16" y="14" class="tl-t tl-halo">PEVYU</text><circle cx="' + P(pos, R(st.dist)).split(',')[0] + '" cy="' + P(pos, R(st.dist)).split(',')[1] + '" r="8" class="tl-me"/>';
+        '<line x1="0" y1="0" x2="' + P(pos, R(st.dist)).split(',')[0] + '" y2="' + P(pos, R(st.dist)).split(',')[1] + '" class="ht-track"/><path d="M0,-10 L3,-3 L10,0 L3,3 L0,10 L-3,3 L-10,0 L-3,-3 Z" class="ht-fixdot"/><text x="16" y="14" class="tl-t tl-halo">PEVYU</text>' +
+        '<g class="te-l' + (r.area === 'ne' ? ' is-on' : '') + '"><text x="-58" y="-92" class="te-big">NoPT</text><text x="-58" y="-76" class="te-sub">Go straight in</text></g>' +
+        '<g class="te-l' + (r.area === 'sw' ? ' is-on' : '') + '"><text x="50" y="96" class="te-big">Hold first</text><text x="50" y="112" class="te-sub">Not marked NoPT</text></g>' +
+        '<circle cx="' + P(pos, R(st.dist)).split(',')[0] + '" cy="' + P(pos, R(st.dist)).split(',')[1] + '" r="8" class="tl-me"/>';
       w.q('.te-g').innerHTML = g;
       let txt;
       if (r.nopt) txt = ['You are in the straight-in area, marked NoPT. Go to PEVYU and turn onto 208°. No hold unless ATC clears you for it.'];
