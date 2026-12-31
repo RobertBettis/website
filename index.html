@@ -821,20 +821,16 @@ p.tbd,li:has(>.tbd),.contact div:has(>.tbd),.block:has(>p.tbd),#contact:not(:has
         <div><dt>Based in</dt><dd class="tbd">Add city and state</dd></div>
         <div><dt>LinkedIn</dt><dd class="tbd">Optional</dd></div>
       </dl>
-      <form class="cform" action="https://formsubmit.co/robert@robertdbettis.com" method="POST" aria-labelledby="cform-h">
+      <form class="cform" action="mailto:robert@robertdbettis.com" method="post" enctype="text/plain" data-key="" aria-labelledby="cform-h">
         <h3 id="cform-h">Send me a message</h3>
         <p class="cform-done" role="status" hidden><b>Message sent.</b> Thanks for writing. I'll get back to you soon.</p>
         <p>Hiring, looking for an instructor, or have a question about a lesson? I'd like to hear from you.</p>
         <label>Your name<input name="name" type="text" autocomplete="name" maxlength="100" required></label>
         <label>Email or phone number<input name="contact" type="text" maxlength="200" autocapitalize="none" spellcheck="false" pattern="\s*([^@\s]+@[^@\s]+\.[^@\s]+|[0-9+\(\)\.\s\-]{10,25})\s*" title="Enter an email address, or a phone number with area code" required></label>
         <label>Your message<textarea name="message" rows="5" maxlength="5000" required></textarea></label>
-        <input class="cform-trap" name="_honey" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <input type="hidden" name="_subject" value="New message from robertdbettis.com">
-        <input type="hidden" name="_replyto" disabled>
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_next" value="https://robertdbettis.com/?sent=1#home">
+        <input class="cform-trap" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="btn btn-primary" type="submit">Send message</button>
-        <p class="fine">You'll be asked to confirm you're not a robot. Messages reach me through FormSubmit, an outside form service.</p>
+        <p class="cform-note" role="status"></p>
       </form>
       </div>
       </div>
@@ -1035,17 +1031,31 @@ p.tbd,li:has(>.tbd),.contact div:has(>.tbd),.block:has(>p.tbd),#contact:not(:has
     pending = id;
   });
 
-  document.querySelector('.cform').addEventListener('submit', function (e) {
-    var v = e.target.elements.contact.value.trim(), to = e.target.elements._replyto;
-    to.disabled = v.indexOf('@') < 0;
-    to.value = to.disabled ? '' : v;
-  });
-  if (/[?&]sent=1/.test(location.search)) {
-    var done = document.querySelector('.cform-done');
-    done.hidden = false;
-    history.replaceState(null, '', location.pathname + '#home');
-    window.addEventListener('load', function () { setTimeout(function () { done.scrollIntoView({ block: 'center' }); }, 150); });
-  }
+  /* Contact form. With a Web3Forms key in data-key it sends by itself; without one, or if sending fails, it opens the visitor's email app. */
+  (function () {
+    var f = document.querySelector('.cform'), note = f.querySelector('.cform-note'), btn = f.querySelector('button'), mail = 'robert@robertdbettis.com';
+    function val(n) { return f.elements[n].value.trim(); }
+    function byMail(lead) {
+      var url = 'mailto:' + mail + '?subject=' + encodeURIComponent('Message from ' + val('name') + ' (website)') +
+        '&body=' + encodeURIComponent(val('message') + '\n\n' + val('name') + '\n' + val('contact'));
+      note.innerHTML = lead + ' <a>Open it in your email app</a>, or write to ' + mail + '.';
+      note.querySelector('a').href = url;
+      return url;
+    }
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (f.elements.botcheck.checked) return;
+      if (!f.dataset.key) { location.href = byMail('Your message is ready to send from your email app. Didn\u2019t open?'); return; }
+      var c = val('contact'), data = { access_key: f.dataset.key, subject: 'New message from robertdbettis.com', from_name: 'robertdbettis.com', name: val('name'), contact: c, message: val('message') };
+      if (c.indexOf('@') > 0) data.replyto = c;
+      btn.disabled = true; note.textContent = 'Sending\u2026';
+      fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) })
+        .then(function (r) { return r.json(); })
+        .then(function (r) { if (!r.success) throw new Error(r.message); f.reset(); note.textContent = ''; f.querySelector('.cform-done').hidden = false; f.querySelector('.cform-done').scrollIntoView({ block: 'center' }); })
+        .catch(function () { byMail('That didn\u2019t go through.'); })
+        .then(function () { btn.disabled = false; });
+    });
+  })();
   window.addEventListener('hashchange', route);
   route();
 
