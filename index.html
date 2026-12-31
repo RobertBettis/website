@@ -823,14 +823,14 @@ p.tbd,li:has(>.tbd),.contact div:has(>.tbd),.block:has(>p.tbd),#contact:not(:has
       </dl>
       <form class="cform" action="https://formsubmit.co/robert@robertdbettis.com" method="POST" aria-labelledby="cform-h">
         <h3 id="cform-h">Send me a message</h3>
-        <p class="cform-done" role="status" hidden><b>Message sent.</b> Thanks for writing. I'll reply by email.</p>
+        <p class="cform-done" role="status" hidden><b>Message sent.</b> Thanks for writing. I'll get back to you soon.</p>
         <p>Hiring, looking for an instructor, or have a question about a lesson? I'd like to hear from you.</p>
         <label>Your name<input name="name" type="text" autocomplete="name" maxlength="100" required></label>
-        <label>Your email<input name="email" type="email" autocomplete="email" maxlength="200" required></label>
-        <label>What's it about?<select name="topic" required><option value="">Choose one</option><option>A flying job</option><option>Flight instruction</option><option>A question about a lesson</option><option>Something else</option></select></label>
+        <label>Email or phone number<input name="contact" type="text" maxlength="200" autocapitalize="none" spellcheck="false" pattern="\s*([^@\s]+@[^@\s]+\.[^@\s]+|[0-9+\(\)\.\s\-]{10,25})\s*" title="Enter an email address, or a phone number with area code" required></label>
         <label>Your message<textarea name="message" rows="5" maxlength="5000" required></textarea></label>
         <input class="cform-trap" name="_honey" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="_subject" value="New message from robertdbettis.com">
+        <input type="hidden" name="_replyto" disabled>
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_next" value="https://robertdbettis.com/?sent=1#home">
         <button class="btn btn-primary" type="submit">Send message</button>
@@ -1035,6 +1035,11 @@ p.tbd,li:has(>.tbd),.contact div:has(>.tbd),.block:has(>p.tbd),#contact:not(:has
     pending = id;
   });
 
+  document.querySelector('.cform').addEventListener('submit', function (e) {
+    var v = e.target.elements.contact.value.trim(), to = e.target.elements._replyto;
+    to.disabled = v.indexOf('@') < 0;
+    to.value = to.disabled ? '' : v;
+  });
   if (/[?&]sent=1/.test(location.search)) {
     var done = document.querySelector('.cform-done');
     done.hidden = false;
