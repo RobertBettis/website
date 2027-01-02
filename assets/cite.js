@@ -13,7 +13,7 @@
     card.textContent = '';
     card.setAttribute('aria-label', d.k === 'part' ? d.c : 'Source');
     if (d.k === 'part') {
-      card.appendChild(el('span', 'cite-kind', 'Part ' + d.n + ' of ' + (d.of || 6)));
+      card.appendChild(el('span', 'cite-kind', d.tag || 'Part ' + d.n + ' of ' + (d.of || 6)));
       card.appendChild(el('strong', 'cite-ref', d.c));
       card.appendChild(el('p', 'cite-say', d.s));
       var ul = el('ul', 'cite-list');
