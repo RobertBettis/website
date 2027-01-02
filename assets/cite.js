@@ -13,7 +13,7 @@
     card.textContent = '';
     card.setAttribute('aria-label', d.k === 'part' ? d.c : 'Source');
     if (d.k === 'part') {
-      card.appendChild(el('span', 'cite-kind', 'Part ' + d.n + ' of 6'));
+      card.appendChild(el('span', 'cite-kind', 'Part ' + d.n + ' of ' + (d.of || 6)));
       card.appendChild(el('strong', 'cite-ref', d.c));
       card.appendChild(el('p', 'cite-say', d.s));
       var ul = el('ul', 'cite-list');
@@ -21,7 +21,7 @@
       card.appendChild(ul); card.tabIndex = -1;
       return;
     }
-    card.appendChild(el('span', 'cite-kind cite-' + d.k, d.k === 'reg' ? 'Federal regulation' : 'FAA guidance'));
+    card.appendChild(el('span', 'cite-kind cite-' + d.k, d.k === 'reg' ? 'Federal regulation' : d.k === 'poh' ? 'Flight manual' : 'FAA guidance'));
     card.appendChild(el('strong', 'cite-ref', d.c));
     card.appendChild(el('span', 'cite-where', d.w));
     if (d.q) card.appendChild(el('q', 'cite-q', d.q));
