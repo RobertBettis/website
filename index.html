@@ -569,6 +569,37 @@ tbody tr:last-child td{border-bottom:0}
 .plate-a>a{display:block}.cite-list{margin:2px 0 0;padding-left:1.1em;display:grid;gap:5px}.cite-card:focus{outline:none}
 .plate-box{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.plate-box polygon{fill:#B23C1B;fill-opacity:.07;stroke:#B23C1B;stroke-width:3px;vector-effect:non-scaling-stroke}
 .plate-n{z-index:1}
+/* site search */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ss-open{display:flex;align-items:center;gap:7px;border:1.5px solid var(--line);background:var(--panel);border-radius:99px;padding:7px 14px;color:var(--muted);font-family:var(--font-display);font-weight:700;font-size:.85rem;cursor:pointer;flex:none}
+.bar .nav{margin-left:auto}
+.ss-open:hover,.ss-bar:hover{border-color:var(--accent);color:var(--ink)}
+.ss-open svg,.ss-bar svg,.ss-field svg{width:18px;height:18px;flex:none}
+.ss-bar{display:flex;align-items:center;gap:10px;width:100%;max-width:560px;margin:22px 0 0;padding:13px 14px;border:1.5px solid var(--ink);border-radius:6px;background:var(--panel);color:var(--muted);text-align:left;cursor:text}
+@media (max-width:700px){.ss-open span{display:none}.ss-open{border:0;background:none;padding:0;width:44px;height:44px;justify-content:center;color:var(--ink)}.ss-open svg{width:21px;height:21px}}
+@media (max-width:480px){.brand{display:none}.bar .wrap{gap:0;padding:0 8px 0 14px}.bar .nav{margin:0;flex:1;justify-content:space-between}.ss-open{width:42px}}
+@media (max-width:345px){.bar .nav{width:auto}.bar .wrap{padding:0 2px 0 8px}.ss-open{width:36px}.bar .nav a{font-size:.68rem;padding:12px 2px}}
+.ss{width:min(680px,calc(100vw - 32px));max-width:none;max-height:min(760px,calc(100dvh - 96px));margin:64px auto auto;padding:0;border:1.5px solid var(--ink);border-radius:10px;background:var(--paper);color:var(--ink);overflow:hidden}
+.ss[open]{display:flex;flex-direction:column}
+.ss::backdrop{background:rgba(10,20,17,.55)}
+.ss-on{overflow:hidden}
+.ss-top{display:flex;gap:8px;align-items:center;padding:12px 12px 8px}
+.ss-field{flex:1;min-width:0;display:flex;align-items:center;gap:9px;border:1.5px solid var(--ink);border-radius:6px;background:var(--panel);padding:0 12px;position:relative}
+.ss-field:focus-within{outline:3px solid var(--accent);outline-offset:1px}
+.ss-field input{flex:1;min-width:0;border:0;background:none;color:var(--ink);font:inherit;padding:11px 0;outline:0}
+.ss-x{border:0;background:none;padding:11px 6px;font-weight:700;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:.2em;cursor:pointer}
+.ss-n{padding:0 16px 8px}
+.ss-out{overflow-y:auto;overscroll-behavior:contain;padding:0 16px 20px}
+.ss-g{margin-top:12px}.ss-g ul{list-style:none;padding:0;margin-top:4px}
+.ss-r{display:grid;gap:2px;padding:10px 8px;margin:0 -8px;border-top:1px solid var(--line);text-decoration:none;border-radius:2px}
+.ss-r:hover,.ss-r:focus-visible{background:var(--panel);color:var(--ink);outline-offset:-3px}
+.ss-r b{font-family:var(--font-display);font-size:1.02rem;line-height:1.25}
+.ss-s{font-size:var(--s-1);color:var(--muted)}.ss-t{font-size:.95rem;line-height:1.45}
+.ss mark{background:color-mix(in srgb,var(--accent) 20%,transparent);color:inherit;border-radius:2px}
+.ss-more{width:100%;margin-top:14px;padding:12px;border:1.5px solid var(--ink);border-radius:6px;background:none;font-weight:700;cursor:pointer}
+.ss-hit{background:color-mix(in srgb,var(--accent) 18%,transparent);box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 18%,transparent);border-radius:2px}
+@media (max-width:600px){.ss{width:100%;height:100dvh;max-height:none;margin:0;border:0;border-radius:0}}
+@media print{.ss,.ss-open,.ss-bar{display:none !important}}
 
 /* ---------- footer ---------- */
 .foot{margin-top:72px;border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:var(--s-1)}
@@ -601,6 +632,7 @@ p.tbd,li:has(>.tbd),.contact div:has(>.tbd),.block:has(>p.tbd),#contact:not(:has
       <a href="#dictionary" data-nav="dictionary" aria-label="Pilot&#39;s Dictionary"><span class="nl">Dictionary</span><span class="ns">Vocab</span></a>
       <a href="#home" data-scroll="contact">Contact</a>
     </nav>
+    <button type="button" class="ss-open" data-search aria-label="Search the site" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Search</span></button>
   </div>
 </header>
 
@@ -868,6 +900,7 @@ p.tbd,li:has(>.tbd),.contact div:has(>.tbd),.block:has(>p.tbd),#contact:not(:has
       <p class="lede">Ground lessons for helicopter students, organized by certificate and ACS task. Each one starts from zero and has the material, interactive tools, flash cards, practice questions and the checkride standards. Every section tells you where to look it up in the FAA's own books.</p>
       <p class="notice">These are study aids. Use them with instruction from a CFI and the current FAA publications.</p>
     </section>
+    <button type="button" class="ss-bar" data-search aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Search lessons, tools and words</span></button>
     <ol class="howto" aria-label="How to use a lesson">
       <li><b>Read</b> the lesson and its references.</li>
       <li><b>Drill</b> until the answers are automatic.</li>
@@ -895,6 +928,12 @@ p.tbd,li:has(>.tbd),.contact div:has(>.tbd),.block:has(>p.tbd),#contact:not(:has
   <div class="wrap" id="lesson-root"></div>
 </main>
 
+<dialog class="ss" id="site-search" aria-label="Search the site">
+  <form class="ss-top" role="search"><label class="ss-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="sr">Search the site</span><input id="ss-q" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Search lessons, tools and words"></label><button type="button" class="ss-x">Close</button></form>
+  <p class="ss-n small muted" id="ss-n" role="status"></p>
+  <div class="ss-out" id="ss-out"></div>
+</dialog>
+
 <footer class="foot">
   <div class="wrap">
     <p>© 2026 Robert Bettis</p>
@@ -908,6 +947,7 @@ p.tbd,li:has(>.tbd),.contact div:has(>.tbd),.block:has(>p.tbd),#contact:not(:has
 <script src="assets/tools-2.js"></script>
 <script src="assets/radio.js"></script>
 <script src="assets/dictionary.js"></script>
+<script src="assets/search.js"></script>
 <script>
 (function () {
   'use strict';
@@ -931,8 +971,9 @@ p.tbd,li:has(>.tbd),.contact div:has(>.tbd),.block:has(>p.tbd),#contact:not(:has
     });
   }
   function scrollToId(id) {
-    var el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: behavior, block: 'start' });
+    var hit = window.SiteSearch && window.SiteSearch.land(id);
+    var el = hit || document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: hit ? 'auto' : behavior, block: hit ? 'center' : 'start' });
   }
   function settle() {
     if (pending) { var id = pending; pending = null; requestAnimationFrame(function () { scrollToId(id); }); }
